@@ -2,11 +2,11 @@
 
 # Odin Package `diagnostics`
 
-Source: [`src/diagnostics`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/diagnostics)
+Source: [`src/diagnostics`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics)
 
 ## Source Files
 
-- [`src/diagnostics/logging.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/diagnostics/logging.odin)
+- [`src/diagnostics/logging.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin)
 
 ## Constants
 
@@ -18,12 +18,84 @@ Source: [`src/diagnostics`](https://github.com/derekshoneycutt/Euclid/blob/31135
 Diagnostic_Level :: log.Level
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/diagnostics/logging.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L11)
 
 Diagnostic levels are ordered from verbose investigation details to process-ending
 failures. Domain events and trace-hot-path evidence must not be projected here.
 
 ## Procedures
+
+<a id="symbol-odin-odin-src-diagnostics-procedure-diagnostics-copy-records"></a>
+
+### `diagnostics_copy_records`
+
+```odin
+diagnostics_copy_records :: proc(ring: ^Diagnostic_Ring, since_sequence: u64, min_level: log.Level, destination: []Diagnostic_Record) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L207)
+
+Copy filtered retained records into caller-provided storage.
+
+<a id="symbol-odin-odin-src-diagnostics-procedure-diagnostics-copy-since"></a>
+
+### `diagnostics_copy_since`
+
+```odin
+diagnostics_copy_since :: proc(state: ^Logging_State, since_sequence: u64, min_level: log.Level, destination: []Diagnostic_Record) -> Diagnostic_Copy_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L175)
+
+Copy warning-or-higher retained records newer than one cursor.
+
+<a id="symbol-odin-odin-src-diagnostics-procedure-diagnostics-copy-utf8"></a>
+
+### `diagnostics_copy_utf8`
+
+```odin
+diagnostics_copy_utf8 :: proc(destination: []u8, source: string) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L99)
+
+Copy valid UTF-8 text into one fixed destination with clean truncation.
+
+<a id="symbol-odin-odin-src-diagnostics-procedure-diagnostics-dropped-count"></a>
+
+### `diagnostics_dropped_count`
+
+```odin
+diagnostics_dropped_count :: proc(ring: ^Diagnostic_Ring, since_sequence: u64) -> u64 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L194)
+
+Return the fixed-ring records missed before one cursor sequence.
+
+<a id="symbol-odin-odin-src-diagnostics-procedure-diagnostics-record-append"></a>
+
+### `diagnostics_record_append`
+
+```odin
+diagnostics_record_append :: proc(state: ^Logging_State, level: log.Level, text: string, location: runtime.Source_Code_Location) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L76)
+
+Append one warning-or-higher record to the fixed in-memory ring.
+
+<a id="symbol-odin-odin-src-diagnostics-procedure-logging-enable-ring-only"></a>
+
+### `logging_enable_ring_only`
+
+```odin
+logging_enable_ring_only :: proc(state: ^Logging_State, lowest_level: Diagnostic_Level = .Debug) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L157)
+
+Enable warning-and-higher ring capture without opening a file sink.
 
 <a id="symbol-odin-odin-src-diagnostics-procedure-logging-start"></a>
 
@@ -33,7 +105,7 @@ failures. Domain events and trace-hot-path evidence must not be projected here.
 logging_start :: proc(state: ^Logging_State, path: string, lowest_level := Diagnostic_Level.Debug) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/diagnostics/logging.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L135)
 
 Open one synchronized diagnostic file sink for explicit context installation.
 
@@ -51,7 +123,7 @@ Side effects:
 logging_stop :: proc(state: ^Logging_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/diagnostics/logging.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L236)
 
 Disable logging and close its file after every context has detached from the sink.
 
@@ -66,7 +138,7 @@ Side effects:
 synchronized_file_logger_proc :: proc(data: rawptr, level: log.Level, text: string, options: log.Options, location := #caller_location) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/diagnostics/logging.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L58)
 
 Serialize one formatted core logger record into the lifecycle-owned file.
 
@@ -84,9 +156,9 @@ Side effects:
 ### `Logging_State`
 
 ```odin
-Logging_State :: struct {mutex: sync.Mutex, file: ^os.File, logger: log.Logger, enabled: bool}
+Logging_State :: struct {mutex: sync.Mutex, file: ^os.File, logger: log.Logger, enabled: bool, ring: Diagnostic_Ring}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/diagnostics/logging.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/diagnostics/logging.odin#L42)
 
 Application-owned state shared by every thread context using the configured logger.

@@ -2,52 +2,52 @@
 
 # Odin Package `julia_host`
 
-Source: [`src/bridge/host`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host)
+Source: [`src/bridge/host`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host)
 
 ## Source Files
 
-- [`src/bridge/host/abi-animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin)
-- [`src/bridge/host/abi-presentation.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-presentation.odin)
-- [`src/bridge/host/abi.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi.odin)
-- [`src/bridge/host/abi_conics_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin)
-- [`src/bridge/host/abi_shapes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin)
-- [`src/bridge/host/active_operations.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin)
-- [`src/bridge/host/active_operations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin)
-- [`src/bridge/host/animation_lifecycle.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin)
-- [`src/bridge/host/animation_recording.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin)
-- [`src/bridge/host/animation_recording_playback.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin)
-- [`src/bridge/host/animation_recording_playback_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin)
-- [`src/bridge/host/animation_reload.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin)
-- [`src/bridge/host/animation_selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_selection.odin)
-- [`src/bridge/host/animation_values_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin)
-- [`src/bridge/host/animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations.odin)
-- [`src/bridge/host/animations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin)
-- [`src/bridge/host/bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin)
-- [`src/bridge/host/builder_scheduler.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin)
-- [`src/bridge/host/builder_scheduler_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin)
-- [`src/bridge/host/content_specification.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/content_specification.odin)
-- [`src/bridge/host/dynview_native_tex_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin)
-- [`src/bridge/host/egress.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin)
-- [`src/bridge/host/mailbox_protocol_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin)
-- [`src/bridge/host/native_conic_dust_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_dust_test.odin)
-- [`src/bridge/host/native_conic_modifier_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_modifier_test.odin)
-- [`src/bridge/host/native_rolling_modifier_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin)
-- [`src/bridge/host/native_sweep_reveal_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin)
-- [`src/bridge/host/native_tool_modifier_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin)
-- [`src/bridge/host/owned_view_content.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/owned_view_content.odin)
-- [`src/bridge/host/requests.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin)
-- [`src/bridge/host/runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin)
-- [`src/bridge/host/shape_orientation_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/shape_orientation_test.odin)
-- [`src/bridge/host/terminal_callbacks.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_callbacks.odin)
-- [`src/bridge/host/terminal_highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting.odin)
-- [`src/bridge/host/terminal_highlighting_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting_test.odin)
-- [`src/bridge/host/terminal_host.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin)
-- [`src/bridge/host/terminal_interactive.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_interactive.odin)
-- [`src/bridge/host/tick_slots.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin)
-- [`src/bridge/host/view_snapshot_arena_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin)
-- [`src/bridge/host/view_snapshot_publication.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin)
-- [`src/bridge/host/view_snapshot_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin)
-- [`src/bridge/host/view_snapshot_validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin)
+- [`src/bridge/host/abi-animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin)
+- [`src/bridge/host/abi-presentation.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-presentation.odin)
+- [`src/bridge/host/abi.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi.odin)
+- [`src/bridge/host/abi_conics_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin)
+- [`src/bridge/host/abi_shapes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin)
+- [`src/bridge/host/active_operations.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin)
+- [`src/bridge/host/active_operations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin)
+- [`src/bridge/host/animation_lifecycle.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin)
+- [`src/bridge/host/animation_recording.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin)
+- [`src/bridge/host/animation_recording_playback.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin)
+- [`src/bridge/host/animation_recording_playback_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin)
+- [`src/bridge/host/animation_reload.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin)
+- [`src/bridge/host/animation_selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_selection.odin)
+- [`src/bridge/host/animation_values_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin)
+- [`src/bridge/host/animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations.odin)
+- [`src/bridge/host/animations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin)
+- [`src/bridge/host/bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin)
+- [`src/bridge/host/builder_scheduler.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin)
+- [`src/bridge/host/builder_scheduler_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin)
+- [`src/bridge/host/content_specification.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/content_specification.odin)
+- [`src/bridge/host/dynview_native_tex_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin)
+- [`src/bridge/host/egress.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin)
+- [`src/bridge/host/mailbox_protocol_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin)
+- [`src/bridge/host/native_conic_dust_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_dust_test.odin)
+- [`src/bridge/host/native_conic_modifier_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_modifier_test.odin)
+- [`src/bridge/host/native_rolling_modifier_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin)
+- [`src/bridge/host/native_sweep_reveal_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin)
+- [`src/bridge/host/native_tool_modifier_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin)
+- [`src/bridge/host/owned_view_content.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/owned_view_content.odin)
+- [`src/bridge/host/requests.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin)
+- [`src/bridge/host/runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin)
+- [`src/bridge/host/shape_orientation_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/shape_orientation_test.odin)
+- [`src/bridge/host/terminal_callbacks.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_callbacks.odin)
+- [`src/bridge/host/terminal_highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting.odin)
+- [`src/bridge/host/terminal_highlighting_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting_test.odin)
+- [`src/bridge/host/terminal_host.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin)
+- [`src/bridge/host/terminal_interactive.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_interactive.odin)
+- [`src/bridge/host/tick_slots.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin)
+- [`src/bridge/host/view_snapshot_arena_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin)
+- [`src/bridge/host/view_snapshot_publication.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin)
+- [`src/bridge/host/view_snapshot_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin)
+- [`src/bridge/host/view_snapshot_validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin)
 
 ## Constants
 
@@ -59,7 +59,7 @@ Source: [`src/bridge/host`](https://github.com/derekshoneycutt/Euclid/blob/31135
 JULIA_EVENT_HANDLERS :: [Julia_Event_Kind]Julia_Event_Handler{.Initialized = nil, .Invoke_Complete = nil, .Animation_Tick_Complete = julia_event_on_animation_tick, .Shutdown_Complete = julia_event_on_shutdown}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L205)
 
 Dispatch table mapping each Julia event kind to its completion handler.
 Initialized and Invoke_Complete need no handler and map to nil.
@@ -72,7 +72,7 @@ Initialized and Invoke_Complete need no handler and map to nil.
 Julia_Request_Kind :: bridgemodel.Julia_Request_Kind
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L214)
 
 Core owns service storage because Euclid_General_State holds a concrete service pointer.
 This package owns queue policy, worker behavior, publication, and lifecycle transitions.
@@ -87,7 +87,7 @@ This package owns queue policy, worker behavior, publication, and lifecycle tran
 accept_animation_lifecycle_completion :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Lifecycle_Completed) -> (: Julia_Event, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L269)
 
 Accept one exact lifecycle completion and release its bounded transaction slot.
 
@@ -99,7 +99,7 @@ Accept one exact lifecycle completion and release its bounded transaction slot.
 accept_animation_lifecycle_event :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L255)
 
 Apply lifecycle completion metadata without classifying rollback as transport failure.
 
@@ -111,7 +111,7 @@ Apply lifecycle completion metadata without classifying rollback as transport fa
 accept_animation_tick_completion :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Tick_Completed) -> (: Julia_Event, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L215)
 
 Validate and normalize one checked tick completion.
 
@@ -123,7 +123,7 @@ Validate and normalize one checked tick completion.
 accept_julia_event :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L485)
 
 Apply one worker event to display-owned lifecycle and completion metadata.
 View and animation events release their single-pending submission guards while
@@ -137,7 +137,7 @@ payload slots retain the completed data.
 acknowledge_actor_animation_reset :: proc(host: ^Julia_Runtime_Host, request_id: u64, accepted: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L499)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L499)
 
 Return native reset completion to the supervisor and await its exact result.
 
@@ -149,7 +149,7 @@ Return native reset completion to the supervisor and await its exact result.
 activate_julia_interface_reload_candidate :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L425)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L425)
 
 Activate and commit one prepared candidate generation through the supervisor.
 
@@ -161,7 +161,7 @@ Activate and commit one prepared candidate generation through the supervisor.
 active_conic_sequences_reject_shared_tool_conflicts_and_cancel :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L483)
 
 Conic tool claims reject overlap and cancellation retains a correlated result.
 
@@ -173,7 +173,7 @@ Conic tool claims reject overlap and cancellation retains a correlated result.
 active_conic_sequences_reveal_progressively_and_preserve_final_frontiers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L447)
 
 Reveal conics at draw start and commit exact frontiers after skipped phases.
 
@@ -185,7 +185,7 @@ Reveal conics at draw start and commit exact frontiers after skipped phases.
 active_construction_claims_resolve_pen_and_compass_joints :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L40)
 
 Keep native construction conflicts attached to the physical tool joints.
 
@@ -197,7 +197,7 @@ Keep native construction conflicts attached to the physical tool joints.
 active_filled_circle_recipe_commits_skipped_reveal_once :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L814)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L814)
 
 Commit a filled-sector reveal when one fixed step skips its entire draw phase.
 
@@ -209,7 +209,7 @@ Commit a filled-sector reveal when one fixed step skips its entire draw phase.
 active_line_recipe_advances_geometry_and_retires_pen_contact :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L784)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L784)
 
 Commit a line's intermediate endpoint and complete native pen motion.
 
@@ -221,7 +221,7 @@ Commit a line's intermediate endpoint and complete native pen motion.
 active_modifier_claims_reject_native_and_delayed_julia_conflicts :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L957)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L957)
 
 Reject claimed Julia writes and overlapping native admission without partial effects.
 
@@ -233,7 +233,7 @@ Reject claimed Julia writes and overlapping native admission without partial eff
 active_modifier_operation_progresses_and_delivers_correlated_completion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L91)
 
 Prove admission samples immediately and fixed steps commit the final modifier pose.
 
@@ -245,7 +245,7 @@ Prove admission samples immediately and fixed steps commit the final modifier po
 active_modifier_submission_conflict_rejects_complete_scene_batch :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1022)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1022)
 
 Reject an overlapping later scene write before the captured operation has effects.
 
@@ -257,7 +257,7 @@ Reject an overlapping later scene write before the captured operation has effect
 active_modifier_submission_uses_ordered_scene_transaction :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L986)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L986)
 
 Preserve capture order and commit the time-zero pose with the surrounding scene batch.
 
@@ -269,7 +269,7 @@ Preserve capture order and commit the time-zero pose with the surrounding scene 
 active_native_outcome_reuse_advances_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L194)
 
 Reuse a directly consumed native outcome slot only with a fresh generation.
 
@@ -281,7 +281,7 @@ Reuse a directly consumed native outcome slot only with a fresh generation.
 active_native_recipe_consumes_its_result_after_untracked_steps :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L156)
 
 Run a Builder-owned recipe for more than 256 steps without Julia tick intervals.
 
@@ -293,7 +293,7 @@ Run a Builder-owned recipe for more than 256 steps without Julia tick intervals.
 active_operation_acknowledge_outcome :: proc(state: ^core.Euclid_General_State, identity: operations.Active_Operation_Outcome_Identity) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L406)
 
 Release only the outcome matching a complete consumer receipt identity.
 
@@ -305,7 +305,7 @@ Release only the outcome matching a complete consumer receipt identity.
 active_operation_add_compass_joint_claims :: proc(submission: ^operations.Active_Operation_Submission_Request, state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L704)
 
 Claim both physical compass joints shared by rolling-curve recipes.
 
@@ -317,7 +317,7 @@ Claim both physical compass joints shared by rolling-curve recipes.
 active_operation_add_conic_tool_claims :: proc(submission: ^operations.Active_Operation_Submission_Request, state: ^core.Euclid_General_State, kind: modifier.Modifier_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L641)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L641)
 
 Claim the shared integrated conic apparatus for its active sequence lifetime.
 
@@ -329,7 +329,7 @@ Claim the shared integrated conic apparatus for its active sequence lifetime.
 active_operation_add_construction_tool_claims :: proc(submission: ^operations.Active_Operation_Submission_Request, state: ^core.Euclid_General_State, kind: modifier.Modifier_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L437)
 
 Add deduplicated claims for the native joints moved by a construction recipe.
 
@@ -341,7 +341,7 @@ Add deduplicated claims for the native joints moved by a construction recipe.
 active_operation_add_group_transform_claims :: proc(submission: ^operations.Active_Operation_Submission_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L578)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L578)
 
 Claim every moved point and the optional analytic orientation host.
 
@@ -353,7 +353,7 @@ Claim every moved point and the optional analytic orientation host.
 active_operation_add_highlight_tool_claims :: proc(submission: ^operations.Active_Operation_Submission_Request, state: ^core.Euclid_General_State, kind: modifier.Modifier_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L714)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L714)
 
 Claim physical joints for complete Terminal highlight sequences.
 
@@ -365,7 +365,7 @@ Claim physical joints for complete Terminal highlight sequences.
 active_operation_add_modifier_claims :: proc(submission: ^operations.Active_Operation_Submission_Request, modifier_kind: modifier.Modifier_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L656)
 
 Claim modifier-owned entities while excluding circle tool sentinels.
 
@@ -377,7 +377,7 @@ Claim modifier-owned entities while excluding circle tool sentinels.
 active_operation_add_modifier_tool_claims :: proc(submission: ^operations.Active_Operation_Submission_Request, state: ^core.Euclid_General_State, kind: modifier.Modifier_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L624)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L624)
 
 Claim every specialized apparatus owned by a submitted native modifier.
 
@@ -389,7 +389,7 @@ Claim every specialized apparatus owned by a submitted native modifier.
 active_operation_add_polygon_trace_claims :: proc(state: ^core.Euclid_General_State, submission: ^operations.Active_Operation_Submission_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L503)
 
 Claim the polygon host, ordered vertices, and pen joints for the trace lifetime.
 
@@ -401,7 +401,7 @@ Claim the polygon host, ordered vertices, and pen joints for the trace lifetime.
 active_operation_add_request_claim :: proc(submission: ^operations.Active_Operation_Submission_Request, entity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L460)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L460)
 
 Add one nonzero entity claim without duplicating an existing identity.
 
@@ -413,7 +413,7 @@ Add one nonzero entity claim without duplicating an existing identity.
 active_operation_add_rolling_tool_claims :: proc(submission: ^operations.Active_Operation_Submission_Request, state: ^core.Euclid_General_State, kind: modifier.Modifier_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L681)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L681)
 
 Claim shared rolling apparatus so concurrent operations cannot race its guide.
 
@@ -425,7 +425,7 @@ Claim shared rolling apparatus so concurrent operations cannot race its guide.
 active_operation_cancel_on_display :: proc(state: ^core.Euclid_General_State, handle: operations.Active_Operation_Handle) -> operations.Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L348)
 
 Cancel one operation without discarding its correlated terminal result.
 
@@ -437,7 +437,7 @@ Cancel one operation without discarding its correlated terminal result.
 active_operation_commit_generation_transition :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, terminal_generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L210)
 
 Retire native writers and audio only after the Julia lifecycle commit succeeds.
 
@@ -449,7 +449,7 @@ Retire native writers and audio only after the Julia lifecycle commit succeeds.
 active_operation_consume_native_outcome :: proc(state: ^core.Euclid_General_State, handle: operations.Active_Operation_Outcome_Handle) -> (: operations.Active_Operation_Outcome, : operations.Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L425)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L425)
 
 Consume one Builder-owned result directly without entering Julia egress.
 
@@ -461,7 +461,7 @@ Consume one Builder-owned result directly without entering Julia egress.
 active_operation_duplicate_outcome_receipt_is_idempotent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1121)
 
 Accept an exact duplicate receipt without disturbing other outcome slots.
 
@@ -473,7 +473,7 @@ Accept an exact duplicate receipt without disturbing other outcome slots.
 active_operation_finish :: proc(state: ^core.Euclid_General_State, handle: operations.Active_Operation_Handle, outcome: operations.Active_Operation_Outcome_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L329)
 
 Publish one terminal result, clear its audio source, and release execution claims.
 
@@ -485,7 +485,7 @@ Publish one terminal result, clear its audio source, and release execution claim
 active_operation_group_transform_from_abi :: proc(request: Bridge_Active_Group_Transform_Request) -> operations.Active_Operation_Group_Transform {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L554)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L554)
 
 Convert the fixed C snapshot into the native operation-owned group payload.
 
@@ -497,7 +497,7 @@ Convert the fixed C snapshot into the native operation-owned group payload.
 active_operation_lifecycle_commit_retires_and_retains_outcome :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L907)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L907)
 
 Retire session operations only after lifecycle success and retain their results.
 
@@ -509,7 +509,7 @@ Retire session operations only after lifecycle success and retain their results.
 active_operation_lifecycle_failure_preserves_claims_and_activity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L830)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L830)
 
 Preserve live claims and native sound sources when lifecycle admission fails.
 
@@ -521,7 +521,7 @@ Preserve live claims and native sound sources when lifecycle admission fails.
 active_operation_outcome_abi_layouts_match_fixed_field_widths :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L20)
 
 Keep native outcomes and exact receipts safe for their Julia isbits transfers.
 
@@ -533,7 +533,7 @@ Keep native outcomes and exact receipts safe for their Julia isbits transfers.
 active_operation_outcome_acknowledgment_retries_display_backpressure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1173)
 
 Keep Julia's result queued when the display acknowledgment mailbox is full.
 
@@ -545,7 +545,7 @@ Keep Julia's result queued when the display acknowledgment mailbox is full.
 active_operation_outcome_delivery_preserves_closed_mailbox_result :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1146)
 
 Keep an outcome reserved when the Julia inbox closes before publication.
 
@@ -557,7 +557,7 @@ Keep an outcome reserved when the Julia inbox closes before publication.
 active_operation_outcome_delivery_retries_after_full_mailbox :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1050)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1050)
 
 Retry a retained terminal outcome after mailbox capacity returns.
 
@@ -569,7 +569,7 @@ Retry a retained terminal outcome after mailbox capacity returns.
 active_operation_outcome_delivery_retries_and_waits_for_receipt :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1082)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1082)
 
 Keep an acknowledged outcome retained until its receipt returns to display ownership.
 
@@ -581,7 +581,7 @@ Keep an acknowledged outcome retained until its receipt returns to display owner
 active_operation_polygon_trace_from_abi :: proc(request: Bridge_Active_Polygon_Trace_Request) -> operations.Active_Operation_Polygon_Trace {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L486)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L486)
 
 Copy the fixed ABI polygon vertices into operation-owned storage.
 
@@ -593,7 +593,7 @@ Copy the fixed ABI polygon vertices into operation-owned storage.
 active_operation_prepare_admission :: proc(state: ^core.Euclid_General_State, reservation: operations.Active_Operation_Reservation, submission: operations.Active_Operation_Submission_Request) -> operations.Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L68)
 
 Reject conflicts or commit the required time-zero sample before activation.
 
@@ -605,7 +605,7 @@ Reject conflicts or commit the required time-zero sample before activation.
 active_operation_reject_reservation :: proc(state: ^core.Euclid_General_State, reservation: operations.Active_Operation_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L96)
 
 Preserve the failed correlation while rolling back its uncommitted execution slot.
 
@@ -617,7 +617,7 @@ Preserve the failed correlation while rolling back its uncommitted execution slo
 active_operation_reload_enter_rollback_preserves_live_operation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L868)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L868)
 
 Keep native operation ownership when a candidate fails after native reset.
 
@@ -629,7 +629,7 @@ Keep native operation ownership when a candidate fails after native reset.
 active_operation_retire_animation_generation :: proc(state: ^core.Euclid_General_State, animation_generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L368)
 
 Cancel every operation owned by one committed animation generation.
 
@@ -641,7 +641,7 @@ Cancel every operation owned by one committed animation generation.
 active_operation_retire_session :: proc(state: ^core.Euclid_General_State, session_generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L387)
 
 Cancel every operation owned by one Terminal session after its close commits.
 
@@ -653,7 +653,7 @@ Cancel every operation owned by one Terminal session after its close commits.
 active_operation_start_reserved_modifier :: proc(state: ^core.Euclid_General_State, reservation: operations.Active_Operation_Reservation, submission: operations.Active_Operation_Submission_Request) -> (: operations.Active_Operation_Reservation, : operations.Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L40)
 
 Commit a reserved native operation's initial sample before making it live.
 
@@ -665,7 +665,7 @@ Commit a reserved native operation's initial sample before making it live.
 active_operation_submit_modifier :: proc(state: ^core.Euclid_General_State, submission: operations.Active_Operation_Submission_Request) -> (: operations.Active_Operation_Reservation, : operations.Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L23)
 
 Reserve, copy, and publish one modifier-backed operation at time zero.
 
@@ -677,7 +677,7 @@ Reserve, copy, and publish one modifier-backed operation at time zero.
 active_operation_terminal_close_retains_cancellation_outcome :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L940)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L940)
 
 A committed Terminal close cancels its operations without dropping outcomes.
 
@@ -689,7 +689,7 @@ A committed Terminal close cancels its operations without dropping outcomes.
 active_operation_test_abi_request :: proc(entity: u64) -> Bridge_Native_Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1373)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1373)
 
 Build one ABI recipe for a one-second unit point translation.
 
@@ -701,7 +701,7 @@ Build one ABI recipe for a one-second unit point translation.
 active_operation_test_advance_recipe_steps :: proc(state: ^core.Euclid_General_State, count: int, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1421)
 
 Advance one native recipe and its particle consumer through fixed-step boundaries.
 
@@ -713,7 +713,7 @@ Advance one native recipe and its particle consumer through fixed-step boundarie
 active_operation_test_begin_julia_batch :: proc(state: ^core.Euclid_General_State, batch: ^bridge_scene.Scene_Command_Batch, runtime_generation: u64 = 3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1359)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1359)
 
 Begin one Julia scene transaction with matching active-operation generations.
 
@@ -725,7 +725,7 @@ Begin one Julia scene transaction with matching active-operation generations.
 active_operation_test_begin_lifecycle_operation :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id, other_audio_id: u64) -> operations.Active_Operation_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1431)
 
 Start one claimed native operation and seed independent activity sources.
 
@@ -737,7 +737,7 @@ Start one claimed native operation and seed independent activity sources.
 active_operation_test_capture_conic :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id: u64, request: Bridge_Native_Modifier_Request) -> operations.Active_Operation_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L623)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L623)
 
 Capture the ABI request and verify both host and apparatus are claimed.
 
@@ -749,7 +749,7 @@ Capture the ABI request and verify both host and apparatus are claimed.
 active_operation_test_claim :: proc(entity: u64) -> operations.Active_Operation_Claim {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1520)
 
 Return the entity claim used by modifier-backed point operations.
 
@@ -761,7 +761,7 @@ Return the entity claim used by modifier-backed point operations.
 active_operation_test_close_mailbox :: proc(state: ^core.Euclid_General_State, service: ^bridgemodel.Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1506)
 
 Close test transport and detach it before the state owner is destroyed.
 
@@ -773,7 +773,7 @@ Close test transport and detach it before the state owner is destroyed.
 active_operation_test_create_conic_host :: proc(t: ^testing.T, state: ^core.Euclid_General_State, parabola: bool) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L596)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L596)
 
 Create one hidden analytic host with the exact selected conic parameters.
 
@@ -785,7 +785,7 @@ Create one hidden analytic host with the exact selected conic parameters.
 active_operation_test_create_conic_tools :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L518)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L518)
 
 Create the fixed conic apparatus that the active recipes exclusively claim.
 
@@ -797,7 +797,7 @@ Create the fixed conic apparatus that the active recipes exclusively claim.
 active_operation_test_create_rolling_tools :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L678)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L678)
 
 Create the shared apparatus required by both active rolling families.
 
@@ -809,7 +809,7 @@ Create the shared apparatus required by both active rolling families.
 active_operation_test_destroy :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1514)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1514)
 
 Release the interface and inline active-operation storage owned by the test state.
 
@@ -821,7 +821,7 @@ Release the interface and inline active-operation storage owned by the test stat
 active_operation_test_expect_conic_completion :: proc(t: ^testing.T, state: ^core.Euclid_General_State, hosts: [2]u64, parabola, hyperbola: operations.Active_Operation_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L654)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L654)
 
 Check final analytic geometry, selected contacts, visibility and receipts.
 
@@ -833,7 +833,7 @@ Check final analytic geometry, selected contacts, visibility and receipts.
 active_operation_test_expect_delivered_outcome :: proc(t: ^testing.T, service: ^bridgemodel.Julia_Runtime_Service, request_id: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1493)
 
 Assert one retained operation result crossed the bounded inbox intact.
 
@@ -845,7 +845,7 @@ Assert one retained operation result crossed the bounded inbox intact.
 active_operation_test_expect_live_claim :: proc(t: ^testing.T, state: ^core.Euclid_General_State, handle: operations.Active_Operation_Handle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1577)
 
 Assert one live execution still owns its exclusive entity claim.
 
@@ -857,7 +857,7 @@ Assert one live execution still owns its exclusive entity claim.
 active_operation_test_expect_no_native_outcome_egress :: proc(t: ^testing.T, state: ^core.Euclid_General_State, service: ^bridgemodel.Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1475)
 
 Verify native completion stays available for direct display-owner consumption.
 
@@ -869,7 +869,7 @@ Verify native completion stays available for direct display-owner consumption.
 active_operation_test_expect_no_native_progress_egress :: proc(t: ^testing.T, state: ^core.Euclid_General_State, service: ^bridgemodel.Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1465)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1465)
 
 Verify native progress is never published through the Julia inbox.
 
@@ -881,7 +881,7 @@ Verify native progress is never published through the Julia inbox.
 active_operation_test_expect_outcome :: proc(t: ^testing.T, state: ^core.Euclid_General_State, handle: operations.Active_Operation_Outcome_Handle, expected: operations.Active_Operation_Outcome_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1562)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1562)
 
 Verify one correlated result and release its bounded delivery reservation.
 
@@ -893,7 +893,7 @@ Verify one correlated result and release its bounded delivery reservation.
 active_operation_test_fill_mailbox :: proc(t: ^testing.T, service: ^bridgemodel.Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1454)
 
 Keep the Julia inbox occupied until the outcome pump reports backpressure.
 
@@ -905,7 +905,7 @@ Keep the Julia inbox occupied until the outcome pump reports backpressure.
 active_operation_test_immediate_reuse :: proc(t: ^testing.T, state: ^core.Euclid_General_State, entity: u64, claim: operations.Active_Operation_Claim) -> operations.Active_Operation_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1547)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1547)
 
 Reuse a completed execution slot while its prior outcome remains pending.
 
@@ -917,7 +917,7 @@ Reuse a completed execution slot while its prior outcome remains pending.
 active_operation_test_publish_native_outcome :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id: u64) -> operations.Active_Operation_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1402)
 
 Submit one immediate native operation for direct outcome-ownership tests.
 
@@ -929,7 +929,7 @@ Submit one immediate native operation for direct outcome-ownership tests.
 active_operation_test_publish_outcome :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id: u64) -> operations.Active_Operation_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1384)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1384)
 
 Create one completed outcome for nonblocking mailbox-delivery tests.
 
@@ -941,7 +941,7 @@ Create one completed outcome for nonblocking mailbox-delivery tests.
 active_operation_test_reject_julia_write :: proc(t: ^testing.T, state: ^core.Euclid_General_State, entity: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1591)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1591)
 
 Capture an in-flight Julia write, then verify its later commit sees native claims.
 
@@ -953,7 +953,7 @@ Capture an in-flight Julia write, then verify its later commit sees native claim
 active_operation_test_release_mailbox_item :: proc(t: ^testing.T, service: ^bridgemodel.Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1485)
 
 Release one delayed consumer message and return its typed outcome when present.
 
@@ -965,7 +965,7 @@ Release one delayed consumer message and return its typed outcome when present.
 active_operation_test_state :: proc() -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1228)
 
 Create the minimal display state required by modifier-backed operation tests.
 
@@ -977,7 +977,7 @@ Create the minimal display state required by modifier-backed operation tests.
 active_operation_test_submission :: proc(request_id: u64, request: modifier.Modifier_Request, claim: operations.Active_Operation_Claim) -> operations.Active_Operation_Submission_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1529)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1529)
 
 Assemble borrowed submission input for one bounded modifier admission.
 
@@ -989,7 +989,7 @@ Assemble borrowed submission input for one bounded modifier admission.
 active_operation_test_submit_conic :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id: u64, kind: modifier.Modifier_Kind) -> (: u64, : operations.Active_Operation_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L568)
 
 Submit one host-bound conic sequence through ordinary captured admission.
 
@@ -1001,7 +1001,7 @@ Submit one host-bound conic sequence through ordinary captured admission.
 active_point_recipe_advances_transactionally_and_completes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L130)
 
 Advance a point recipe across fixed steps and release its claims on completion.
 
@@ -1013,7 +1013,7 @@ Advance a point recipe across fixed steps and release its claims on completion.
 active_point_recipe_cancellation_retains_partial_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L215)
 
 Keep committed point geometry while cancelling before the native recipe completes.
 
@@ -1025,7 +1025,7 @@ Keep committed point geometry while cancelling before the native recipe complete
 active_polygon_trace_reveal_capacity_rejects_atomically :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L327)
 
 Reject a full reveal-capacity transaction without advancing or duplicating its effect.
 
@@ -1037,7 +1037,7 @@ Reject a full reveal-capacity transaction without advancing or duplicating its e
 active_polygon_trace_reveals_once_and_finishes_native :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L302)
 
 Commit a skipped reveal boundary once and finish with visible geometry and raised pen.
 
@@ -1049,7 +1049,7 @@ Commit a skipped reveal boundary once and finish with visible geometry and raise
 active_recipe_test_filled_circle_request :: proc(t: ^testing.T, state: ^core.Euclid_General_State) -> modifier.Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1286)
 
 Create the real filled-circle host and compass geometry used by recipe tests.
 
@@ -1061,7 +1061,7 @@ Create the real filled-circle host and compass geometry used by recipe tests.
 active_recipe_test_polygon_targets :: proc(submission: ^operations.Active_Operation_Submission_Request, polygon: shapemodel.Shape_Triangle_Handle, positions: [3]geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L281)
 
 Copy all ordered polygon identities and activation positions into the request.
 
@@ -1073,7 +1073,7 @@ Copy all ordered polygon identities and activation positions into the request.
 active_recipe_test_submit_filled_circle :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id: u64) -> (: operations.Active_Operation_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1270)
 
 Reserve one filled-circle recipe with claims for its host and compass joints.
 
@@ -1085,7 +1085,7 @@ Reserve one filled-circle recipe with claims for its host and compass joints.
 active_recipe_test_submit_line :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id: u64) -> (: bridge_scene.Bridge_Shape_Line_Result, : operations.Active_Operation_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1320)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1320)
 
 Reserve a real line recipe with claims for its host, endpoints, and pen.
 
@@ -1097,7 +1097,7 @@ Reserve a real line recipe with claims for its host, endpoints, and pen.
 active_recipe_test_submit_point :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id: u64, consumer: operations.Active_Operation_Consumer = .Julia) -> (: u64, : operations.Active_Operation_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L1235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L1235)
 
 Reserve one real point recipe with an exclusive pen claim for integration tests.
 
@@ -1109,7 +1109,7 @@ Reserve one real point recipe with an exclusive pen claim for integration tests.
 active_recipe_test_submit_polygon :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id: u64) -> (: u64, : operations.Active_Operation_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L236)
 
 Reserve an ordered native polygon trace with an exclusive pen claim.
 
@@ -1121,7 +1121,7 @@ Reserve an ordered native polygon trace with an exclusive pen claim.
 active_rolling_sequences_commit_exact_frontiers_after_skipped_phases :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L354)
 
 Keep native rolling sequences bounded to one guide and both compass joints.
 
@@ -1133,7 +1133,7 @@ Keep native rolling sequences bounded to one guide and both compass joints.
 active_rolling_test_claims_cover_tools :: proc(t: ^testing.T, state: ^core.Euclid_General_State, submission: operations.Active_Operation_Submission_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L737)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L737)
 
 Assert the operation claims its rolling guide and shared compass joints.
 
@@ -1145,7 +1145,7 @@ Assert the operation claims its rolling guide and shared compass joints.
 active_rolling_test_marker_is_valid :: proc(t: ^testing.T, state: ^core.Euclid_General_State, batch: ^bridge_scene.Scene_Command_Batch, marker: ^bridge_scene.Scene_Command, submission: operations.Active_Operation_Submission_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L762)
 
 Verify the marker's initial samples and same-batch claim isolation.
 
@@ -1157,7 +1157,7 @@ Verify the marker's initial samples and same-batch claim isolation.
 active_rolling_test_submit :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request_id: u64, request: Bridge_Native_Modifier_Request) -> operations.Active_Operation_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L706)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L706)
 
 Capture and commit one ABI rolling sequence through normal Julia batch admission.
 
@@ -1169,7 +1169,7 @@ Capture and commit one ABI rolling sequence through normal Julia batch admission
 active_trochoid_sequence_commits_internal_ring_endpoint :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations_test.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations_test.odin#L401)
 
 Preserve internal-ring semantics and exact completion through native admission.
 
@@ -1181,7 +1181,7 @@ Preserve internal-ring semantics and exact completion through native admission.
 advance_active_operations :: proc(state: ^core.Euclid_General_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L106)
 
 Advance each eligible operation once in ascending stable slot order.
 
@@ -1193,7 +1193,7 @@ Advance each eligible operation once in ascending stable slot order.
 advance_animation_reset_cooldown :: proc(state: ^core.Euclid_General_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L634)
 
 Decrement display-owned reset cooldown independently of Julia work.
 
@@ -1205,7 +1205,7 @@ Decrement display-owned reset cooldown independently of Julia work.
 advance_one_active_operation :: proc(state: ^core.Euclid_General_State, handle: operations.Active_Operation_Handle, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L126)
 
 Preflight one candidate sample and accept its clock only after scene commit.
 
@@ -1217,7 +1217,7 @@ Preflight one candidate sample and accept its clock only after scene commit.
 animation_clear_header_after_navigation :: proc(state: ^core.Euclid_General_State, selecting: bool, request_floor: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L230)
 
 Clear instructions only after a committed selection, never for a restart.
 
@@ -1229,7 +1229,7 @@ Clear instructions only after a committed selection, never for a restart.
 animation_completed_dense_scene_batch_preserves_atomic_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L434)
 
 Dense figures fit one bounded atomic batch without expanding immutable-state writes.
 
@@ -1241,7 +1241,7 @@ Dense figures fit one bounded atomic batch without expanding immutable-state wri
 animation_completed_publication_is_transactional_and_not_elapsed_time :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L518)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L518)
 
 Completion publication preserves authored time and failure leaves the held scene intact.
 
@@ -1253,7 +1253,7 @@ Completion publication preserves authored time and failure leaves the held scene
 animation_completed_results_require_current_held_intent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L469)
 
 Reject completion results after Play, reset, selection, generation or sequence changes.
 
@@ -1265,7 +1265,7 @@ Reject completion results after Play, reset, selection, generation or sequence c
 animation_completion_test_log :: proc(data: rawptr, level: log.Level, _: string, _: log.Options, _ := #caller_location) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L508)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L508)
 
 Count expected publication diagnostics without using the failing test logger.
 
@@ -1277,7 +1277,7 @@ Count expected publication diagnostics without using the failing test logger.
 animation_content_invocation_value :: proc(state: ^core.Euclid_General_State, operation: bridgemodel.Animation_Operation) -> (: ^contentdata.Animation_Content_Specification, : u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/content_specification.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/content_specification.odin#L46)
 
 Select an invocation-owned value, never resolving from mutable selection during Exit.
 
@@ -1289,7 +1289,7 @@ Select an invocation-owned value, never resolving from mutable selection during 
 animation_header_request_floor :: proc(service: ^Julia_Runtime_Service, selecting: bool) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L220)
 
 Snapshot pre-transition header traffic so newly selected content remains eligible.
 
@@ -1301,7 +1301,7 @@ Snapshot pre-transition header traffic so newly selected content remains eligibl
 animation_header_survives_restart_and_clears_on_selection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L410)
 
 Verify restart retains the header while committed navigation invalidates it.
 
@@ -1313,7 +1313,7 @@ Verify restart retains the header while committed navigation invalidates it.
 animation_lifecycle_completion_accepts_terminal_outcomes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L282)
 
 Both commit and rollback close the exact lifecycle transaction exactly once.
 
@@ -1325,7 +1325,7 @@ Both commit and rollback close the exact lifecycle transaction exactly once.
 animation_lifecycle_completion_matches :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Lifecycle_Completed) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L239)
 
 Match one lifecycle completion to the exact completed transaction and active request.
 
@@ -1337,7 +1337,7 @@ Match one lifecycle completion to the exact completed transaction and active req
 animation_lifecycle_completion_rejects_stale_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L299)
 
 Stale lifecycle identity cannot release the transaction; reservations remain bounded at one.
 
@@ -1349,7 +1349,7 @@ Stale lifecycle identity cannot release the transaction; reservations remain bou
 animation_lifecycle_intent_matches :: proc(service: ^Julia_Runtime_Service, slot: ^bridgemodel.Animation_Lifecycle_Slot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L271)
 
 Verify frozen lifecycle intent still matches display-prepared authoritative state.
 
@@ -1361,7 +1361,7 @@ Verify frozen lifecycle intent still matches display-prepared authoritative stat
 animation_lifecycle_invocation_allowed :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, operation: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L418)
 
 Validate one lifecycle call and consume candidate-load failure injection.
 
@@ -1373,7 +1373,7 @@ Validate one lifecycle call and consume candidate-load failure injection.
 animation_lifecycle_request_owns_slot :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Animation_Lifecycle_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L259)
 
 Verify one typed request owns the pending lifecycle transaction incarnation.
 
@@ -1385,7 +1385,7 @@ Verify one typed request owns the pending lifecycle transaction incarnation.
 animation_lifecycle_reset_result :: proc(service: ^Julia_Runtime_Service, operation: i32, reset_succeeded: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L406)
 
 Apply one deterministic post-reset failure before lifecycle commit.
 
@@ -1397,7 +1397,7 @@ Apply one deterministic post-reset failure before lifecycle commit.
 animation_lifecycle_update_needed :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L642)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L642)
 
 Return whether rare lifecycle work must quiesce asynchronous ticks.
 
@@ -1409,7 +1409,7 @@ Return whether rare lifecycle work must quiesce asynchronous ticks.
 animation_lifecycle_work_pending :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L661)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L661)
 
 Report lifecycle intent even when the display pose temporarily gates its commit.
 
@@ -1421,7 +1421,7 @@ Report lifecycle intent even when the display pose temporarily gates its commit.
 animation_prepare_lifecycle_host_context :: proc(service: ^Julia_Runtime_Service, generation: u64, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L359)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L359)
 
 Bind callback-scoped content and header requests to the candidate generation.
 
@@ -1433,7 +1433,7 @@ Bind callback-scoped content and header requests to the candidate generation.
 animation_prepare_tick_scene_batch :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^bridgemodel.Animation_Tick_Slot, request: bridgemodel.Animation_Tick_Requested) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L559)
 
 Prepare one tick's immutable scene batch and callback-scoped header generation.
 
@@ -1445,7 +1445,7 @@ Prepare one tick's immutable scene batch and callback-scoped header generation.
 animation_recording_begin :: proc(state: ^appcore.Euclid_General_State, take_generation: u64, bridge: recording.Recording_Action_Bridge) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L8)
 
 Open a recording and append its ordered initial clear as one admission.
 
@@ -1457,7 +1457,7 @@ Open a recording and append its ordered initial clear as one admission.
 animation_recording_cancel :: proc(state: ^appcore.Euclid_General_State, token: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L59)
 
 Cancel a preflight reservation after native shape reservation fails.
 
@@ -1469,7 +1469,7 @@ Cancel a preflight reservation after native shape reservation fails.
 animation_recording_close :: proc(state: ^appcore.Euclid_General_State, take_generation: u64) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L205)
 
 Close take membership immediately and queue the ordered finalization request.
 
@@ -1481,7 +1481,7 @@ Close take membership immediately and queue the ordered finalization request.
 animation_recording_collection_lookup :: proc(state: ^appcore.Euclid_General_State, name: cstring, occurrence: u32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L259)
 
 Queue exact-name Collection occurrence lookup in the existing worker lane.
 
@@ -1493,7 +1493,7 @@ Queue exact-name Collection occurrence lookup in the existing worker lane.
 animation_recording_commit :: proc(state: ^appcore.Euclid_General_State, token: u64, bridge: recording.Recording_Action_Bridge) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L42)
 
 Commit a typed action after successful Terminal FIFO admission.
 
@@ -1505,7 +1505,7 @@ Commit a typed action after successful Terminal FIFO admission.
 animation_recording_playback_abort_hyperbola_creation :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, reservation: operations.Active_Operation_Reservation, previous_tool: shapemodel.Shape_Hyperbola_Tool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1609)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1609)
 
 Restore the shared tool and reject a failed hyperbola publication.
 
@@ -1517,7 +1517,7 @@ Restore the shared tool and reject a failed hyperbola publication.
 animation_recording_playback_abort_parabola_creation :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, reservation: operations.Active_Operation_Reservation, previous_tool: shapemodel.Shape_Parabola_Tool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1451)
 
 Restore the shared tool and reject a failed parabola publication.
 
@@ -1529,7 +1529,7 @@ Restore the shared tool and reject a failed parabola publication.
 animation_recording_playback_activate :: proc(state: ^appcore.Euclid_General_State, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L344)
 
 Start the loaded scheduler when its segment reaches the Terminal FIFO head.
 
@@ -1541,7 +1541,7 @@ Start the loaded scheduler when its segment reaches the Terminal FIFO head.
 animation_recording_playback_add_claim :: proc(submission: ^operations.Active_Operation_Submission_Request, identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2510)
 
 Add one nonzero playback target to the fixed construction claim set.
 
@@ -1553,7 +1553,7 @@ Add one nonzero playback target to the fixed construction claim set.
 animation_recording_playback_admit_recipe :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, plan: Playback_Recipe_Plan) -> Playback_Start_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2549)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2549)
 
 Admit the recipe's initial sample before recording fresh local identities.
 
@@ -1565,7 +1565,7 @@ Admit the recipe's initial sample before recording fresh local identities.
 animation_recording_playback_admit_staged :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L62)
 
 Admit a staged Library recording only after the null lifecycle owner commits.
 
@@ -1577,7 +1577,7 @@ Admit a staged Library recording only after the null lifecycle owner commits.
 animation_recording_playback_advance_action :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L722)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L722)
 
 Complete one action or publish the terminal event for a fully drained take.
 
@@ -1589,7 +1589,7 @@ Complete one action or publish the terminal event for a fully drained take.
 animation_recording_playback_advance_wait :: proc(playback: ^recording.Playback, action: recording.Recording_Action, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L850)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L850)
 
 Advance one explicit wait action or fail an invalid copied payload.
 
@@ -1601,7 +1601,7 @@ Advance one explicit wait action or fail an invalid copied payload.
 animation_recording_playback_apply_completed_action :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L271)
 
 Apply one permanent recording action directly to the final world figure.
 
@@ -1613,7 +1613,7 @@ Apply one permanent recording action directly to the final world figure.
 animation_recording_playback_cancel :: proc(state: ^appcore.Euclid_General_State, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L355)
 
 Request native cancellation without touching state owned by the display thread.
 
@@ -1625,7 +1625,7 @@ Request native cancellation without touching state owned by the display thread.
 animation_recording_playback_cancel_on_display :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2788)
 
 Cancel a live operation, hide partial playback geometry, and retire the request.
 
@@ -1637,7 +1637,7 @@ Cancel a live operation, hide partial playback geometry, and retire the request.
 animation_recording_playback_circle_request :: proc(state: ^appcore.Euclid_General_State, action: recording.Recording_Action, entity: u64) -> (: modifier.Modifier_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2419)
 
 Build circle input with the live compass joints required by its native recipe.
 
@@ -1649,7 +1649,7 @@ Build circle input with the live compass joints required by its native recipe.
 animation_recording_playback_circle_start :: proc(action: recording.Recording_Action) -> (: geometry.Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2740)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2740)
 
 Recreate the start point from the signed circle angle without changing its sweep.
 
@@ -1661,7 +1661,7 @@ Recreate the start point from the signed circle angle without changing its sweep
 animation_recording_playback_claim_action :: proc(playback: ^recording.Playback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L788)
 
 Claim the next validated action or complete a fully drained playback.
 
@@ -1673,7 +1673,7 @@ Claim the next validated action or complete a fully drained playback.
 animation_recording_playback_clear_active_operation :: proc(playback: ^recording.Playback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L958)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L958)
 
 Release the in-flight reservation identity after consuming its terminal result.
 
@@ -1685,7 +1685,7 @@ Release the in-flight reservation identity after consuming its terminal result.
 animation_recording_playback_clear_created :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L889)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L889)
 
 Hide all hosts introduced earlier by this take's clear action.
 
@@ -1697,7 +1697,7 @@ Hide all hosts introduced earlier by this take's clear action.
 animation_recording_playback_clear_initial :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L866)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L866)
 
 Clear the caller-provided Terminal-managed hosts before the first saved action.
 
@@ -1709,7 +1709,7 @@ Clear the caller-provided Terminal-managed hosts before the first saved action.
 animation_recording_playback_collect_operation :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L918)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L918)
 
 Confirm one active native operation before advancing the recording cursor.
 
@@ -1721,7 +1721,7 @@ Confirm one active native operation before advancing the recording cursor.
 animation_recording_playback_complete_circle :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L573)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L573)
 
 Create one completed circle with its original signed sweep.
 
@@ -1733,7 +1733,7 @@ Create one completed circle with its original signed sweep.
 animation_recording_playback_complete_clear :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L360)
 
 Clear completed-created geometry without replaying a Clear action's tools.
 
@@ -1745,7 +1745,7 @@ Clear completed-created geometry without replaying a Clear action's tools.
 animation_recording_playback_complete_curve :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L702)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L702)
 
 Create each permanent curve/conic directly for the completed figure.
 
@@ -1757,7 +1757,7 @@ Create each permanent curve/conic directly for the completed figure.
 animation_recording_playback_complete_cycloid :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L383)
 
 Create a completed cycloid and register its rail identities.
 
@@ -1769,7 +1769,7 @@ Create a completed cycloid and register its rail identities.
 animation_recording_playback_complete_hyperbola :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L499)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L499)
 
 Create a completed hyperbola and register its host identity.
 
@@ -1781,7 +1781,7 @@ Create a completed hyperbola and register its host identity.
 animation_recording_playback_complete_label :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L601)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L601)
 
 Create a label from exact saved source and register its native host.
 
@@ -1793,7 +1793,7 @@ Create a label from exact saved source and register its native host.
 animation_recording_playback_complete_line :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L550)
 
 Create one completed line and retain both endpoint identities.
 
@@ -1805,7 +1805,7 @@ Create one completed line and retain both endpoint identities.
 animation_recording_playback_complete_parabola :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L471)
 
 Create a completed parabola and register its host identity.
 
@@ -1817,7 +1817,7 @@ Create a completed parabola and register its host identity.
 animation_recording_playback_complete_point :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L529)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L529)
 
 Create one completed point and retain its recording-local identity.
 
@@ -1829,7 +1829,7 @@ Create one completed point and retain its recording-local identity.
 animation_recording_playback_complete_polygon :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L631)
 
 Create the completed ordered polygon and register all host identities.
 
@@ -1841,7 +1841,7 @@ Create the completed ordered polygon and register all host identities.
 animation_recording_playback_complete_region :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L447)
 
 Create a completed circle region and register all its identities.
 
@@ -1853,7 +1853,7 @@ Create a completed circle region and register all its identities.
 animation_recording_playback_complete_transform :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L658)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L658)
 
 Apply one saved transform directly to fresh native target positions.
 
@@ -1865,7 +1865,7 @@ Apply one saved transform directly to fresh native target positions.
 animation_recording_playback_complete_transform_kind :: proc(transform: ^shapemodel.Shape_Transform, payload: recording.Recording_Transform_Payload) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L687)
 
 Apply one transform kind to one resolved target position.
 
@@ -1877,7 +1877,7 @@ Apply one transform kind to one resolved target position.
 animation_recording_playback_complete_trochoid :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L415)
 
 Create a completed trochoid and register its host identity.
 
@@ -1889,7 +1889,7 @@ Create a completed trochoid and register its host identity.
 animation_recording_playback_complete_visibility :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, visible: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L368)
 
 Apply completed Hide or Show state to one resolved native host.
 
@@ -1901,7 +1901,7 @@ Apply completed Hide or Show state to one resolved native host.
 animation_recording_playback_construct_region :: proc(state: ^appcore.Euclid_General_State, kind: recording.Circle_Region_Kind, input: shapes.Circle_Region_Input) -> (: shapemodel.Shape_Circle_Region_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1990)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1990)
 
 Construct a lens or lune through the matching shape-world constructor.
 
@@ -1913,7 +1913,7 @@ Construct a lens or lune through the matching shape-world constructor.
 animation_recording_playback_create_arc :: proc(world: ^shapemodel.Shape_World, action: recording.Recording_Action) -> (: shapemodel.Shape_Arc_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2754)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2754)
 
 Create the hidden zero-sweep host used by the native circle recipe.
 
@@ -1925,7 +1925,7 @@ Create the hidden zero-sweep host used by the native circle recipe.
 animation_recording_playback_create_arc_and_admit :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, predicted: shapemodel.Shape_Entity, plan: Playback_Recipe_Plan) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1127)
 
 Commit a newly created arc only after its reserved native operation admits.
 
@@ -1937,7 +1937,7 @@ Commit a newly created arc only after its reserved native operation admits.
 animation_recording_playback_create_cycloid_and_admit :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, predicted: shapemodel.Shape_Line_Handle, plan: Playback_Recipe_Plan) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1205)
 
 Publish cycloid entities only after its complete sequence reservation succeeds.
 
@@ -1949,7 +1949,7 @@ Publish cycloid entities only after its complete sequence reservation succeeds.
 animation_recording_playback_create_hyperbola_and_admit :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, predicted: shapemodel.Shape_Entity, plan: Playback_Recipe_Plan) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1544)
 
 Configure and publish the hyperbola after its branch-aware sequence is reserved.
 
@@ -1961,7 +1961,7 @@ Configure and publish the hyperbola after its branch-aware sequence is reserved.
 animation_recording_playback_create_label :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, payload: recording.Recording_Label_Payload, style: shapes.Shape_Style) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2083)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2083)
 
 Create a label and publish its identity only after reveal admission.
 
@@ -1973,7 +1973,7 @@ Create a label and publish its identity only after reveal admission.
 animation_recording_playback_create_line_and_admit :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, predicted: shapemodel.Shape_Line_Handle, plan: Playback_Recipe_Plan) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1068)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1068)
 
 Seed a collapsed line so the first visible sample interpolates from the start.
 
@@ -1985,7 +1985,7 @@ Seed a collapsed line so the first visible sample interpolates from the start.
 animation_recording_playback_create_parabola_and_admit :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, predicted: shapemodel.Shape_Entity, plan: Playback_Recipe_Plan) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1388)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1388)
 
 Configure and publish the parabola only after its complete sequence is reserved.
 
@@ -1997,7 +1997,7 @@ Configure and publish the parabola only after its complete sequence is reserved.
 animation_recording_playback_create_point_and_admit :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, predicted: shapemodel.Shape_Entity, plan: Playback_Recipe_Plan) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1001)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1001)
 
 Commit a point only after its native recipe reservation is available.
 
@@ -2009,7 +2009,7 @@ Commit a point only after its native recipe reservation is available.
 animation_recording_playback_create_polygon :: proc(state: ^appcore.Euclid_General_State, positions: []geometry.Vector3, style: shapes.Shape_Style, predicted: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]shapemodel.Shape_Entity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1765)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1765)
 
 Construct and verify the polygon identity suffix after native reservation.
 
@@ -2021,7 +2021,7 @@ Construct and verify the polygon identity suffix after native reservation.
 animation_recording_playback_create_region :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, payload: recording.Recording_Circle_Region_Payload, style: shapes.Shape_Style) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1910)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1910)
 
 Publish fresh region identities only after its reveal command commits.
 
@@ -2033,7 +2033,7 @@ Publish fresh region identities only after its reveal command commits.
 animation_recording_playback_create_revealed_label :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, sequence: u64, payload: recording.Recording_Label_Payload, style: shapes.Shape_Style) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2104)
 
 Create and reveal a label, removing it if native publication fails.
 
@@ -2045,7 +2045,7 @@ Create and reveal a label, removing it if native publication fails.
 animation_recording_playback_create_trochoid_and_admit :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, predicted: shapemodel.Shape_Entity, plan: Playback_Recipe_Plan) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1299)
 
 Publish a trochoid host only after its sequence reservation succeeds.
 
@@ -2057,7 +2057,7 @@ Publish a trochoid host only after its sequence reservation succeeds.
 animation_recording_playback_cycloid_request :: proc(action: recording.Recording_Action, predicted: shapemodel.Shape_Line_Handle) -> modifier.Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1178)
 
 Build the shared native rolling sequence from the complete saved cycloid.
 
@@ -2069,7 +2069,7 @@ Build the shared native rolling sequence from the complete saved cycloid.
 animation_recording_playback_discard_operation :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2813)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2813)
 
 Release the native outcome whether the operation is still live or already retired.
 
@@ -2081,7 +2081,7 @@ Release the native outcome whether the operation is still live or already retire
 animation_recording_playback_discard_region :: proc(state: ^appcore.Euclid_General_State, region: shapemodel.Shape_Circle_Region_Handle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2015)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2015)
 
 Roll back the exact region suffix when native reveal admission fails.
 
@@ -2093,7 +2093,7 @@ Roll back the exact region suffix when native reveal admission fails.
 animation_recording_playback_evaluate_completed :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L204)
 
 Evaluate loaded actions once, skipping time, motion, and transient effects.
 
@@ -2105,7 +2105,7 @@ Evaluate loaded actions once, skipping time, motion, and transient effects.
 animation_recording_playback_execute_action :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L806)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L806)
 
 Dispatch one native recording action without redispatching its kind elsewhere.
 
@@ -2117,7 +2117,7 @@ Dispatch one native recording action without redispatching its kind elsewhere.
 animation_recording_playback_fail :: proc(playback: ^recording.Playback, failure: recording.Playback_Failure) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2840)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2840)
 
 Publish one terminal execution failure with an explicit diagnostic.
 
@@ -2129,7 +2129,7 @@ Publish one terminal execution failure with an explicit diagnostic.
 animation_recording_playback_fixed_step :: proc(state: ^appcore.Euclid_General_State, dt: f32, allow_start: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L106)
 
 Advance one native playback segment at an owner-controlled fixed-step boundary.
 
@@ -2141,7 +2141,7 @@ Advance one native playback segment at an owner-controlled fixed-step boundary.
 animation_recording_playback_hide_completed_tools :: proc(state: ^appcore.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L238)
 
 Hide persistent construction tools; rewinding only removes animation-owned shapes.
 
@@ -2153,7 +2153,7 @@ Hide persistent construction tools; rewinding only removes animation-owned shape
 animation_recording_playback_highlight_request :: proc(action: recording.Recording_Action) -> (: modifier.Modifier_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1671)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1671)
 
 Resolve persistent tool sentinels and copied style into the native request.
 
@@ -2165,7 +2165,7 @@ Resolve persistent tool sentinels and copied style into the native request.
 animation_recording_playback_host_exists :: proc(state: ^appcore.Euclid_General_State, identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2698)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2698)
 
 Validate one packed host before changing its display-owned visibility.
 
@@ -2177,7 +2177,7 @@ Validate one packed host before changing its display-owned visibility.
 animation_recording_playback_hyperbola_request :: proc(action: recording.Recording_Action, entity: shapemodel.Shape_Entity) -> modifier.Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1518)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1518)
 
 Build the same full-duration hyperbola sequence used by live Terminal playback.
 
@@ -2189,7 +2189,7 @@ Build the same full-duration hyperbola sequence used by live Terminal playback.
 animation_recording_playback_modifier_request :: proc(action: recording.Recording_Action, kind: modifier.Modifier_Kind, host, first, second: u64) -> (: modifier.Modifier_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2667)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2667)
 
 Build the exact modifier fields shared by the three supported construction kinds.
 
@@ -2201,7 +2201,7 @@ Build the exact modifier fields shared by the three supported construction kinds
 animation_recording_playback_operation_id :: proc(request_id, sequence: u64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2853)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2853)
 
 Derive a collision-separated native operation identity from a playback request.
 
@@ -2213,7 +2213,7 @@ Derive a collision-separated native operation identity from a playback request.
 animation_recording_playback_parabola_request :: proc(action: recording.Recording_Action, entity: shapemodel.Shape_Entity) -> modifier.Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1364)
 
 Build the same full-duration conic sequence used by the live Terminal path.
 
@@ -2225,7 +2225,7 @@ Build the same full-duration conic sequence used by the live Terminal path.
 animation_recording_playback_point_group_normal :: proc(group: operations.Active_Operation_Group_Transform, origin, axis: geometry.Vector3) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2400)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2400)
 
 Find a plane normal from the directed axis and activation-time point group.
 
@@ -2237,7 +2237,7 @@ Find a plane normal from the directed axis and activation-time point group.
 animation_recording_playback_polygon_claims :: proc(submission: ^operations.Active_Operation_Submission_Request, entities: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]shapemodel.Shape_Entity, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1851)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1851)
 
 Add one native claim for each predicted polygon identity.
 
@@ -2249,7 +2249,7 @@ Add one native claim for each predicted polygon identity.
 animation_recording_playback_polygon_entities_match :: proc(vertices: []shapemodel.Shape_Entity, predicted: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]shapemodel.Shape_Entity, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1865)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1865)
 
 Verify the constructor published each predicted polygon vertex in order.
 
@@ -2261,7 +2261,7 @@ Verify the constructor published each predicted polygon vertex in order.
 animation_recording_playback_polygon_plan :: proc(submission: operations.Active_Operation_Submission_Request, reservation: operations.Active_Operation_Reservation, predicted: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]shapemodel.Shape_Entity, count: int) -> Playback_Recipe_Plan {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1747)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1747)
 
 Assemble the committed polygon identities for the active recipe.
 
@@ -2273,7 +2273,7 @@ Assemble the committed polygon identities for the active recipe.
 animation_recording_playback_polygon_submission :: proc(playback: ^recording.Playback, action: recording.Recording_Action, payload: recording.Recording_Polygon_Payload, predicted: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]shapemodel.Shape_Entity, count: int) -> (: operations.Active_Operation_Submission_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1788)
 
 Build the polygon trace request and claim its predicted identity suffix.
 
@@ -2285,7 +2285,7 @@ Build the polygon trace request and claim its predicted identity suffix.
 animation_recording_playback_predict_entities :: proc(state: ^appcore.Euclid_General_State, count: int) -> (: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]shapemodel.Shape_Entity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1827)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1827)
 
 Predict a contiguous entity suffix without changing shape registry state.
 
@@ -2297,7 +2297,7 @@ Predict a contiguous entity suffix without changing shape registry state.
 animation_recording_playback_prepare_library_step :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, dt: f32, allow_start: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L130)
 
 Resolve Library transport before starting or resuming a timed action.
 
@@ -2309,7 +2309,7 @@ Resolve Library transport before starting or resuming a timed action.
 animation_recording_playback_prepare_recipe :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, request: modifier.Modifier_Request) -> (: Playback_Recipe_Plan, : Playback_Start_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2481)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2481)
 
 Reserve operation resources and resolve identity slots before native construction.
 
@@ -2321,7 +2321,7 @@ Reserve operation resources and resolve identity slots before native constructio
 animation_recording_playback_publish_completed_host :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, identities: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]u64, identity_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L255)
 
 Reveal a constructed figure host before subsequent saved visibility actions.
 
@@ -2333,7 +2333,7 @@ Reveal a constructed figure host before subsequent saved visibility actions.
 animation_recording_playback_publish_hyperbola :: proc(state: ^appcore.Euclid_General_State, payload: recording.Recording_Hyperbola_Payload, predicted: shapemodel.Shape_Entity, style: shapes.Shape_Style) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1583)
 
 Publish the saved hyperbola and remove it if the predicted identity changed.
 
@@ -2345,7 +2345,7 @@ Publish the saved hyperbola and remove it if the predicted identity changed.
 animation_recording_playback_publish_parabola :: proc(state: ^appcore.Euclid_General_State, payload: recording.Recording_Parabola_Payload, predicted: shapemodel.Shape_Entity, style: shapes.Shape_Style) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1427)
 
 Publish the saved parabola and remove it if the predicted identity changed.
 
@@ -2357,7 +2357,7 @@ Publish the saved parabola and remove it if the predicted identity changed.
 animation_recording_playback_record_action :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L740)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L740)
 
 Record one completed action with its request identity, kind, and cursor position.
 
@@ -2369,7 +2369,7 @@ Record one completed action with its request identity, kind, and cursor position
 animation_recording_playback_record_complete :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L764)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L764)
 
 Record one terminal event after every copied action has completed in order.
 
@@ -2381,7 +2381,7 @@ Record one terminal event after every copied action has completed in order.
 animation_recording_playback_reflect_transform :: proc(transform: ^shapemodel.Shape_Transform, payload: recording.Recording_Transform_Payload) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L335)
 
 Reflect one completed transform position across the directed XY axis.
 
@@ -2393,7 +2393,7 @@ Reflect one completed transform position across the directed XY axis.
 animation_recording_playback_reflection_normal :: proc(group: operations.Active_Operation_Group_Transform, origin, axis: geometry.Vector3) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2364)
 
 Derive the target plane normal from the sampled host or point group.
 
@@ -2405,7 +2405,7 @@ Derive the target plane normal from the sampled host or point group.
 animation_recording_playback_reflection_targets_in_plane :: proc(group: operations.Active_Operation_Group_Transform, origin, normal: geometry.Vector3, normal_length: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2381)
 
 Require every activation-sampled target to lie in the reflection plane.
 
@@ -2417,7 +2417,7 @@ Require every activation-sampled target to lie in the reflection plane.
 animation_recording_playback_reflection_valid :: proc(group: operations.Active_Operation_Group_Transform, axis_a, axis_b: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2344)
 
 Reject a directed reflection whose line is not in the sampled target plane.
 
@@ -2429,7 +2429,7 @@ Reject a directed reflection whose line is not in the sampled target plane.
 animation_recording_playback_region_entities_match :: proc(region: shapemodel.Shape_Circle_Region_Handle, predicted: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]shapemodel.Shape_Entity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2005)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2005)
 
 Verify the constructor appended exactly the predicted region identity suffix.
 
@@ -2441,7 +2441,7 @@ Verify the constructor appended exactly the predicted region identity suffix.
 animation_recording_playback_region_input :: proc(payload: recording.Recording_Circle_Region_Payload, style: shapes.Shape_Style) -> shapes.Circle_Region_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1945)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1945)
 
 Assemble constructor inputs from the immutable recorded region geometry.
 
@@ -2453,7 +2453,7 @@ Assemble constructor inputs from the immutable recorded region geometry.
 animation_recording_playback_register_identities :: proc(playback: ^recording.Playback, action: recording.Recording_Action, identities: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]u64, identity_count: int, host: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2649)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2649)
 
 Record local-to-runtime identities only after construction admission succeeds.
 
@@ -2465,7 +2465,7 @@ Record local-to-runtime identities only after construction admission succeeds.
 animation_recording_playback_register_region :: proc(playback: ^recording.Playback, action: recording.Recording_Action, region: shapemodel.Shape_Circle_Region_Handle, host: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1976)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1976)
 
 Register a committed region host and its ordered defining centers.
 
@@ -2477,7 +2477,7 @@ Register a committed region host and its ordered defining centers.
 animation_recording_playback_reject :: proc(state: ^appcore.Euclid_General_State, reservation: operations.Active_Operation_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2780)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2780)
 
 Reject and release a reservation whose predicted native entities were not published.
 
@@ -2489,7 +2489,7 @@ Reject and release a reservation whose predicted native entities were not publis
 animation_recording_playback_remove_entities :: proc(state: ^appcore.Euclid_General_State, action: recording.Recording_Action, identities: [recording.RECORDING_MAX_IDENTITIES_PER_ACTION]u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2586)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2586)
 
 Remove the last uncommitted shape suffix after native admission rejects a recipe.
 
@@ -2501,7 +2501,7 @@ Remove the last uncommitted shape suffix after native admission rejects a recipe
 animation_recording_playback_request :: proc(state: ^appcore.Euclid_General_State, identity: recording.Playback_Request_Identity, name: cstring, clear_host_ids: []u64) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L310)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L310)
 
 Queue one immutable saved take and its caller-owned clear boundary for loading.
 
@@ -2513,7 +2513,7 @@ Queue one immutable saved take and its caller-owned clear boundary for loading.
 animation_recording_playback_reserve :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, submission: operations.Active_Operation_Submission_Request) -> (: operations.Active_Operation_Reservation, : Playback_Start_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2526)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2526)
 
 Reserve all native operation resources before publishing fresh shape entities.
 
@@ -2525,7 +2525,7 @@ Reserve all native operation resources before publishing fresh shape entities.
 animation_recording_playback_resolve :: proc(playback: ^recording.Playback, local_identity: u64) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2687)
 
 Return the fresh native host for one earlier recording-local identity.
 
@@ -2537,7 +2537,7 @@ Return the fresh native host for one earlier recording-local identity.
 animation_recording_playback_restart :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L161)
 
 Retire the old action before starting over from the same immutable recording.
 
@@ -2549,7 +2549,7 @@ Retire the old action before starting over from the same immutable recording.
 animation_recording_playback_restore_hyperbola_tool :: proc(state: ^appcore.Euclid_General_State, previous: shapemodel.Shape_Hyperbola_Tool) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1638)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1638)
 
 Restore the shared hyperbola tool after a failed playback admission.
 
@@ -2561,7 +2561,7 @@ Restore the shared hyperbola tool after a failed playback admission.
 animation_recording_playback_restore_parabola_tool :: proc(state: ^appcore.Euclid_General_State, previous: shapemodel.Shape_Parabola_Tool) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1479)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1479)
 
 Restore the shared parabola tool after a failed playback admission.
 
@@ -2573,7 +2573,7 @@ Restore the shared parabola tool after a failed playback admission.
 animation_recording_playback_reveal_and_register_region :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, payload: recording.Recording_Circle_Region_Payload, region: shapemodel.Shape_Circle_Region_Handle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1958)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1958)
 
 Commit reveal work before registering the new region identities.
 
@@ -2585,7 +2585,7 @@ Commit reveal work before registering the new region identities.
 animation_recording_playback_reveal_label :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, sequence: u64, host: u64, duration: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2141)
 
 Commit a native owner-controlled reveal request for one playback label.
 
@@ -2597,7 +2597,7 @@ Commit a native owner-controlled reveal request for one playback label.
 animation_recording_playback_reveal_region :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, sequence: u64, host: u64, duration: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2024)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2024)
 
 Commit a native owner-controlled reveal request for one playback region.
 
@@ -2609,7 +2609,7 @@ Commit a native owner-controlled reveal request for one playback region.
 animation_recording_playback_rotate_transform :: proc(transform: ^shapemodel.Shape_Transform, payload: recording.Recording_Transform_Payload) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L314)
 
 Apply direct arbitrary-axis rotation to one completed transform position.
 
@@ -2621,7 +2621,7 @@ Apply direct arbitrary-axis rotation to one completed transform position.
 animation_recording_playback_selection_current :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L95)
 
 Keep native Library work attached to its selected placement and committed generation.
 
@@ -2633,7 +2633,7 @@ Keep native Library work attached to its selected placement and committed genera
 animation_recording_playback_set_hyperbola_tool :: proc(state: ^appcore.Euclid_General_State, payload: recording.Recording_Hyperbola_Payload) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1623)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1623)
 
 Apply a saved hyperbola's rail geometry before its initial native sample.
 
@@ -2645,7 +2645,7 @@ Apply a saved hyperbola's rail geometry before its initial native sample.
 animation_recording_playback_set_local_visibility :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, local_identity: u64, visible: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L902)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L902)
 
 Resolve a recording-local host and commit its visibility at the action boundary.
 
@@ -2657,7 +2657,7 @@ Resolve a recording-local host and commit its visibility at the action boundary.
 animation_recording_playback_set_parabola_tool :: proc(state: ^appcore.Euclid_General_State, payload: recording.Recording_Parabola_Payload) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1465)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1465)
 
 Apply a saved parabola's instrument geometry before its initial native sample.
 
@@ -2669,7 +2669,7 @@ Apply a saved parabola's instrument geometry before its initial native sample.
 animation_recording_playback_set_visibility :: proc(state: ^appcore.Euclid_General_State, identity: u64, visible: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2707)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2707)
 
 Apply visibility directly on the display owner after validating the native host.
 
@@ -2681,7 +2681,7 @@ Apply visibility directly on the display owner after validating the native host.
 animation_recording_playback_start_circle :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1100)
 
 Submit an outlined or filled arc with its exact signed sweep and style.
 
@@ -2693,7 +2693,7 @@ Submit an outlined or filled arc with its exact signed sweep and style.
 animation_recording_playback_start_circle_region :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1878)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1878)
 
 Construct and reveal a circle region once, then advance its native wait.
 
@@ -2705,7 +2705,7 @@ Construct and reveal a circle region once, then advance its native wait.
 animation_recording_playback_start_cycloid :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1154)
 
 Submit a literal-rail cycloid through the existing rolling sequence owner.
 
@@ -2717,7 +2717,7 @@ Submit a literal-rail cycloid through the existing rolling sequence owner.
 animation_recording_playback_start_highlight :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1653)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1653)
 
 Replay one temporary highlight through the native tool sequence operation.
 
@@ -2729,7 +2729,7 @@ Replay one temporary highlight through the native tool sequence operation.
 animation_recording_playback_start_hyperbola :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1493)
 
 Start an analytic hyperbola with its branch selection and native tool sequence.
 
@@ -2741,7 +2741,7 @@ Start an analytic hyperbola with its branch selection and native tool sequence.
 animation_recording_playback_start_label :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2051)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2051)
 
 Create, reveal, and wait for a saved label at its FIFO action boundary.
 
@@ -2753,7 +2753,7 @@ Create, reveal, and wait for a saved label at its FIFO action boundary.
 animation_recording_playback_start_line :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1032)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1032)
 
 Submit a line construction with fresh host and endpoint entities.
 
@@ -2765,7 +2765,7 @@ Submit a line construction with fresh host and endpoint entities.
 animation_recording_playback_start_parabola :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1339)
 
 Start an analytic parabola with its saved rail geometry and native tool sequence.
 
@@ -2777,7 +2777,7 @@ Start an analytic parabola with its saved rail geometry and native tool sequence
 animation_recording_playback_start_point :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L967)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L967)
 
 Submit a point construction through the same recipe, claims, and commit path as live work.
 
@@ -2789,7 +2789,7 @@ Submit a point construction through the same recipe, claims, and commit path as 
 animation_recording_playback_start_polygon :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1709)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1709)
 
 Start an ordered polygon trace after reserving every fresh identity and claim.
 
@@ -2801,7 +2801,7 @@ Start an ordered polygon trace after reserving every fresh identity and claim.
 animation_recording_playback_start_reserved_transform :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, reservation: operations.Active_Operation_Reservation, submission: operations.Active_Operation_Submission_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2221)
 
 Start a reserved group transform and retain its native execution handles.
 
@@ -2813,7 +2813,7 @@ Start a reserved group transform and retain its native execution handles.
 animation_recording_playback_start_transform :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2168)
 
 Start an activation-sampled ordered transform through native group storage.
 
@@ -2825,7 +2825,7 @@ Start an activation-sampled ordered transform through native group storage.
 animation_recording_playback_start_trochoid :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1244)
 
 Submit an analytic trochoid through the existing rolling sequence owner.
 
@@ -2837,7 +2837,7 @@ Submit an analytic trochoid through the existing rolling sequence owner.
 animation_recording_playback_status :: proc(state: ^appcore.Euclid_General_State, destination: ^recording.Playback_Status_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L331)
 
 Copy native playback lifecycle state for the ordered Terminal segment.
 
@@ -2849,7 +2849,7 @@ Copy native playback lifecycle state for the ordered Terminal segment.
 animation_recording_playback_style :: proc(action: recording.Recording_Action) -> (: shapes.Shape_Style, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2722)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2722)
 
 Return the exact RGBA8 and brush values captured by the saved action.
 
@@ -2861,7 +2861,7 @@ Return the exact RGBA8 and brush values captured by the saved action.
 animation_recording_playback_submission :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, request: modifier.Modifier_Request) -> operations.Active_Operation_Submission_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2451)
 
 Build one immutable native modifier submission and append its entity/tool claims.
 
@@ -2873,7 +2873,7 @@ Build one immutable native modifier submission and append its entity/tool claims
 animation_recording_playback_submit_transform :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, action: recording.Recording_Action, group: operations.Active_Operation_Group_Transform, request: modifier.Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2190)
 
 Reserve and start one immutable native group-transform operation.
 
@@ -2885,7 +2885,7 @@ Reserve and start one immutable native group-transform operation.
 animation_recording_playback_test_activate :: proc(t: ^testing.T, state: ^core.Euclid_General_State, actions: []recording.Recording_Action, request_id: u64, clear_host_ids: []u64 = nil) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L321)
 
 Load and activate validated actions through the same public playback lifecycle.
 
@@ -2897,7 +2897,7 @@ Load and activate validated actions through the same public playback lifecycle.
 animation_recording_playback_test_advance_circle :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L618)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L618)
 
 Run the native recipe until its first construction action has committed.
 
@@ -2909,7 +2909,7 @@ Run the native recipe until its first construction action has committed.
 animation_recording_playback_test_circle_actions :: proc() -> [4]recording.Recording_Action {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L671)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L671)
 
 Keep the signed, filled-arc recipe under test with its captured identity.
 
@@ -2921,7 +2921,7 @@ Keep the signed, filled-arc recipe under test with its captured identity.
 animation_recording_playback_test_completed_figure :: proc() -> [2]recording.Recording_Action {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L86)
 
 Keep the line after the circle so Show Completed must publish both actions.
 
@@ -2933,7 +2933,7 @@ Keep the line after the circle so Show Completed must publish both actions.
 animation_recording_playback_test_curve_transform_actions :: proc() -> [5]recording.Recording_Action {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L960)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L960)
 
 Keep captured directed domains and consecutive host/rail transforms explicit.
 
@@ -2945,7 +2945,7 @@ Keep captured directed domains and consecutive host/rail transforms explicit.
 animation_recording_playback_test_expect_circle_actions :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L634)
 
 Assert the recorded hide, show, and clear actions against the committed host.
 
@@ -2957,7 +2957,7 @@ Assert the recorded hide, show, and clear actions against the committed host.
 animation_recording_playback_test_expect_completed_figure :: proc(t: ^testing.T, state: ^core.Euclid_General_State, playback: ^recording.Playback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L109)
 
 Check visible host styles as well as the completed arc's signed extent.
 
@@ -2969,7 +2969,7 @@ Check visible host styles as well as the completed arc's signed extent.
 animation_recording_playback_test_expect_conics :: proc(t: ^testing.T, state: ^core.Euclid_General_State, playback: ^recording.Playback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L457)
 
 Verify the replayed conics retained their saved dimensions and identities.
 
@@ -2981,7 +2981,7 @@ Verify the replayed conics retained their saved dimensions and identities.
 animation_recording_playback_test_expect_cycloid :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L868)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L868)
 
 Assert the cycloid retains its reversed partial domain and final frontier.
 
@@ -2993,7 +2993,7 @@ Assert the cycloid retains its reversed partial domain and final frontier.
 animation_recording_playback_test_expect_filled_arc :: proc(t: ^testing.T, state: ^core.Euclid_General_State, action: recording.Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L653)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L653)
 
 Assert the native filled-arc recipe retained its exact signed angle data.
 
@@ -3005,7 +3005,7 @@ Assert the native filled-arc recipe retained its exact signed angle data.
 animation_recording_playback_test_expect_half_turn :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L842)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L842)
 
 Assert that a two-pi host rotation remains visible at its midpoint.
 
@@ -3017,7 +3017,7 @@ Assert that a two-pi host rotation remains visible at its midpoint.
 animation_recording_playback_test_expect_polygon_vertices :: proc(t: ^testing.T, state: ^core.Euclid_General_State, playback: ^recording.Playback, payload: recording.Recording_Polygon_Payload) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L521)
 
 Assert transformed vertex positions and the final hidden host state.
 
@@ -3029,7 +3029,7 @@ Assert transformed vertex positions and the final hidden host state.
 animation_recording_playback_test_expect_rail_y :: proc(t: ^testing.T, state: ^core.Euclid_General_State, local_identity: u64, expected: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L883)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L883)
 
 Assert a mapped defining point moves by the expected sampled Y distance.
 
@@ -3041,7 +3041,7 @@ Assert a mapped defining point moves by the expected sampled Y distance.
 animation_recording_playback_test_expect_trochoid :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L823)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L823)
 
 Assert the named eleven-halves preset's fresh identity and resolved fields.
 
@@ -3053,7 +3053,7 @@ Assert the named eleven-halves preset's fresh identity and resolved fields.
 animation_recording_playback_test_expect_trochoid_x :: proc(t: ^testing.T, state: ^core.Euclid_General_State, expected: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L856)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L856)
 
 Assert a sampled host translation at either midpoint or completion.
 
@@ -3065,7 +3065,7 @@ Assert a sampled host translation at either midpoint or completion.
 animation_recording_playback_test_library_point :: proc(t: ^testing.T, state: ^core.Euclid_General_State) -> ^recording.Playback {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L212)
 
 Install a bounded Library take and freeze its pen-bearing world baseline.
 
@@ -3077,7 +3077,7 @@ Install a bounded Library take and freeze its pen-bearing world baseline.
 animation_recording_playback_test_phase_four_actions :: proc() -> [4]recording.Recording_Action {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L769)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L769)
 
 Keep exact Phase 4 conic frontiers, branch mode, and highlight style in the run.
 
@@ -3089,7 +3089,7 @@ Keep exact Phase 4 conic frontiers, branch mode, and highlight style in the run.
 animation_recording_playback_test_reflection_actions :: proc() -> [4]recording.Recording_Action {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L1018)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L1018)
 
 Keep opposite directed axes in the native playback fixture.
 
@@ -3101,7 +3101,7 @@ Keep opposite directed axes in the native playback fixture.
 animation_recording_playback_test_setup_rolling_tools :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L939)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L939)
 
 Establish the native apparatus required by both recorded rolling recipes.
 
@@ -3113,7 +3113,7 @@ Establish the native apparatus required by both recorded rolling recipes.
 animation_recording_playback_test_step :: proc(state: ^core.Euclid_General_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L952)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L952)
 
 Advance one active native operation and let playback consume its outcome.
 
@@ -3125,7 +3125,7 @@ Advance one active native operation and let playback consume its outcome.
 animation_recording_playback_test_visible_host :: proc(t: ^testing.T, state: ^core.Euclid_General_State) -> (: u64, : ^shapemodel.Shape_Render_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L341)
 
 Create an initially visible host for playback's initial-clear assertion.
 
@@ -3137,7 +3137,7 @@ Create an initially visible host for playback's initial-clear assertion.
 animation_recording_playback_test_wait_actions :: proc() -> [40]recording.Recording_Action {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L311)
 
 Make a long immutable wait sequence for cursor and pause-boundary checks.
 
@@ -3149,7 +3149,7 @@ Make a long immutable wait sequence for cursor and pause-boundary checks.
 animation_recording_playback_tick_completion_request :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L51)
 
 Resolve the display and native completion flags into one native evaluation request.
 
@@ -3161,7 +3161,7 @@ Resolve the display and native completion flags into one native evaluation reque
 animation_recording_playback_tick_execute :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, dt: f32, allow_start: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L174)
 
 Execute ordinary playback after completion, readiness, and cancellation checks.
 
@@ -3173,7 +3173,7 @@ Execute ordinary playback after completion, readiness, and cancellation checks.
 animation_recording_playback_transform_orientation :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, payload: recording.Recording_Transform_Payload, group: ^operations.Active_Operation_Group_Transform) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2292)
 
 Sample an oriented host only for the rotation operation that will update it.
 
@@ -3185,7 +3185,7 @@ Sample an oriented host only for the rotation operation that will update it.
 animation_recording_playback_transform_request :: proc(payload: recording.Recording_Transform_Payload, group: operations.Active_Operation_Group_Transform) -> modifier.Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2319)
 
 Build one native rigid request from the saved intent and sampled first target.
 
@@ -3197,7 +3197,7 @@ Build one native rigid request from the saved intent and sampled first target.
 animation_recording_playback_transform_snapshot :: proc(state: ^appcore.Euclid_General_State, playback: ^recording.Playback, payload: recording.Recording_Transform_Payload) -> Playback_Transform_Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L2248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L2248)
 
 Resolve fresh targets and sample their positions and optional orientation.
 
@@ -3209,7 +3209,7 @@ Resolve fresh targets and sample their positions and optional orientation.
 animation_recording_playback_translate_transform :: proc(transform: ^shapemodel.Shape_Transform, payload: recording.Recording_Transform_Payload) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L306)
 
 Apply direct translation to one completed transform position.
 
@@ -3221,7 +3221,7 @@ Apply direct translation to one completed transform position.
 animation_recording_playback_trochoid_request :: proc(action: recording.Recording_Action, predicted: shapemodel.Shape_Entity) -> modifier.Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback.odin#L1269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback.odin#L1269)
 
 Build the shared native rolling sequence from the complete saved trochoid.
 
@@ -3233,7 +3233,7 @@ Build the shared native rolling sequence from the complete saved trochoid.
 animation_recording_prepare :: proc(state: ^appcore.Euclid_General_State, take_generation: u64, kind: recording.Action_Kind, identity_count: i32, reference_identity: u64) -> recording.Journal_Admission_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L25)
 
 Reserve journal capacity before Julia creates a host identity.
 
@@ -3245,7 +3245,7 @@ Reserve journal capacity before Julia creates a host identity.
 animation_recording_retire :: proc(state: ^appcore.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L299)
 
 Queue terminal retirement while preserving any admitted named save.
 
@@ -3257,7 +3257,7 @@ Queue terminal retirement while preserving any admitted named save.
 animation_recording_rollback_arc :: proc(state: ^appcore.Euclid_General_State, host_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L160)
 
 Remove the reserved circular-arc suffix using its packed host identity.
 
@@ -3269,7 +3269,7 @@ Remove the reserved circular-arc suffix using its packed host identity.
 animation_recording_rollback_circle_region :: proc(state: ^appcore.Euclid_General_State, host_identity, first_identity, second_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L195)
 
 Remove the reserved circle-region suffix using its packed center identities.
 
@@ -3281,7 +3281,7 @@ Remove the reserved circle-region suffix using its packed center identities.
 animation_recording_rollback_cycloid :: proc(state: ^appcore.Euclid_General_State, host_identity, first_identity, second_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L167)
 
 Remove the reserved cycloid suffix using its packed ordered identities.
 
@@ -3293,7 +3293,7 @@ Remove the reserved cycloid suffix using its packed ordered identities.
 animation_recording_rollback_hyperbola :: proc(state: ^appcore.Euclid_General_State, host_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L134)
 
 Remove the reserved hyperbola suffix using its packed host identity.
 
@@ -3305,7 +3305,7 @@ Remove the reserved hyperbola suffix using its packed host identity.
 animation_recording_rollback_label :: proc(state: ^appcore.Euclid_General_State, host_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L119)
 
 Remove the reserved label suffix using its packed host identity.
 
@@ -3317,7 +3317,7 @@ Remove the reserved label suffix using its packed host identity.
 animation_recording_rollback_line :: proc(state: ^appcore.Euclid_General_State, host_identity, first_identity, second_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L149)
 
 Remove the reserved line suffix using its packed ordered identities.
 
@@ -3329,7 +3329,7 @@ Remove the reserved line suffix using its packed ordered identities.
 animation_recording_rollback_parabola :: proc(state: ^appcore.Euclid_General_State, host_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L126)
 
 Remove the reserved parabola suffix using its packed host identity.
 
@@ -3341,7 +3341,7 @@ Remove the reserved parabola suffix using its packed host identity.
 animation_recording_rollback_point :: proc(state: ^appcore.Euclid_General_State, host_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L142)
 
 Remove the reserved point suffix using its packed host identity.
 
@@ -3353,7 +3353,7 @@ Remove the reserved point suffix using its packed host identity.
 animation_recording_rollback_polygon :: proc(state: ^appcore.Euclid_General_State, host_identity, first_identity, second_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L185)
 
 Remove the reserved polygon suffix using its packed ordered identities.
 
@@ -3365,7 +3365,7 @@ Remove the reserved polygon suffix using its packed ordered identities.
 animation_recording_rollback_shape :: proc(state: ^appcore.Euclid_General_State, kind: recording.Action_Kind, host_identity, first_identity, second_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L69)
 
 Roll back the most recently reserved Terminal shape when journal commit fails.
 
@@ -3377,7 +3377,7 @@ Roll back the most recently reserved Terminal shape when journal commit fails.
 animation_recording_rollback_shape_dispatch :: proc(state: ^appcore.Euclid_General_State, kind: recording.Action_Kind, host_identity, first_identity, second_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L81)
 
 Dispatch rollback to the handler for the reserved shape kind.
 
@@ -3389,7 +3389,7 @@ Dispatch rollback to the handler for the reserved shape kind.
 animation_recording_rollback_trochoid :: proc(state: ^appcore.Euclid_General_State, host_identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L178)
 
 Remove the reserved trochoid suffix using its packed host identity.
 
@@ -3401,7 +3401,7 @@ Remove the reserved trochoid suffix using its packed host identity.
 animation_recording_save :: proc(state: ^appcore.Euclid_General_State, take_generation: u64, name: cstring) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L216)
 
 Copy and queue a validated exact-name save request.
 
@@ -3413,7 +3413,7 @@ Copy and queue a validated exact-name save request.
 animation_recording_save_collection_name :: proc(state: ^appcore.Euclid_General_State, take_generation: u64, title: cstring, collection_name: cstring) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L229)
 
 Copy and queue a save destined by exact Collection name.
 
@@ -3425,7 +3425,7 @@ Copy and queue a save destined by exact Collection name.
 animation_recording_save_collection_uuid :: proc(state: ^appcore.Euclid_General_State, take_generation: u64, title: cstring, collection_uuid: cstring) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L244)
 
 Copy and queue a save destined by a pinned Collection UUID text.
 
@@ -3437,7 +3437,7 @@ Copy and queue a save destined by a pinned Collection UUID text.
 animation_recording_status :: proc(state: ^appcore.Euclid_General_State, destination: ^recording.Journal_Status) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L272)
 
 Copy journal status fields to caller-owned storage without exposing live state.
 
@@ -3449,7 +3449,7 @@ Copy journal status fields to caller-owned storage without exposing live state.
 animation_recording_take_result :: proc(state: ^appcore.Euclid_General_State, destination: ^recording.Journal_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording.odin#L284)
 
 Copy one joined worker result into Julia-owned output storage.
 
@@ -3461,7 +3461,7 @@ Copy one joined worker result into Julia-owned output storage.
 animation_reload_update_needed :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L369)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L369)
 
 Report whether explicit or archive-driven reload work owns this lifecycle turn.
 
@@ -3473,9 +3473,33 @@ Report whether explicit or archive-driven reload work owns this lifecycle turn.
 animation_retirement_emits_before_world_rewind :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L374)
 
 Verify retirement emits clear effects while animation geometry is still valid.
+
+<a id="symbol-odin-odin-src-bridge-host-procedure-animation-selection-commit"></a>
+
+### `animation_selection_commit`
+
+```odin
+animation_selection_commit :: proc(state: ^core.Euclid_General_State, ji: ^bridgemodel.Euclid_Julia_Interface, selected: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_selection.odin#L70)
+
+Commit canonical selection and expand its authored ancestry.
+
+<a id="symbol-odin-odin-src-bridge-host-procedure-animation-selection-is-registered"></a>
+
+### `animation_selection_is_registered`
+
+```odin
+animation_selection_is_registered :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, selected: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_selection.odin#L58)
+
+Confirm a selection target belongs to the currently published registry.
 
 <a id="symbol-odin-odin-src-bridge-host-procedure-animation-step-time-interval"></a>
 
@@ -3485,7 +3509,7 @@ Verify retirement emits clear effects while animation geometry is still valid.
 animation_step_time_interval :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, authored_seconds: f64) -> particles.Formation_Time_Interval {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L41)
 
 Identify the current display step and the authored time admitted at its playback rate.
 
@@ -3497,7 +3521,7 @@ Identify the current display step and the authored time admitted at its playback
 animation_tick_commits_without_view_candidate :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L402)
 
 Verify a current scene batch commits without reserving presentation storage.
 
@@ -3509,7 +3533,7 @@ Verify a current scene batch commits without reserving presentation storage.
 animation_tick_completion_accepts_once :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L201)
 
 Accepted completion still resolves the exact tick slot and rejects duplicate delivery.
 
@@ -3521,7 +3545,7 @@ Accepted completion still resolves the exact tick slot and rejects duplicate del
 animation_tick_completion_matches :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Tick_Completed) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L196)
 
 Match one exact slot completion against the active request and current animation.
 
@@ -3533,7 +3557,7 @@ Match one exact slot completion against the active request and current animation
 animation_tick_completion_owns_slot :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Tick_Completed) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L180)
 
 Resolve whether one completion owns the exact worker-completed slot incarnation.
 
@@ -3545,7 +3569,7 @@ Resolve whether one completion owns the exact worker-completed slot incarnation.
 animation_tick_completion_rejects_stale_handles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L216)
 
 Stale slot handles cannot accept or recycle a newer incarnation.
 
@@ -3557,7 +3581,7 @@ Stale slot handles cannot accept or recycle a newer incarnation.
 animation_tick_effective_progress_includes_accumulated_dt :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L574)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L574)
 
 Verify coalesced tick time is copied into its immutable publication candidate.
 
@@ -3569,7 +3593,7 @@ Verify coalesced tick time is copied into its immutable publication candidate.
 animation_tick_matches_current :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L397)
 
 Match one result against current lifecycle generation and selection identity.
 This prevents callbacks started before reset, reload, or selection changes from mutating
@@ -3583,7 +3607,7 @@ the newly active canonical scene.
 animation_tick_reject_reason :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L370)
 
 Classify why one completed tick was not committed against canonical state.
 
@@ -3603,7 +3627,7 @@ Returns:
 animation_tick_request_evidence :: proc(service: ^Julia_Runtime_Service, decoded: Julia_Decoded_Control, event: ^Julia_Event) -> evidence_trace.Event {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1251)
 
 Build one animation-tick completion event for the Julia channel handoff.
 
@@ -3615,7 +3639,7 @@ Build one animation-tick completion event for the Julia channel handoff.
 animation_tick_slot_reuse_advances_reservation_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L241)
 
 Reusing a world-update slot advances its checked reservation incarnation.
 
@@ -3627,7 +3651,7 @@ Reusing a world-update slot advances its checked reservation incarnation.
 animation_value_abi_preserves_destination_on_rejection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L128)
 
 Verify missing and mismatched reads never alter caller-owned destination bytes.
 
@@ -3639,7 +3663,7 @@ Verify missing and mismatched reads never alter caller-owned destination bytes.
 animation_value_abi_reads_snapshot_and_newest_pending_write :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L173)
 
 Verify tick reads fall back to their snapshot and newest staged write.
 
@@ -3651,7 +3675,7 @@ Verify tick reads fall back to their snapshot and newest staged write.
 animation_value_abi_rejects_malformed_calls :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L92)
 
 Verify malformed pointers, keys, schemas, and sizes return stable statuses.
 
@@ -3663,7 +3687,7 @@ Verify malformed pointers, keys, schemas, and sizes return stable statuses.
 animation_value_abi_round_trips_copied_bytes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L70)
 
 Verify copied ABI storage round-trips without retaining caller pointers.
 
@@ -3675,7 +3699,7 @@ Verify copied ABI storage round-trips without retaining caller pointers.
 animation_value_batch_commits_scene_and_typed_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L216)
 
 Verify one valid mixed batch publishes its scene command and typed write.
 
@@ -3687,7 +3711,7 @@ Verify one valid mixed batch publishes its scene command and typed write.
 animation_value_batch_rejects_scene_with_invalid_typed_write :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L299)
 
 Verify malformed typed state preserves canonical scene state.
 
@@ -3699,7 +3723,7 @@ Verify malformed typed state preserves canonical scene state.
 animation_value_batch_rejects_typed_write_with_invalid_scene :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L259)
 
 Verify an invalid scene tail preserves canonical typed state.
 
@@ -3711,7 +3735,7 @@ Verify an invalid scene tail preserves canonical typed state.
 animation_value_bridge_status :: proc(status: animation_model.Animation_Value_Status) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L33)
 
 Convert a canonical animation-value result to its stable bridge status.
 
@@ -3723,7 +3747,7 @@ Convert a canonical animation-value result to its stable bridge status.
 animation_value_identity :: proc(state: ^core.Euclid_General_State, identity_abi: Animation_Value_Abi_Identity) -> animation_model.Animation_Value_Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L53)
 
 Build the canonical identity for the host's active animation generation.
 
@@ -3735,7 +3759,7 @@ Build the canonical identity for the host's active animation generation.
 animation_value_stale_tick_does_not_commit_typed_write :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L335)
 
 Verify runtime generation rejection prevents stale typed publication.
 
@@ -3747,7 +3771,7 @@ Verify runtime generation rejection prevents stale typed publication.
 animation_value_test_entity :: proc(world: ^shapemodel.Shape_World, position: geometry.Vector3) -> shapemodel.Shape_Entity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L56)
 
 Create one canonical transform entity for mixed transaction tests.
 
@@ -3759,7 +3783,7 @@ Create one canonical transform entity for mixed transaction tests.
 animation_value_test_stage_pending_writes :: proc(t: ^testing.T, state: ^core.Euclid_General_State, identity: Animation_Value_Abi_Identity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L159)
 
 Verify tick reads fall back to their snapshot and newest staged write.
 
@@ -3771,7 +3795,7 @@ Verify tick reads fall back to their snapshot and newest staged write.
 animation_value_test_state_create :: proc(generation: u64 = 1) -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L23)
 
 Allocate one generation-ready host state for copied value ABI tests.
 
@@ -3783,7 +3807,7 @@ Allocate one generation-ready host state for copied value ABI tests.
 animation_value_test_state_destroy :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L47)
 
 Destroy one host state allocated for copied value ABI tests.
 
@@ -3795,7 +3819,7 @@ Destroy one host state allocated for copied value ABI tests.
 append_active_conic_sequence_samples :: proc(state: ^core.Euclid_General_State, operation: Active_Operation_Sample) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L225)
 
 Expand skipped conic phases and reveal the host when drawing begins.
 
@@ -3807,7 +3831,7 @@ Expand skipped conic phases and reveal the host when drawing begins.
 append_active_conic_visibility :: proc(state: ^core.Euclid_General_State, entity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L250)
 
 Reveal an analytic host in the current scene transaction.
 
@@ -3819,7 +3843,7 @@ Reveal an analytic host in the current scene transaction.
 append_active_operation_sample_commands :: proc(state: ^core.Euclid_General_State, sample: Active_Operation_Sample) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L188)
 
 Expand group output into one preflighted scene batch before any target changes.
 
@@ -3831,7 +3855,7 @@ Expand group output into one preflighted scene batch before any target changes.
 append_active_polygon_reveal :: proc(state: ^core.Euclid_General_State, request: modifier.Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L300)
 
 Capture the once-only region reveal alongside its crossing motion sample.
 
@@ -3843,7 +3867,7 @@ Capture the once-only region reveal alongside its crossing motion sample.
 append_active_polygon_trace_sample :: proc(state: ^core.Euclid_General_State, operation: Active_Operation_Sample) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L279)
 
 Expand one polygon step and any crossed reveal/finalization intents atomically.
 
@@ -3855,7 +3879,7 @@ Expand one polygon step and any crossed reveal/finalization intents atomically.
 append_active_polygon_visibility :: proc(state: ^core.Euclid_General_State, entity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L317)
 
 Show the constructed polygon in the native sample that completes its pen rise.
 
@@ -3867,7 +3891,7 @@ Show the constructed polygon in the native sample that completes its pen rise.
 append_active_rolling_sequence_samples :: proc(state: ^core.Euclid_General_State, operation: Active_Operation_Sample) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L262)
 
 Expand skipped rolling phases into ordered requests in the same scene transaction.
 
@@ -3879,7 +3903,7 @@ Expand skipped rolling phases into ordered requests in the same scene transactio
 append_animation_time_interval :: proc(service: ^Julia_Runtime_Service, step, generation: u64, authored_seconds: f64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L52)
 
 Append bounded authored time, merging repeated requests for the same display step.
 
@@ -3891,7 +3915,7 @@ Append bounded authored time, merging repeated requests for the same display ste
 append_view_snapshot_record_payloads :: proc(slot: ^View_Snapshot, payloads: View_Snapshot_Record_Payloads) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L312)
 
 Append every semantic payload family before any builder is sealed.
 
@@ -3903,7 +3927,7 @@ Append every semantic payload family before any builder is sealed.
 apply_native_modifier :: proc(state: ^core.Euclid_General_State, request_abi: Bridge_Native_Modifier_Request) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L365)
 
 Capture native motion; curve setup alone may use the quiesced lifecycle handoff.
 
@@ -3915,7 +3939,7 @@ Capture native motion; curve setup alone may use the quiesced lifecycle handoff.
 assert_julia_runtime_owner :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L553)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L553)
 
 Assert that Julia work is executing on the persistent owner thread.
 Call this at externally reachable task boundaries before invoking Julia or Julia-backed helpers.
@@ -3928,7 +3952,7 @@ Call this at externally reachable task boundaries before invoking Julia or Julia
 asset_package_identity_current :: proc(state: ^core.Euclid_General_State, package_identity: [32]byte) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L110)
 
 Track package identity and report whether it already matches active state.
 
@@ -3943,7 +3967,7 @@ Returns:
 asset_reload_can_skip :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, force_reload: bool, package_identity: [32]byte) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L54)
 
 Report whether automatic reload work is already current or known to have failed.
 
@@ -3955,7 +3979,7 @@ Report whether automatic reload work is already current or known to have failed.
 attach_julia_control_evidence :: proc(service: ^Julia_Runtime_Service, decoded: Julia_Decoded_Control, event: ^Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1279)
 
 Attach one owner-recorded Julia completion event to its channel handoff.
 
@@ -3967,7 +3991,7 @@ Attach one owner-recorded Julia completion event to its channel handoff.
 begin_julia_interface_reload :: proc(state: ^core.Euclid_General_State) -> (: ^Julia_Runtime_Service, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L249)
 
 Admit one reload transaction and publish its registering state.
 
@@ -3979,7 +4003,7 @@ Admit one reload transaction and publish its registering state.
 bind_julia_active_operation_outcome_callback :: proc(host: ^Julia_Runtime_Host, main_module: ^julialib.jl_module_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_callbacks.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_callbacks.odin#L38)
 
 Bind the outcome callback and its payload type from their owning Julia module.
 
@@ -3991,7 +4015,7 @@ Bind the outcome callback and its payload type from their owning Julia module.
 bind_julia_animation_lifecycle_callbacks :: proc(host: ^Julia_Runtime_Host, main_module: ^julialib.jl_module_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_callbacks.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_callbacks.odin#L59)
 
 Bind Julia lifecycle callbacks for native animation-owner requests.
 
@@ -4003,7 +4027,7 @@ Bind Julia lifecycle callbacks for native animation-owner requests.
 bind_julia_terminal_callbacks :: proc(host: ^Julia_Runtime_Host) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_callbacks.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_callbacks.odin#L123)
 
 Construct and validate the rooted runtime host after native state exists.
 
@@ -4015,7 +4039,7 @@ Construct and validate the rooted runtime host after native state exists.
 bind_julia_terminal_egress_callbacks :: proc(host: ^Julia_Runtime_Host, main_module: ^julialib.jl_module_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_callbacks.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_callbacks.odin#L74)
 
 Bind Terminal result callbacks and the primitive Julia pump scheduling query.
 
@@ -4027,7 +4051,7 @@ Bind Terminal result callbacks and the primitive Julia pump scheduling query.
 bind_julia_terminal_ingress_callbacks :: proc(host: ^Julia_Runtime_Host, main_module: ^julialib.jl_module_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_callbacks.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_callbacks.odin#L7)
 
 Bind Julia functions that accept native Terminal requests.
 
@@ -4039,7 +4063,7 @@ Bind Julia functions that accept native Terminal requests.
 bind_julia_terminal_interactive_callbacks :: proc(host: ^Julia_Runtime_Host, main_module: ^julialib.jl_module_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_interactive.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_interactive.odin#L7)
 
 Bind the interactive input and environment callbacks as one bridge contract.
 
@@ -4051,7 +4075,7 @@ Bind the interactive input and environment callbacks as one bridge contract.
 bridge_animation_reveal_preflight_rejects_full_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L297)
 
 Verify record-capacity preflight rejects new owners without advancing progress.
 
@@ -4063,7 +4087,7 @@ Verify record-capacity preflight rejects new owners without advancing progress.
 bridge_animation_reveal_preflight_rejects_stale_owner :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L269)
 
 Verify stale generation-qualified targets reject the whole reveal transaction.
 
@@ -4075,7 +4099,7 @@ Verify stale generation-qualified targets reject the whole reveal transaction.
 bridge_animation_reveal_rejects_invalid_duration :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L260)
 
 Verify invalid durations use the ordinary bridge argument status.
 
@@ -4087,7 +4111,7 @@ Verify invalid durations use the ordinary bridge argument status.
 bridge_animation_reveal_supersession_fits_full_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L323)
 
 Verify superseded transient reveals need no extra slot at full capacity.
 
@@ -4099,7 +4123,7 @@ Verify superseded transient reveals need no extra slot at full capacity.
 bridge_animation_reveal_zero_duration_completes_immediately :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L224)
 
 Verify zero duration retires an existing interval at the accepted tick endpoint.
 
@@ -4111,7 +4135,7 @@ Verify zero duration retires an existing interval at the accepted tick endpoint.
 bridge_animation_reveals_are_transactional_and_independent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L171)
 
 Verify label and region reveal intents start at their committed tick endpoint.
 
@@ -4123,7 +4147,7 @@ Verify label and region reveal intents start at their committed tick endpoint.
 bridge_clear_departures_reports_kicked_dust_without_formed_shapes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L454)
 
 Verify a clear before any shape forms still reports the live dust it kicked.
 
@@ -4135,7 +4159,7 @@ Verify a clear before any shape forms still reports the live dust it kicked.
 bridge_clear_departures_reports_unprepared_label :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L469)
 
 Verify bulk clear captures labels before retirement and reports missing ink.
 
@@ -4147,7 +4171,7 @@ Verify bulk clear captures labels before retirement and reports missing ink.
 bridge_conic_abi_layouts_match_contract :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L29)
 
 Verify the by-value conic C layouts match the Julia ABI exactly.
 
@@ -4159,7 +4183,7 @@ Verify the by-value conic C layouts match the Julia ABI exactly.
 bridge_conic_branch_departures_do_not_bridge_center :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L559)
 
 Verify one hide departs exactly the selected branches and show retains selection.
 
@@ -4171,7 +4195,7 @@ Verify one hide departs exactly the selected branches and show retains selection
 bridge_conic_construction_evidence_uses_host_owned_ring :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L295)
 
 Verify one complete hyperbola records one Julia-owner construction event.
 
@@ -4183,7 +4207,7 @@ Verify one complete hyperbola records one Julia-owner construction event.
 bridge_conic_evidence_identifies_complete_hyperbola :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L186)
 
 Verify geometry and frontier evidence identify the same complete hyperbola.
 
@@ -4195,7 +4219,7 @@ Verify geometry and frontier evidence identify the same complete hyperbola.
 bridge_conic_frontiers_commit_with_typed_events :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L98)
 
 Verify both frontier command kinds commit atomically and expose stable evidence IDs.
 
@@ -4207,7 +4231,7 @@ Verify both frontier command kinds commit atomically and expose stable evidence 
 bridge_conic_invalid_frontier_rolls_back_scene_batch :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L143)
 
 Verify an invalid frontier rejects the entire captured batch before any mutation.
 
@@ -4219,7 +4243,7 @@ Verify an invalid frontier rejects the entire captured batch before any mutation
 bridge_conic_queries_read_immutable_snapshot :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L42)
 
 Verify complete conic setters preserve immutable worker snapshots.
 
@@ -4231,7 +4255,7 @@ Verify complete conic setters preserve immutable worker snapshots.
 bridge_conic_stale_handles_reject_queries_and_commands :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L222)
 
 Verify a reused animation slot does not admit stale conic queries or mutations.
 
@@ -4243,7 +4267,7 @@ Verify a reused animation slot does not admit stale conic queries or mutations.
 bridge_conic_test_assert_payload :: proc(t: ^testing.T, command: ^bridge_scene.Scene_Command, entity: shapemodel.Shape_Entity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L408)
 
 Assert compact geometry evidence carries its resolved host index and command field.
 
@@ -4255,7 +4279,7 @@ Assert compact geometry evidence carries its resolved host index and command fie
 bridge_conic_test_assert_tool_payloads :: proc(t: ^testing.T, state: ^core.Euclid_General_State, batch: ^bridge_scene.Scene_Command_Batch) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L398)
 
 Verify both captured tools retain their identities in geometry and parameter evidence.
 
@@ -4267,7 +4291,7 @@ Verify both captured tools retain their identities in geometry and parameter evi
 bridge_conic_test_create_tools :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L325)
 
 Construct and retain both native instruments for bridge callback lifecycle tests.
 
@@ -4279,7 +4303,7 @@ Construct and retain both native instruments for bridge callback lifecycle tests
 bridge_conic_test_destroy :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L22)
 
 Release the callback interface before its owning test state.
 
@@ -4291,7 +4315,7 @@ Release the callback interface before its owning test state.
 bridge_conic_test_state :: proc() -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L14)
 
 Supply an isolated callback owner for conic command capture tests.
 
@@ -4303,7 +4327,7 @@ Supply an isolated callback owner for conic command capture tests.
 bridge_conic_tool_commands_preserve_contact_and_snapshot_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L348)
 
 Verify captured tool geometry, contact state, and parameters apply at the owner boundary.
 
@@ -4315,7 +4339,7 @@ Verify captured tool geometry, contact state, and parameters apply at the owner 
 bridge_conic_tool_hide_has_no_ink_departure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L568)
 
 Verify permanent conic tool hides never emit authored-ink departure dust.
 
@@ -4327,7 +4351,7 @@ Verify permanent conic tool hides never emit authored-ink departure dust.
 bridge_constraint_abi_creates_direct_distance_target :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L727)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L727)
 
 Verify the constraint ABI stores direct packed endpoint targets.
 
@@ -4339,7 +4363,7 @@ Verify the constraint ABI stores direct packed endpoint targets.
 bridge_cycloid_transactions_validate_final_metric :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/shape_orientation_test.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/shape_orientation_test.odin#L233)
 
 Validate rail and scalar edits together regardless of their command order.
 
@@ -4351,7 +4375,7 @@ Validate rail and scalar edits together regardless of their command order.
 bridge_hiding_label_retires_formation_assignments :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L392)
 
 Verify hiding a reveal owner cancels its record and generation-linked fragments.
 
@@ -4363,7 +4387,7 @@ Verify hiding a reveal owner cancels its record and generation-linked fragments.
 bridge_hyperbola_contact_selection_survives_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L474)
 
 Verify captured contact selection and geometry changes preserve inactive nibs.
 
@@ -4375,7 +4399,7 @@ Verify captured contact selection and geometry changes preserve inactive nibs.
 bridge_hyperbola_selection_is_immutable :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L418)
 
 Verify selection survives native queries, snapshots, and captured geometry updates.
 
@@ -4387,7 +4411,7 @@ Verify selection survives native queries, snapshots, and captured geometry updat
 bridge_hyperbola_stale_identity_rejects_reused_slot :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L261)
 
 Verify stale complete-hyperbola identities cannot query or mutate a reused slot.
 
@@ -4399,7 +4423,7 @@ Verify stale complete-hyperbola identities cannot query or mutate a reused slot.
 bridge_interrupted_formation_hide_scales_departure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L1074)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L1074)
 
 Verify an unformed hide departs nothing and partial ink thins departure samples.
 
@@ -4411,7 +4435,7 @@ Verify an unformed hide departs nothing and partial ink thins departure samples.
 bridge_label_departure_samples_follow_projected_ink :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L41)
 
 Verify copied label coverage remains weighted and attached at its world height.
 
@@ -4423,7 +4447,7 @@ Verify copied label coverage remains weighted and attached at its world height.
 bridge_label_formation_adds_no_dust_contact :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L1115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L1115)
 
 Verify label formation adds no dust contact beyond its single show transition.
 
@@ -4435,7 +4459,7 @@ Verify label formation adds no dust contact beyond its single show transition.
 bridge_label_hide_reports_missing_departure_material :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L427)
 
 Verify missing glyph preparation is observable but never delays a label hide.
 
@@ -4447,7 +4471,7 @@ Verify missing glyph preparation is observable but never delays a label hide.
 bridge_native_circle_modifier_commits :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L874)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L874)
 
 Verify native circle markers publish to one real arc host.
 
@@ -4459,7 +4483,7 @@ Verify native circle markers publish to one real arc host.
 bridge_native_modifier_malformed_and_overflow :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L1003)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L1003)
 
 Verify malformed modifiers and capture overflow reject without canonical mutation.
 
@@ -4471,7 +4495,7 @@ Verify malformed modifiers and capture overflow reject without canonical mutatio
 bridge_native_modifier_request_layout :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L932)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L932)
 
 Verify native modifier request layout matches the 144-byte Julia ABI.
 
@@ -4483,7 +4507,7 @@ Verify native modifier request layout matches the 144-byte Julia ABI.
 bridge_native_modifier_transaction_and_mixed_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L938)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L938)
 
 Verify native modifier markers expand once and publish through a real scene batch.
 
@@ -4495,7 +4519,7 @@ Verify native modifier markers expand once and publish through a real scene batc
 bridge_native_orientation_obeys_direct_order_and_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/shape_orientation_test.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/shape_orientation_test.odin#L119)
 
 Preserve native/direct FIFO order in the final plane and reject stale native targets.
 
@@ -4507,7 +4531,7 @@ Preserve native/direct FIFO order in the final plane and reject stale native tar
 bridge_native_plane_transactions_validate_proposed_outputs :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/shape_orientation_test.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/shape_orientation_test.odin#L73)
 
 Commit native point/plane samples together, then reject an incomplete tilt atomically.
 
@@ -4519,7 +4543,7 @@ Commit native point/plane samples together, then reject an incomplete tilt atomi
 bridge_reveal_test_expect_committed :: proc(t: ^testing.T, state: ^core.Euclid_General_State, label_entity: u64, region_shape: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L208)
 
 Verify reveal slots retain the committed endpoint and each authored duration.
 
@@ -4531,7 +4555,7 @@ Verify reveal slots retain the committed endpoint and each authored duration.
 bridge_reveal_test_snapshot :: proc(state: ^core.Euclid_General_State) -> ^bridgemodel.Animation_Query_Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L366)
 
 Capture a query snapshot for the current animation test fixture.
 
@@ -4543,7 +4567,7 @@ Capture a query snapshot for the current animation test fixture.
 bridge_reveal_test_state_create :: proc() -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L352)
 
 Build a reveal-ready state with its test Julia interface owned by the state fixture.
 
@@ -4555,7 +4579,7 @@ Build a reveal-ready state with its test Julia interface owned by the state fixt
 bridge_reveal_test_state_destroy :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L360)
 
 Release both allocations made by bridge_reveal_test_state_create.
 
@@ -4567,7 +4591,7 @@ Release both allocations made by bridge_reveal_test_state_create.
 bridge_scene_batch_publishes_transactional_drawing_activity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L1045)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L1045)
 
 Verify accepted batches replace Julia activity while rejection preserves accepted state.
 
@@ -4579,7 +4603,7 @@ Verify accepted batches replace Julia activity while rejection preserves accepte
 bridge_shape_abi_copies_cstring_unicode_labels :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L567)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L567)
 
 Verify null-terminated UTF-8 source is copied exactly and malformed bytes fail atomically.
 
@@ -4591,7 +4615,7 @@ Verify null-terminated UTF-8 source is copied exactly and malformed bytes fail a
 bridge_shape_abi_creates_circle_region :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L144)
 
 Verify the generic ABI preserves semantic operation and direct center identities.
 
@@ -4603,7 +4627,7 @@ Verify the generic ABI preserves semantic operation and direct center identities
 bridge_shape_abi_queries_arc_geometry_snapshot :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L101)
 
 Verify arc queries return complete geometry and remain isolated by snapshots.
 
@@ -4615,7 +4639,7 @@ Verify arc queries return complete geometry and remain isolated by snapshots.
 bridge_shape_abi_reads_query_snapshot :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L709)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L709)
 
 Verify worker queries remain isolated from later canonical component mutation.
 
@@ -4627,7 +4651,7 @@ Verify worker queries remain isolated from later canonical component mutation.
 bridge_shape_abi_rejects_stale_arc_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L495)
 
 Verify stale packed arc identities cannot query a reused animation slot.
 
@@ -4639,7 +4663,7 @@ Verify stale packed arc identities cannot query a reused animation slot.
 bridge_shape_abi_rejects_stale_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L591)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L591)
 
 Verify stale packed handles cannot resolve or mutate a reused animation slot.
 
@@ -4651,7 +4675,7 @@ Verify stale packed handles cannot resolve or mutate a reused animation slot.
 bridge_shape_abi_round_trips_packed_line_handles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L80)
 
 Verify constructors return packed identities that resolve to direct world components.
 
@@ -4663,7 +4687,7 @@ Verify constructors return packed identities that resolve to direct world compon
 bridge_shape_arc_mutation_is_atomic_at_scene_commit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L527)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L527)
 
 Verify a captured complete arc mutation becomes visible only at batch commit.
 
@@ -4675,7 +4699,7 @@ Verify a captured complete arc mutation becomes visible only at batch commit.
 bridge_shape_batch_coalesces_hide_dust_kick :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L677)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L677)
 
 Verify one batch kick does not immediately age dust emitted by an earlier hide.
 
@@ -4687,7 +4711,7 @@ Verify one batch kick does not immediately age dust emitted by an earlier hide.
 bridge_shape_hide_emits_world_geometry_dust :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L613)
 
 Verify a deferred hide emits dust on display-thread commit before visibility clears.
 
@@ -4699,7 +4723,7 @@ Verify a deferred hide emits dust on display-thread commit before visibility cle
 bridge_shape_orientation_assert_invalid_plane_rollback :: proc(t: ^testing.T, state: ^core.Euclid_General_State, batch: ^bridge_scene.Scene_Command_Batch, first_center, second_center: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/shape_orientation_test.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/shape_orientation_test.odin#L215)
 
 Verify incompatible center edits reject atomically after a successful tilt.
 
@@ -4711,7 +4735,7 @@ Verify incompatible center edits reject atomically after a successful tilt.
 bridge_shape_orientation_assert_rejections :: proc(t: ^testing.T, state: ^core.Euclid_General_State, shape: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/shape_orientation_test.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/shape_orientation_test.odin#L62)
 
 Reject zero, non-unit, and non-finite orientations at the native boundary.
 
@@ -4723,7 +4747,7 @@ Reject zero, non-unit, and non-finite orientations at the native boundary.
 bridge_shape_orientation_transactions_validate_final_plane :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/shape_orientation_test.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/shape_orientation_test.odin#L179)
 
 Verify a coherent region tilt commits while independent incompatible edits roll back.
 
@@ -4735,7 +4759,7 @@ Verify a coherent region tilt commits while independent incompatible edits roll 
 bridge_shape_orientation_transport_and_lifetime :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/shape_orientation_test.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/shape_orientation_test.odin#L16)
 
 Verify XYZW transport, snapshot isolation, rejected values, and suffix lifetime.
 
@@ -4747,7 +4771,7 @@ Verify XYZW transport, snapshot isolation, rejected values, and suffix lifetime.
 bridge_shape_reveal_queues_label_dust_contact :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L646)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L646)
 
 Verify a newly visible floor label queues one text-spanning dust contact.
 
@@ -4759,7 +4783,7 @@ Verify a newly visible floor label queues one text-spanning dust contact.
 bridge_shape_test_input :: proc(position: geometry.Vector3) -> bridge_scene.Bridge_Positioned_Shape_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L28)
 
 Return standard visible-test construction values.
 
@@ -4771,7 +4795,7 @@ Return standard visible-test construction values.
 bridge_shape_test_state :: proc() -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L21)
 
 Build one bridge state with its canonical world in root-owned storage.
 
@@ -4783,7 +4807,7 @@ Build one bridge state with its canonical world in root-owned storage.
 bridge_test_fill_reveal_slots :: proc(t: ^testing.T, state: ^core.Euclid_General_State, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L374)
 
 Fill all native reveal records with live owners for capacity preflight tests.
 
@@ -4795,7 +4819,7 @@ Fill all native reveal records with live owners for capacity preflight tests.
 bridge_test_hyperbola_departure_selection :: proc(t: ^testing.T, selection: shapemodel.Hyperbola_Branches) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_conics_test.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_conics_test.odin#L516)
 
 Inspect selected-ink departure without connecting or emitting an unselected branch.
 
@@ -4807,7 +4831,7 @@ Inspect selected-ink departure without connecting or emitting an unselected bran
 bridge_tool_batch_rejects_full_contact_queue_transactionally :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L835)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L835)
 
 Verify queue-capacity preflight rejects a complete scene batch before mutation.
 
@@ -4819,7 +4843,7 @@ Verify queue-capacity preflight rejects a complete scene batch before mutation.
 bridge_tool_moves_queue_ordered_compound_contacts :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L796)
 
 Verify committed compass moves retain ordered previous and current leg geometry.
 
@@ -4831,7 +4855,7 @@ Verify committed compass moves retain ordered previous and current leg geometry.
 bridge_tool_unlock_is_deferred_until_scene_commit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L754)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L754)
 
 Verify a captured tool unlock mutates its direct constraint only at commit.
 
@@ -4843,7 +4867,7 @@ Verify a captured tool unlock mutates its direct constraint only at commit.
 build_generated_view_snapshot_payloads :: proc(slot: ^View_Snapshot, staging: ^dynviewmodel.Dynview_System, presentation: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L231)
 
 Generate canonical presentation and semantic data into snapshot-owned storage.
 The completed slot contains self-owned copies of all populated spans and can be
@@ -4857,7 +4881,7 @@ published without consulting Julia.
 build_view_snapshot_record_payloads :: proc(slot: ^View_Snapshot, payloads: View_Snapshot_Record_Payloads) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L287)
 
 Copy and seal all semantic record families as one complete snapshot candidate.
 
@@ -4869,7 +4893,7 @@ Copy and seal all semantic record families as one complete snapshot candidate.
 build_view_snapshot_text_payloads :: proc(slot: ^View_Snapshot, presentation: string, command_text: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L262)
 
 Copy and seal canonical presentation and semantic text as one snapshot candidate.
 
@@ -4881,7 +4905,7 @@ Copy and seal canonical presentation and semantic text as one snapshot candidate
 builder_activate_reserved_line :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Line_Record, submission: operations.Active_Operation_Submission_Request, reservation: operations.Active_Operation_Reservation) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1134)
 
 Activate a fully published line or retire its exact partial construction.
 
@@ -4893,7 +4917,7 @@ Activate a fully published line or retire its exact partial construction.
 builder_apply_circle_record_edit :: proc(record: ^buildermodel.Circle_Record, job: buildermodel.Job) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L854)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L854)
 
 Publish one committed style or visibility projection to its circle record.
 
@@ -4905,7 +4929,7 @@ Publish one committed style or visibility projection to its circle record.
 builder_apply_line_record_edit :: proc(record: ^buildermodel.Line_Record, job: buildermodel.Job) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1359)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1359)
 
 Publish one committed style or visibility projection to its line record.
 
@@ -4917,7 +4941,7 @@ Publish one committed style or visibility projection to its line record.
 builder_apply_record_edit :: proc(record: ^buildermodel.Point_Record, job: buildermodel.Job) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1534)
 
 Publish one committed style or visibility projection to its point record.
 
@@ -4929,7 +4953,7 @@ Publish one committed style or visibility projection to its point record.
 builder_begin :: proc(state: ^core.Euclid_General_State) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L87)
 
 Begin one native Builder generation over the current shape-world prefix.
 
@@ -4941,7 +4965,7 @@ Begin one native Builder generation over the current shape-world prefix.
 builder_cancel_active_operation :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2071)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2071)
 
 Cancel and consume the active native result before retiring any point owner.
 
@@ -4953,7 +4977,7 @@ Cancel and consume the active native result before retiring any point owner.
 builder_capture_circle_geometry :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Circle_Record, circle: buildermodel.Circle_Geometry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L837)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L837)
 
 Capture center and full arc geometry into the same validated scene transaction.
 
@@ -4965,7 +4989,7 @@ Capture center and full arc geometry into the same validated scene transaction.
 builder_capture_circle_job :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job, record: ^buildermodel.Circle_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L818)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L818)
 
 Capture the circle's style or visibility without publishing record state early.
 
@@ -4977,7 +5001,7 @@ Capture the circle's style or visibility without publishing record state early.
 builder_capture_job :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job, entity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1497)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1497)
 
 Capture style or visibility changes without mutating canonical state early.
 
@@ -4989,7 +5013,7 @@ Capture style or visibility changes without mutating canonical state early.
 builder_capture_line_job :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job, record: ^buildermodel.Line_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1340)
 
 Capture the line's style or visibility without publishing record state early.
 
@@ -5001,7 +5025,7 @@ Capture the line's style or visibility without publishing record state early.
 builder_capture_line_positions :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Line_Record, job: buildermodel.Job) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1380)
 
 Capture both validated endpoints within the surrounding native transaction.
 
@@ -5013,7 +5037,7 @@ Capture both validated endpoints within the surrounding native transaction.
 builder_capture_style :: proc(state: ^core.Euclid_General_State, entity: u64, edit: buildermodel.Point_Style_Edit) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1519)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1519)
 
 Capture only the requested fields of one point style edit.
 
@@ -5025,7 +5049,7 @@ Capture only the requested fields of one point style edit.
 builder_circle_admission_and_world_capacity_are_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L423)
 
 Reject circle record and world-capacity exhaustion before publishing native state.
 
@@ -5037,7 +5061,7 @@ Reject circle record and world-capacity exhaustion before publishing native stat
 builder_circle_admission_captures_geometry_and_style :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L163)
 
 Capture the circle's complete resolved geometry in its FIFO record and job.
 
@@ -5049,7 +5073,7 @@ Capture the circle's complete resolved geometry in its FIFO record and job.
 builder_circle_cancellation_rolls_back_and_restart_stales_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L461)
 
 Roll back cancelled circle construction and invalidate its generation identity.
 
@@ -5061,7 +5085,7 @@ Roll back cancelled circle construction and invalidate its generation identity.
 builder_circle_completion_preserves_nonmatching_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L404)
 
 A completion cannot retire a preview with a different generation-qualified command.
 
@@ -5073,7 +5097,7 @@ A completion cannot retire a preview with a different generation-qualified comma
 builder_circle_constructs_with_captured_geometry_and_style :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L226)
 
 Construct a captured circle through the native FIFO and commit its arc.
 
@@ -5085,7 +5109,7 @@ Construct a captured circle through the native FIFO and commit its arc.
 builder_circle_effective_geometry :: proc(record: ^buildermodel.Circle_Record) -> buildermodel.Circle_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L714)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L714)
 
 Read the latest admitted circle geometry without mutating its committed record.
 
@@ -5097,7 +5121,7 @@ Read the latest admitted circle geometry without mutating its committed record.
 builder_circle_enqueue_status :: proc(runtime: ^buildermodel.Runtime) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L261)
 
 Preflight every bounded resource needed to admit a logical circle.
 
@@ -5109,7 +5133,7 @@ Preflight every bounded resource needed to admit a logical circle.
 builder_circle_moves_preserve_fifo_effective_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L308)
 
 Circle edits retain the latest queued geometry across older FIFO commits.
 
@@ -5121,7 +5145,7 @@ Circle edits retain the latest queued geometry across older FIFO commits.
 builder_circle_previous_geometry :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Circle_Record, circle: buildermodel.Circle_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L144)
 
 Keep interpolation aligned with a committed circle geometry edit.
 
@@ -5133,7 +5157,7 @@ Keep interpolation aligned with a committed circle geometry edit.
 builder_circle_submission :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job, entity: shapemodel.Shape_Entity) -> operations.Active_Operation_Submission_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1284)
 
 Build one native full-circle recipe with captured style and compass claims.
 
@@ -5145,7 +5169,7 @@ Build one native full-circle recipe with captured style and compass claims.
 builder_circle_submission_uses_terminal_default_duration :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L193)
 
 Keep the full native circle request at the Terminal compass timing and style.
 
@@ -5157,7 +5181,7 @@ Keep the full native circle request at the Terminal compass timing and style.
 builder_circle_world_capacity_available :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1746)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1746)
 
 Verify the fixed world stores can accept one standalone outlined circle.
 
@@ -5169,7 +5193,7 @@ Verify the fixed world stores can accept one standalone outlined circle.
 builder_collect_operation :: proc(state: ^core.Euclid_General_State) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1555)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1555)
 
 Consume one direct result before allowing the queue head to advance.
 
@@ -5181,7 +5205,7 @@ Consume one direct result before allowing the queue head to advance.
 builder_commit_circle_edit :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L112)
 
 Apply one admitted circle style or visibility edit transactionally.
 
@@ -5193,7 +5217,7 @@ Apply one admitted circle style or visibility edit transactionally.
 builder_commit_edit :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1450)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1450)
 
 Apply one admitted point or line edit through the native scene transaction boundary.
 
@@ -5205,7 +5229,7 @@ Apply one admitted point or line edit through the native scene transaction bound
 builder_commit_line_edit :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1400)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1400)
 
 Apply one admitted line style or visibility edit through native scene capture.
 
@@ -5217,7 +5241,7 @@ Apply one admitted line style or visibility edit through native scene capture.
 builder_commit_point_move :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Point_Record, job: buildermodel.Job) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1480)
 
 Synchronize interpolation and retire the committed point-move preview.
 
@@ -5229,7 +5253,7 @@ Synchronize interpolation and retire the committed point-move preview.
 builder_consume_native_outcome :: proc(state: ^core.Euclid_General_State, handle: operations.Active_Operation_Outcome_Handle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1868)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1868)
 
 Consume one rejected or rolled-back native result and report ownership failures.
 
@@ -5241,7 +5265,7 @@ Consume one rejected or rolled-back native result and report ownership failures.
 builder_create_reserved_line_entities :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Line_Record, predicted: shapemodel.Shape_Line_Handle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1103)
 
 Publish a line only when its actual suffix identities match preflight.
 
@@ -5253,7 +5277,7 @@ Publish a line only when its actual suffix identities match preflight.
 builder_departure_and_reentry_leave_no_late_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L1270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L1270)
 
 Retire active and queued work on departure and keep reentry free of late geometry.
 
@@ -5265,7 +5289,7 @@ Retire active and queued work on departure and keep reentry free of late geometr
 builder_enqueue_circle :: proc(state: ^core.Euclid_General_State, center, requested_point: geometry.Vector3, initial_color: color.Color_RGBA8, brush_size: f32) -> Builder_Circle_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L181)
 
 Queue one resolved circle with captured center, radius, and initial style.
 
@@ -5277,7 +5301,7 @@ Queue one resolved circle with captured center, radius, and initial style.
 builder_enqueue_circle_hide :: proc(state: ^core.Euclid_General_State, circle: buildermodel.Circle_Identity) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L634)
 
 Queue a hide command for one generation-qualified logical circle.
 
@@ -5289,7 +5313,7 @@ Queue a hide command for one generation-qualified logical circle.
 builder_enqueue_circle_job :: proc(state: ^core.Euclid_General_State, circle: buildermodel.Circle_Geometry, initial_color: color.Color_RGBA8, brush_size: f32) -> Builder_Circle_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L211)
 
 Publish one preflighted logical circle and its construction command atomically.
 
@@ -5301,7 +5325,7 @@ Publish one preflighted logical circle and its construction command atomically.
 builder_enqueue_circle_move :: proc(state: ^core.Euclid_General_State, circle: buildermodel.Circle_Identity, kind: buildermodel.Circle_Drag_Kind, center: geometry.Vector3, radius: f32) -> Builder_Circle_Move_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L650)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L650)
 
 Resolve and admit a center or radius edit against the latest accepted geometry.
 
@@ -5313,7 +5337,7 @@ Resolve and admit a center or radius edit against the latest accepted geometry.
 builder_enqueue_circle_show :: proc(state: ^core.Euclid_General_State, circle: buildermodel.Circle_Identity) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L642)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L642)
 
 Queue a show command for one generation-qualified logical circle.
 
@@ -5325,7 +5349,7 @@ Queue a show command for one generation-qualified logical circle.
 builder_enqueue_circle_style :: proc(state: ^core.Euclid_General_State, circle: buildermodel.Circle_Identity, edit: buildermodel.Point_Style_Edit) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L589)
 
 Queue a validated partial style update for a pending or ready logical circle.
 
@@ -5337,7 +5361,7 @@ Queue a validated partial style update for a pending or ready logical circle.
 builder_enqueue_circle_visibility :: proc(state: ^core.Euclid_General_State, circle: buildermodel.Circle_Identity, visible: bool) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L613)
 
 Queue a visibility change without resolving a pending circle to native state.
 
@@ -5349,7 +5373,7 @@ Queue a visibility change without resolving a pending circle to native state.
 builder_enqueue_hide :: proc(state: ^core.Euclid_General_State, point: buildermodel.Point_Identity) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L514)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L514)
 
 Queue a hide command for one generation-qualified logical point.
 
@@ -5361,7 +5385,7 @@ Queue a hide command for one generation-qualified logical point.
 builder_enqueue_job :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L911)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L911)
 
 Admit one command unless its generation has failed or bounded FIFO is full.
 
@@ -5373,7 +5397,7 @@ Admit one command unless its generation has failed or bounded FIFO is full.
 builder_enqueue_line :: proc(state: ^core.Euclid_General_State, first, requested_second: geometry.Vector3, initial_color: color.Color_RGBA8, brush_size: f32) -> Builder_Line_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L283)
 
 Queue one line with resolved endpoints and captured initial style.
 
@@ -5385,7 +5409,7 @@ Queue one line with resolved endpoints and captured initial style.
 builder_enqueue_line_endpoint_move :: proc(state: ^core.Euclid_General_State, line: buildermodel.Line_Identity, endpoint: buildermodel.Line_Endpoint_Kind, requested: geometry.Vector3) -> Builder_Line_Move_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L723)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L723)
 
 Resolve an endpoint move against the latest accepted effective line geometry.
 
@@ -5397,7 +5421,7 @@ Resolve an endpoint move against the latest accepted effective line geometry.
 builder_enqueue_line_hide :: proc(state: ^core.Euclid_General_State, line: buildermodel.Line_Identity) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L575)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L575)
 
 Queue a hide command for one generation-qualified logical line.
 
@@ -5409,7 +5433,7 @@ Queue a hide command for one generation-qualified logical line.
 builder_enqueue_line_job :: proc(state: ^core.Euclid_General_State, line: buildermodel.Line_Geometry, initial_color: color.Color_RGBA8, brush_size: f32) -> Builder_Line_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L314)
 
 Publish one preflighted logical line and its construction command atomically.
 
@@ -5421,7 +5445,7 @@ Publish one preflighted logical line and its construction command atomically.
 builder_enqueue_line_move :: proc(state: ^core.Euclid_General_State, line: buildermodel.Line_Identity, delta: geometry.Vector3) -> Builder_Line_Move_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L761)
 
 Resolve a rigid move against the latest accepted line geometry.
 
@@ -5433,7 +5457,7 @@ Resolve a rigid move against the latest accepted line geometry.
 builder_enqueue_line_show :: proc(state: ^core.Euclid_General_State, line: buildermodel.Line_Identity) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L582)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L582)
 
 Queue a show command for one generation-qualified logical line.
 
@@ -5445,7 +5469,7 @@ Queue a show command for one generation-qualified logical line.
 builder_enqueue_line_style :: proc(state: ^core.Euclid_General_State, line: buildermodel.Line_Identity, edit: buildermodel.Point_Style_Edit) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L530)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L530)
 
 Queue a validated partial style update for a pending or ready logical line.
 
@@ -5457,7 +5481,7 @@ Queue a validated partial style update for a pending or ready logical line.
 builder_enqueue_line_visibility :: proc(state: ^core.Euclid_General_State, line: buildermodel.Line_Identity, visible: bool) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L554)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L554)
 
 Queue a visibility change without resolving a pending line to native state.
 
@@ -5469,7 +5493,7 @@ Queue a visibility change without resolving a pending line to native state.
 builder_enqueue_move :: proc(state: ^core.Euclid_General_State, point: buildermodel.Point_Identity, position: geometry.Vector3) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L889)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L889)
 
 Queue one point position for transactional publication in FIFO order.
 
@@ -5481,7 +5505,7 @@ Queue one point position for transactional publication in FIFO order.
 builder_enqueue_point :: proc(state: ^core.Euclid_General_State, position: geometry.Vector3, initial_color: color.Color_RGBA8, brush_size: f32) -> Builder_Point_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L158)
 
 Queue one point with captured position and initial style.
 
@@ -5493,7 +5517,7 @@ Queue one point with captured position and initial style.
 builder_enqueue_point_job :: proc(state: ^core.Euclid_General_State, position: geometry.Vector3, initial_color: color.Color_RGBA8, brush_size: f32) -> Builder_Point_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L394)
 
 Publish one preflighted logical point and its construction command atomically.
 
@@ -5505,7 +5529,7 @@ Publish one preflighted logical point and its construction command atomically.
 builder_enqueue_resolved_line_move :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Line_Record, job: buildermodel.Job) -> Builder_Line_Move_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L796)
 
 Publish a line preview only after its complete geometry enters the FIFO.
 
@@ -5517,7 +5541,7 @@ Publish a line preview only after its complete geometry enters the FIFO.
 builder_enqueue_show :: proc(state: ^core.Euclid_General_State, point: buildermodel.Point_Identity) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L522)
 
 Queue a show command for one generation-qualified logical point.
 
@@ -5529,7 +5553,7 @@ Queue a show command for one generation-qualified logical point.
 builder_enqueue_style :: proc(state: ^core.Euclid_General_State, point: buildermodel.Point_Identity, edit: buildermodel.Point_Style_Edit) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L465)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L465)
 
 Queue a validated partial style update for a pending or ready logical point.
 
@@ -5541,7 +5565,7 @@ Queue a validated partial style update for a pending or ready logical point.
 builder_enqueue_visibility :: proc(state: ^core.Euclid_General_State, point: buildermodel.Point_Identity, visible: bool) -> (: buildermodel.Command_Identity, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L491)
 
 Queue a visibility change without resolving a pending point to a native entity.
 
@@ -5553,7 +5577,7 @@ Queue a visibility change without resolving a pending point to a native entity.
 builder_entities_match_world_suffix :: proc(runtime: ^buildermodel.Runtime, world: ^shapemodel.Shape_World) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2093)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2093)
 
 Verify that all Builder shape entities exactly cover the owned world suffix.
 
@@ -5565,7 +5589,7 @@ Verify that all Builder shape entities exactly cover the owned world suffix.
 builder_fail_head :: proc(state: ^core.Euclid_General_State, failure: Builder_Status) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1607)
 
 Keep later accepted commands but stop after one failed head and surface the error.
 
@@ -5577,7 +5601,7 @@ Keep later accepted commands but stop after one failed head and surface the erro
 builder_fail_head_record :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1635)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1635)
 
 Mark the failed head record and remove any partially published native entities.
 
@@ -5589,7 +5613,7 @@ Mark the failed head record and remove any partially published native entities.
 builder_failure_stop_and_restart_retire_points :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L1213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L1213)
 
 Stop on cancellation, preserve later accepted work, and retire generation-owned points.
 
@@ -5601,7 +5625,7 @@ Stop on cancellation, preserve later accepted work, and retire generation-owned 
 builder_fifo_capacity_includes_active_construction :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L784)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L784)
 
 Count the active head against all 32 bounded FIFO positions.
 
@@ -5613,7 +5637,7 @@ Count the active head against all 32 bounded FIFO positions.
 builder_fifo_wraparound_preserves_visibility_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L802)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L802)
 
 Preserve command order and FIFO ring wraparound while reusing one ready point.
 
@@ -5625,7 +5649,7 @@ Preserve command order and FIFO ring wraparound while reusing one ready point.
 builder_find_circle :: proc(runtime: ^buildermodel.Runtime, identity: buildermodel.Circle_Identity) -> (: ^buildermodel.Circle_Record, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1850)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1850)
 
 Resolve a generation-qualified circle identity in the bounded record table.
 
@@ -5637,7 +5661,7 @@ Resolve a generation-qualified circle identity in the bounded record table.
 builder_find_line :: proc(runtime: ^buildermodel.Runtime, identity: buildermodel.Line_Identity) -> (: ^buildermodel.Line_Record, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1833)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1833)
 
 Resolve a generation-qualified line identity in the bounded record table.
 
@@ -5649,7 +5673,7 @@ Resolve a generation-qualified line identity in the bounded record table.
 builder_find_point :: proc(runtime: ^buildermodel.Runtime, identity: buildermodel.Point_Identity) -> (: ^buildermodel.Point_Record, : Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1815)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1815)
 
 Resolve a generation-qualified point identity in the bounded record table.
 
@@ -5661,7 +5685,7 @@ Resolve a generation-qualified point identity in the bounded record table.
 builder_fixed_step :: proc(state: ^core.Euclid_General_State, allow_construction_start: bool) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L939)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L939)
 
 Start or observe one FIFO head at a deterministic display fixed-step boundary.
 
@@ -5673,7 +5697,7 @@ Start or observe one FIFO head at a deterministic display fixed-step boundary.
 builder_handle_reservation_status :: proc(state: ^core.Euclid_General_State, status: operations.Active_Operation_Status) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1712)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1712)
 
 Retry only capacity failures; every other reservation error is terminal for the FIFO.
 
@@ -5685,7 +5709,7 @@ Retry only capacity failures; every other reservation error is terminal for the 
 builder_invalid_circle_move_fails_without_scene_mutation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L381)
 
 Revalidate queued geometry before the scene transaction and leave the world intact.
 
@@ -5697,7 +5721,7 @@ Revalidate queued geometry before the scene transaction and leave the world inta
 builder_is_ready :: proc(runtime: ^buildermodel.Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2209)
 
 Ensure a runtime has a live generation and a still-available monotonic identity range.
 
@@ -5709,7 +5733,7 @@ Ensure a runtime has a live generation and a still-available monotonic identity 
 builder_job_is_circle_edit :: proc(kind: buildermodel.Job_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1332)
 
 Identify circle inspector commands handled by the construction FIFO.
 
@@ -5721,7 +5745,7 @@ Identify circle inspector commands handled by the construction FIFO.
 builder_job_is_line_edit :: proc(kind: buildermodel.Job_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1324)
 
 Identify line inspector commands supported by the construction FIFO.
 
@@ -5733,7 +5757,7 @@ Identify line inspector commands supported by the construction FIFO.
 builder_job_request_id :: proc(identity: buildermodel.Command_Identity) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2216)
 
 Reserve the high-bit request namespace for Builder operation identities.
 
@@ -5745,7 +5769,7 @@ Reserve the high-bit request namespace for Builder operation identities.
 builder_line_admission_respects_queue_and_record_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L593)
 
 Keep the line head pending when the shared FIFO is full and enforce line-record bounds.
 
@@ -5757,7 +5781,7 @@ Keep the line head pending when the shared FIFO is full and enforce line-record 
 builder_line_cancellation_rolls_back_owned_entities :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L714)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L714)
 
 Roll back the complete host/endpoint group when its native recipe is cancelled.
 
@@ -5769,7 +5793,7 @@ Roll back the complete host/endpoint group when its native recipe is cancelled.
 builder_line_construction_advances_from_empty_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L538)
 
 Keep the first visible sample interpolated from the start, then follow pen progress.
 
@@ -5781,7 +5805,7 @@ Keep the first visible sample interpolated from the start, then follow pen progr
 builder_line_constructs_and_commits_captured_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L497)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L497)
 
 Construct a captured line through the native FIFO and commit both endpoint transforms.
 
@@ -5793,7 +5817,7 @@ Construct a captured line through the native FIFO and commit both endpoint trans
 builder_line_effective_geometry :: proc(record: ^buildermodel.Line_Record) -> buildermodel.Line_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L874)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L874)
 
 Read the latest queued endpoints without changing authoritative geometry.
 
@@ -5805,7 +5829,7 @@ Read the latest queued endpoints without changing authoritative geometry.
 builder_line_endpoint_moves_preserve_fifo_effective_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L1005)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L1005)
 
 Resolve paused endpoint edits against the newest accepted preview and retire by command.
 
@@ -5817,7 +5841,7 @@ Resolve paused endpoint edits against the newest accepted preview and retire by 
 builder_line_enqueue_status :: proc(runtime: ^buildermodel.Runtime) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L372)
 
 Preflight every bounded resource needed to admit a logical line.
 
@@ -5829,7 +5853,7 @@ Preflight every bounded resource needed to admit a logical line.
 builder_line_move_orders_with_endpoint_edit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L1046)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L1046)
 
 Whole-line moves and endpoint edits retain FIFO previews and commit together.
 
@@ -5841,7 +5865,7 @@ Whole-line moves and endpoint edits retain FIFO previews and commit together.
 builder_line_native_capacity_failure_publishes_no_entities :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L619)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L619)
 
 Reject world-capacity exhaustion before line publication and retain failure status.
 
@@ -5853,7 +5877,7 @@ Reject world-capacity exhaustion before line publication and retain failure stat
 builder_line_previous_positions :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Line_Record, job: buildermodel.Job) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1436)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1436)
 
 Prevent interpolation from stale endpoint positions after a line move commits.
 
@@ -5865,7 +5889,7 @@ Prevent interpolation from stale endpoint positions after a line move commits.
 builder_line_record_handle :: proc(record: ^buildermodel.Line_Record) -> shapemodel.Shape_Line_Handle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1798)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1798)
 
 Recover the native construction handle from a logical line record.
 
@@ -5877,7 +5901,7 @@ Recover the native construction handle from a logical line record.
 builder_line_retries_native_operation_slot_pressure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L685)
 
 Retry a queued line while native operation slots are temporarily exhausted.
 
@@ -5889,7 +5913,7 @@ Retry a queued line while native operation slots are temporarily exhausted.
 builder_line_submission :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job, line: shapemodel.Shape_Line_Handle) -> operations.Active_Operation_Submission_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1241)
 
 Build one native line recipe with host, endpoint, and pen claims.
 
@@ -5901,7 +5925,7 @@ Build one native line recipe with host, endpoint, and pen claims.
 builder_line_submission_uses_terminal_default_duration :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L133)
 
 Capture line style, ordered endpoints, duration, and all native resource claims.
 
@@ -5913,7 +5937,7 @@ Capture line style, ordered endpoints, duration, and all native resource claims.
 builder_line_world_capacity_available :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1735)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1735)
 
 Verify the fixed world stores can accept one standalone line and two endpoints.
 
@@ -5925,7 +5949,7 @@ Verify the fixed world stores can accept one standalone line and two endpoints.
 builder_mark_head_constructed :: proc(runtime: ^buildermodel.Runtime, job: buildermodel.Job) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1580)
 
 Mark the successfully committed construction record as ready.
 
@@ -5937,7 +5961,7 @@ Mark the successfully committed construction record as ready.
 builder_mark_line_entities :: proc(world: ^shapemodel.Shape_World, record: ^buildermodel.Line_Record, entity_map: ^Builder_Owned_Entity_Map) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2186)
 
 Mark all three consecutive native entities owned by one line record.
 
@@ -5949,7 +5973,7 @@ Mark all three consecutive native entities owned by one line record.
 builder_mark_owned_entity :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, entity_map: ^Builder_Owned_Entity_Map) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2168)
 
 Mark one generation-qualified entity in the contiguous owned suffix.
 
@@ -5961,7 +5985,7 @@ Mark one generation-qualified entity in the contiguous owned suffix.
 builder_mark_runtime_circle_entities :: proc(runtime: ^buildermodel.Runtime, world: ^shapemodel.Shape_World, entity_map: ^Builder_Owned_Entity_Map) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2143)
 
 Mark every live circle identity in the runtime entity map.
 
@@ -5973,7 +5997,7 @@ Mark every live circle identity in the runtime entity map.
 builder_mark_runtime_line_entities :: proc(runtime: ^buildermodel.Runtime, world: ^shapemodel.Shape_World, entity_map: ^Builder_Owned_Entity_Map) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2130)
 
 Mark every line entity group in the runtime entity map.
 
@@ -5985,7 +6009,7 @@ Mark every line entity group in the runtime entity map.
 builder_mark_runtime_point_entities :: proc(runtime: ^buildermodel.Runtime, world: ^shapemodel.Shape_World, entity_map: ^Builder_Owned_Entity_Map) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2116)
 
 Mark every live point identity in the runtime entity map.
 
@@ -5997,7 +6021,7 @@ Mark every live point identity in the runtime entity map.
 builder_move_commits_transactionally_in_fifo_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L828)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L828)
 
 Position changes commit in order and preserve point identity and style.
 
@@ -6009,7 +6033,7 @@ Position changes commit in order and preserve point identity and style.
 builder_move_preview_tracks_latest_admitted_command :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L868)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L868)
 
 An older committed move cannot retire a newer move's displayed preview.
 
@@ -6021,7 +6045,7 @@ An older committed move cannot retire a newer move's displayed preview.
 builder_native_only_steps_exceed_formation_ledger_without_tick_requests :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L894)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L894)
 
 Stress native-only Builder edits beyond interval-ledger capacity without Julia ticks.
 
@@ -6033,7 +6057,7 @@ Stress native-only Builder edits beyond interval-ledger capacity without Julia t
 builder_next_line_handle :: proc(world: ^shapemodel.Shape_World) -> (: shapemodel.Shape_Line_Handle, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1758)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1758)
 
 Predict all three suffix identities without mutating the shape registry.
 
@@ -6045,7 +6069,7 @@ Predict all three suffix identities without mutating the shape registry.
 builder_owned_entity_map_is_complete :: proc(entity_map: ^Builder_Owned_Entity_Map, expected_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2157)
 
 Ensure each slot in the owned world suffix has exactly one Builder owner.
 
@@ -6057,7 +6081,7 @@ Ensure each slot in the owned world suffix has exactly one Builder owner.
 builder_pack_color :: proc(value: color.Color_RGBA8) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2221)
 
 Pack the captured RGBA bytes using the native modifier color convention.
 
@@ -6069,7 +6093,7 @@ Pack the captured RGBA bytes using the native modifier color convention.
 builder_pending_circle_edits_commit_in_fifo_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L268)
 
 Apply circle inspection changes only after the native construction head completes.
 
@@ -6081,7 +6105,7 @@ Apply circle inspection changes only after the native construction head complete
 builder_pending_line_edits_commit_in_fifo_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L963)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L963)
 
 Apply line inspection changes only after the native construction head completes.
 
@@ -6093,7 +6117,7 @@ Apply line inspection changes only after the native construction head completes.
 builder_pending_point_edits_commit_in_fifo_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L928)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L928)
 
 Resolve edits accepted against a pending point after its native recipe commits.
 
@@ -6105,7 +6129,7 @@ Resolve edits accepted against a pending point after its native recipe commits.
 builder_point_enqueue_status :: proc(runtime: ^buildermodel.Runtime) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L443)
 
 Preflight every bounded resource needed to admit a logical point.
 
@@ -6117,7 +6141,7 @@ Preflight every bounded resource needed to admit a logical point.
 builder_point_submission :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job, entity: shapemodel.Shape_Entity) -> operations.Active_Operation_Submission_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1209)
 
 Build one native point recipe with unique Builder correlation and physical claims.
 
@@ -6129,7 +6153,7 @@ Build one native point recipe with unique Builder correlation and physical claim
 builder_point_submission_uses_terminal_default_duration :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L103)
 
 Keep Builder point construction at Terminal's default full-sequence duration.
 
@@ -6141,7 +6165,7 @@ Keep Builder point construction at Terminal's default full-sequence duration.
 builder_point_world_capacity_available :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1724)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1724)
 
 Verify the fixed world stores can accept one standalone point.
 
@@ -6153,7 +6177,7 @@ Verify the fixed world stores can accept one standalone point.
 builder_pop_head :: proc(runtime: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1808)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1808)
 
 Remove a committed FIFO head and preserve ring wraparound.
 
@@ -6165,7 +6189,7 @@ Remove a committed FIFO head and preserve ring wraparound.
 builder_publish_reserved_circle :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Circle_Record, predicted: shapemodel.Shape_Entity, submission: operations.Active_Operation_Submission_Request, reservation: operations.Active_Operation_Reservation) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1153)
 
 Publish one outlined circle and activate its reserved compass recipe.
 
@@ -6177,7 +6201,7 @@ Publish one outlined circle and activate its reserved compass recipe.
 builder_publish_reserved_line :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Line_Record, predicted: shapemodel.Shape_Line_Handle, submission: operations.Active_Operation_Submission_Request, reservation: operations.Active_Operation_Reservation) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1091)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1091)
 
 Publish one line and activate its already-reserved native recipe.
 
@@ -6189,7 +6213,7 @@ Publish one line and activate its already-reserved native recipe.
 builder_publish_reserved_point :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Point_Record, predicted: shapemodel.Shape_Entity, submission: operations.Active_Operation_Submission_Request, reservation: operations.Active_Operation_Reservation) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1054)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1054)
 
 Publish one point and activate its already-reserved native recipe.
 
@@ -6201,7 +6225,7 @@ Publish one point and activate its already-reserved native recipe.
 builder_reject_circle_reservation :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Circle_Record, created: shapemodel.Shape_Entity, reservation: operations.Active_Operation_Reservation) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1189)
 
 Reject a reserved circle recipe and retire its exact partial arc host.
 
@@ -6213,7 +6237,7 @@ Reject a reserved circle recipe and retire its exact partial arc host.
 builder_reject_line_reservation :: proc(state: ^core.Euclid_General_State, reservation: operations.Active_Operation_Reservation) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1123)
 
 Reject a reserved line recipe and release its exact native-owned outcome.
 
@@ -6225,7 +6249,7 @@ Reject a reserved line recipe and release its exact native-owned outcome.
 builder_rejected_admission_rolls_back_and_stops_fifo :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L1168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L1168)
 
 Roll back rejected initial admission, stop later work, and reject active-only identities.
 
@@ -6237,7 +6261,7 @@ Roll back rejected initial admission, stop later work, and reject active-only id
 builder_rejected_circle_move_preserves_accepted_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L353)
 
 Failed and stale circle admissions cannot replace an already accepted preview.
 
@@ -6249,7 +6273,7 @@ Failed and stale circle admissions cannot replace an already accepted preview.
 builder_rejected_line_endpoint_move_preserves_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L1087)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L1087)
 
 A rejected endpoint command cannot replace the last admitted effective geometry.
 
@@ -6261,7 +6285,7 @@ A rejected endpoint command cannot replace the last admitted effective geometry.
 builder_remove_circle_record_entity :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Circle_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1660)
 
 Remove a partially constructed circle only while it remains the latest arc.
 
@@ -6273,7 +6297,7 @@ Remove a partially constructed circle only while it remains the latest arc.
 builder_remove_line_record_entities :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Line_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1693)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1693)
 
 Remove a partially constructed line only while its full entity group is the suffix.
 
@@ -6285,7 +6309,7 @@ Remove a partially constructed line only while its full entity group is the suff
 builder_remove_point_record_entity :: proc(state: ^core.Euclid_General_State, record: ^buildermodel.Point_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1677)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1677)
 
 Remove a partially constructed point only while it remains the latest entity.
 
@@ -6297,7 +6321,7 @@ Remove a partially constructed point only while it remains the latest entity.
 builder_reset_after_animation_rewind :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1988)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1988)
 
 Forget Builder identities after the animation lifecycle rewinds the shape world.
 
@@ -6309,7 +6333,7 @@ Forget Builder identities after the animation lifecycle rewinds the shape world.
 builder_reset_compass_tool :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2031)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2031)
 
 Hide the shared construction compass and clear its transient active feature.
 
@@ -6321,7 +6345,7 @@ Hide the shared construction compass and clear its transient active feature.
 builder_reset_construction_tool :: proc(state: ^core.Euclid_General_State, kind: buildermodel.Job_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2013)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2013)
 
 Reset the shared apparatus owned by a failed or cancelled Builder recipe.
 
@@ -6333,7 +6357,7 @@ Reset the shared apparatus owned by a failed or cancelled Builder recipe.
 builder_reset_pen_tool :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2022)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2022)
 
 Hide the shared construction pen and clear its transient active feature.
 
@@ -6345,7 +6369,7 @@ Hide the shared construction pen and clear its transient active feature.
 builder_reset_tool :: proc(state: ^core.Euclid_General_State, tool: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2041)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2041)
 
 Retire one shared tool's transient feature and visible presentation atomically.
 
@@ -6357,7 +6381,7 @@ Retire one shared tool's transient feature and visible presentation atomically.
 builder_resolve_circle_move :: proc(record: ^buildermodel.Circle_Record, kind: buildermodel.Circle_Drag_Kind, center: geometry.Vector3, radius: f32) -> (: buildermodel.Job, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L693)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L693)
 
 Build a complete FIFO job from the current effective circle and handle intent.
 
@@ -6369,7 +6393,7 @@ Build a complete FIFO job from the current effective circle and handle intent.
 builder_restart :: proc(state: ^core.Euclid_General_State) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1880)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1880)
 
 Retire one Builder generation only when its entity suffix is exclusively owned.
 
@@ -6381,7 +6405,7 @@ Retire one Builder generation only when its entity suffix is exclusively owned.
 builder_restart_cancels_active_recipe_and_cleans_entities :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L1244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L1244)
 
 Cancel an active native recipe and remove its owned point during explicit restart.
 
@@ -6393,7 +6417,7 @@ Cancel an active native recipe and remove its owned point during explicit restar
 builder_restart_retires_mixed_point_and_line_groups :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L745)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L745)
 
 Retire mixed point and line groups in reverse native suffix order.
 
@@ -6405,7 +6429,7 @@ Retire mixed point and line groups in reverse native suffix order.
 builder_retire_circle_at_slot :: proc(state: ^core.Euclid_General_State, slot: u32) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1962)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1962)
 
 Retire a circle arc when it is the latest world entity.
 
@@ -6417,7 +6441,7 @@ Retire a circle arc when it is the latest world entity.
 builder_retire_line_at_slot :: proc(state: ^core.Euclid_General_State, slot: u32) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1949)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1949)
 
 Retire a line group when its second point is the latest world entity.
 
@@ -6429,7 +6453,7 @@ Retire a line group when its second point is the latest world entity.
 builder_retire_owned_entities :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1918)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1918)
 
 Remove owned objects in strict reverse entity append order.
 
@@ -6441,7 +6465,7 @@ Remove owned objects in strict reverse entity append order.
 builder_retire_owned_entity_at_slot :: proc(state: ^core.Euclid_General_State, slot: u32) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1931)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1931)
 
 Find and retire the Builder record whose last entity occupies the world suffix.
 
@@ -6453,7 +6477,7 @@ Find and retire the Builder record whose last entity occupies the world suffix.
 builder_retire_point_at_slot :: proc(state: ^core.Euclid_General_State, slot: u32) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1975)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1975)
 
 Retire a point when it is the latest world entity.
 
@@ -6465,7 +6489,7 @@ Retire a point when it is the latest world entity.
 builder_retries_native_slot_pressure_without_leaking_point :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L1120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L1120)
 
 Retain the pending head and avoid point publication while operation slots are full.
 
@@ -6477,7 +6501,7 @@ Retain the pending head and avoid point publication while operation slots are fu
 builder_start_circle :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1028)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1028)
 
 Reserve native operation storage before publishing the circle arc host.
 
@@ -6489,7 +6513,7 @@ Reserve native operation storage before publishing the circle arc host.
 builder_start_line :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1000)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1000)
 
 Reserve native operation storage before publishing the line host and endpoints.
 
@@ -6501,7 +6525,7 @@ Reserve native operation storage before publishing the line host and endpoints.
 builder_start_point :: proc(state: ^core.Euclid_General_State, job: buildermodel.Job) -> Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L975)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L975)
 
 Reserve native operation storage before publishing the point entity.
 
@@ -6513,7 +6537,7 @@ Reserve native operation storage before publishing the point entity.
 builder_steady_state_does_not_submit_animation_ticks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L321)
 
 Builder steady-state scheduling never submits authored Julia animation ticks.
 
@@ -6525,7 +6549,7 @@ Builder steady-state scheduling never submits authored Julia animation ticks.
 builder_store_line_entities :: proc(record: ^buildermodel.Line_Record, line: shapemodel.Shape_Line_Handle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L1790)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L1790)
 
 Store a line handle as generation-qualified native entity identities.
 
@@ -6537,7 +6561,7 @@ Store a line handle as generation-qualified native entity identities.
 builder_test_complete_circle_head :: proc(t: ^testing.T, state: ^core.Euclid_General_State, identity: buildermodel.Circle_Identity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L80)
 
 Advance one circle construction through the Terminal-default compass duration.
 
@@ -6549,7 +6573,7 @@ Advance one circle construction through the Terminal-default compass duration.
 builder_test_complete_head :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L765)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L765)
 
 Advance one construction through the Terminal-default full pen duration.
 
@@ -6561,7 +6585,7 @@ Advance one construction through the Terminal-default full pen duration.
 builder_test_complete_line_head :: proc(t: ^testing.T, state: ^core.Euclid_General_State, identity: buildermodel.Line_Identity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L58)
 
 Advance one construction through the Terminal-default full line duration.
 
@@ -6573,7 +6597,7 @@ Advance one construction through the Terminal-default full line duration.
 builder_test_enqueue_point :: proc(t: ^testing.T, state: ^core.Euclid_General_State) -> buildermodel.Point_Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L48)
 
 Enqueue one point with stable test style and placement.
 
@@ -6585,7 +6609,7 @@ Enqueue one point with stable test style and placement.
 builder_test_expect_circle_geometry :: proc(t: ^testing.T, state: ^core.Euclid_General_State, record: ^buildermodel.Circle_Record, expected: buildermodel.Circle_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L335)
 
 Verify committed scene geometry and interpolation samples match the FIFO record.
 
@@ -6597,7 +6621,7 @@ Verify committed scene geometry and interpolation samples match the FIFO record.
 builder_test_expect_line_midpoint :: proc(t: ^testing.T, state: ^core.Euclid_General_State, record: ^buildermodel.Line_Record, first, second: geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L573)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L573)
 
 Verify midpoint interpolation and pen position during line construction.
 
@@ -6609,7 +6633,7 @@ Verify midpoint interpolation and pen position during line construction.
 builder_test_expect_line_transform_position :: proc(t: ^testing.T, state: ^core.Euclid_General_State, entity: u64, expected: geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L1074)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L1074)
 
 Verify committed and previous positions agree to suppress stale interpolation.
 
@@ -6621,7 +6645,7 @@ Verify committed and previous positions agree to suppress stale interpolation.
 builder_test_native_pressure_state_create :: proc(t: ^testing.T) -> (: ^core.Euclid_General_State, : [operations.ACTIVE_OPERATION_SLOT_COUNT]operations.Active_Operation_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L642)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L642)
 
 Create a Builder baseline with every native operation slot occupied.
 
@@ -6633,7 +6657,7 @@ Create a Builder baseline with every native operation slot occupied.
 builder_test_state_create :: proc(t: ^testing.T) -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L18)
 
 Keep a real pen and live formation generation in the frozen test baseline.
 
@@ -6645,7 +6669,7 @@ Keep a real pen and live formation generation in the frozen test baseline.
 builder_test_state_destroy :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler_test.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler_test.odin#L40)
 
 Cancel a live Builder recipe before releasing the owning test state.
 
@@ -6657,7 +6681,7 @@ Cancel a live Builder recipe before releasing the owning test state.
 builder_vector_is_finite :: proc(value: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L2202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L2202)
 
 Validate a finite three-dimensional placement captured at admission.
 
@@ -6669,7 +6693,7 @@ Validate a finite three-dimensional placement captured at admission.
 call_global_euclid_loop :: proc(state: ^core.Euclid_General_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L704)
 
 Execute the Julia global loop callback for one simulation step.
 
@@ -6688,7 +6712,7 @@ Notes:
 call_include_packaged_script :: proc(include_fn: ^julialib.jl_value_t, script_path: string, exit_on_failure: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L282)
 
 Call Main.include on the packaged Julia entry script path.
 
@@ -6700,7 +6724,7 @@ Call Main.include on the packaged Julia entry script path.
 call_julia_callback1 :: proc(state: ^core.Euclid_General_State, callback, argument: ^julialib.jl_value_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations.odin#L31)
 
 Invoke one Julia callback through the stack-preserving diagnostic boundary.
 
@@ -6712,7 +6736,7 @@ Invoke one Julia callback through the stack-preserving diagnostic boundary.
 call_julia_callback2 :: proc(state: ^core.Euclid_General_State, callback, first, second: ^julialib.jl_value_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations.odin#L40)
 
 Invoke one two-argument Julia callback through the diagnostic boundary.
 
@@ -6724,7 +6748,7 @@ Invoke one two-argument Julia callback through the diagnostic boundary.
 capture_native_plane_test_request :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request: modifier.Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/shape_orientation_test.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/shape_orientation_test.odin#L169)
 
 Capture proposed native edits without committing away their shared plane boundary.
 
@@ -6736,7 +6760,7 @@ Capture proposed native edits without committing away their shared plane boundar
 catalog_materializer_test_append :: proc(generation: ^content.Content_Generation, record: ^content.Catalog_Record, name, path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L83)
 
 Append one record's strings before storing its generation-local references.
 
@@ -6748,7 +6772,7 @@ Append one record's strings before storing its generation-local references.
 catalog_materializer_test_id :: proc(value: u8) -> uuid.Identifier {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L98)
 
 Return a distinct nonzero stable identity for one fixture record.
 
@@ -6760,7 +6784,7 @@ Return a distinct nonzero stable identity for one fixture record.
 catalog_materializer_test_snapshot :: proc() -> ^content.Content_Generation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L20)
 
 Build a compact generation fixture with intentionally nonsequential child order.
 
@@ -6772,7 +6796,7 @@ Build a compact generation fixture with intentionally nonsequential child order.
 catalog_path_copy_test_call :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier, destination: []u8, capacity: i32) -> (: i32, : Animation_Implementation_Path_Metadata) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L212)
 
 Route a stable UUID through the C ABI with caller-owned bounded destination bytes.
 
@@ -6784,7 +6808,7 @@ Route a stable UUID through the C ABI with caller-owned bounded destination byte
 catalog_path_copy_test_native_entries :: proc(t: ^testing.T, state: ^core.Euclid_General_State, destination: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L190)
 
 Verify native catalogue nodes and unknown UUIDs preserve the bounded ABI contract.
 
@@ -6796,7 +6820,7 @@ Verify native catalogue nodes and unknown UUIDs preserve the bounded ABI contrac
 catalog_path_copy_uses_materialized_registry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L157)
 
 Verify UUID lookup copies paths and reports both pathless native destinations.
 
@@ -6808,7 +6832,7 @@ Verify UUID lookup copies paths and reports both pathless native destinations.
 catalog_snapshot_materializer_rejects_invalid_topology :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L227)
 
 Verify malformed snapshots fail closed and leave no partially published registry.
 
@@ -6820,7 +6844,7 @@ Verify malformed snapshots fail closed and leave no partially published registry
 catalog_snapshot_materializes_native_registry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L106)
 
 Verify snapshot materialization preserves identity, paths, and both orderings.
 
@@ -6832,7 +6856,7 @@ Verify snapshot materialization preserves identity, paths, and both orderings.
 catalog_snapshot_preserves_materialized_registry :: proc(t: ^testing.T, iface: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^content.Content_Generation, root: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L130)
 
 Verify reset isolation, default selection, and registry cleanup.
 
@@ -6844,7 +6868,7 @@ Verify reset isolation, default selection, and registry cleanup.
 clear_animation_accumulated_time :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L80)
 
 Drop paused elapsed time without changing committed authored progress.
 
@@ -6856,7 +6880,7 @@ Drop paused elapsed time without changing committed authored progress.
 clear_julia_egress_dispatch :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L411)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L411)
 
 Remove the normal-runtime destination and clear any unclaimed display-owned content.
 
@@ -6868,7 +6892,7 @@ Remove the normal-runtime destination and clear any unclaimed display-owned cont
 clear_stale_published_view :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L233)
 
 Keep previous semantic commands from appearing under a new selection.
 The old slot and display staging are released together so presentation and semantic content
@@ -6882,7 +6906,7 @@ cannot refer to different animations.
 coalesce_animation_tick :: proc(service: ^Julia_Runtime_Service, dt, authored_dt: f32, accelerated: bool, step: u64 = 1) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L17)
 
 Preserve bounded elapsed time while one replaceable tick is in flight.
 The cap prevents a delayed worker from replaying an unbounded simulation interval when
@@ -6896,7 +6920,7 @@ it next accepts a tick.
 commit_active_operation_sample :: proc(state: ^core.Euclid_General_State, producer_id: u64, sample: Active_Operation_Sample) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/active_operations.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/active_operations.odin#L166)
 
 Commit one modifier sample through the shared native scene validator and applier.
 
@@ -6908,7 +6932,7 @@ Commit one modifier sample through the shared native scene validator and applier
 commit_animation_lifecycle_transition :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, transition: Animation_Lifecycle_Transition) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L160)
 
 Commit owner state after Julia's lifecycle transaction has succeeded.
 
@@ -6920,7 +6944,7 @@ Commit owner state after Julia's lifecycle transaction has succeeded.
 commit_animation_reset_bookkeeping :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L682)
 
 Publish cooldown and evidence after one actor-owned native reset commits.
 
@@ -6932,7 +6956,7 @@ Publish cooldown and evidence after one actor-owned native reset commits.
 commit_animation_selection :: proc(state: ^core.Euclid_General_State, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L717)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L717)
 
 Publish the selected animation pointer and its next host-owned generation.
 
@@ -6944,7 +6968,7 @@ Publish the selected animation pointer and its next host-owned generation.
 commit_completed_animation_tick :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot, matches_current: bool) -> (: bool, : string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L256)
 
 Reconcile and commit one completed Julia result while retiring its overlap record.
 
@@ -6956,7 +6980,7 @@ Reconcile and commit one completed Julia result while retiring its overlap recor
 commit_julia_runtime_generation :: proc(service: ^Julia_Runtime_Service, generation: ^julialib.jl_value_t) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L194)
 
 Commit one validated candidate as the runtime host's active generation.
 
@@ -6968,7 +6992,7 @@ Commit one validated candidate as the runtime host's active generation.
 complete_actor_animation_lifecycle :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request_id: u64, operation, status: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L393)
 
 Complete one supervisor lifecycle status, including the native reset barrier.
 
@@ -6980,7 +7004,7 @@ Complete one supervisor lifecycle status, including the native reset barrier.
 complete_animation_lifecycle_slot :: proc(slot: ^bridgemodel.Animation_Lifecycle_Slot, succeeded: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L290)
 
 Publish one lifecycle outcome and release the worker-owned slot for handoff.
 
@@ -6992,7 +7016,7 @@ Publish one lifecycle outcome and release the worker-owned slot for handoff.
 configure_julia_egress_dispatch :: proc(service: ^Julia_Runtime_Service, dispatch: bridgemodel.Julia_Egress_Dispatch_Proc, user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L394)
 
 Install the sole normal-runtime non-event destination and route startup content.
 
@@ -7004,7 +7028,7 @@ Install the sole normal-runtime non-event destination and route startup content.
 copy_animation_content_specification :: proc(state: ^core.Euclid_General_State, invocation: Animation_Content_Invocation, output: ^contentdata.Animation_Content_Specification) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/content_specification.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/content_specification.odin#L76)
 
 Copy one validated callback value to Julia-owned storage; failed queries leave it unchanged.
 
@@ -7016,7 +7040,7 @@ Copy one validated callback value to Julia-owned storage; failed queries leave i
 copy_animation_implementation_path :: proc(state: ^core.Euclid_General_State, stable_id: cstring, destination: ^u8, destination_capacity: i32, metadata: ^Animation_Implementation_Path_Metadata) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L180)
 
 Copy a generation-local implementation path and report its required byte count.
 
@@ -7028,7 +7052,7 @@ Copy a generation-local implementation path and report its required byte count.
 copy_animation_intervals_to_slot :: proc(service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L174)
 
 Copy the precise authored intervals into the immutable submitted tick slot.
 
@@ -7040,7 +7064,7 @@ Copy the precise authored intervals into the immutable submitted tick slot.
 copy_animation_node_implementation_path :: proc(node: ^bridgemodel.Euclid_Julia_Animation_Interface, destination: ^u8, destination_capacity: i32, metadata: ^Animation_Implementation_Path_Metadata) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L207)
 
 Copy one resolved node's path while reporting its kind and required capacity.
 
@@ -7052,7 +7076,7 @@ Copy one resolved node's path while reporting its kind and required capacity.
 create_julia_interface_reload_candidate :: proc(service: ^Julia_Runtime_Service, package_identity: [32]byte) -> ^julialib.jl_value_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L263)
 
 Construct one rooted reload candidate and publish construction failure.
 
@@ -7064,7 +7088,7 @@ Construct one rooted reload candidate and publish construction failure.
 create_julia_runtime_generation :: proc(service: ^Julia_Runtime_Service) -> ^julialib.jl_value_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L165)
 
 Construct one generation into a caller-rooted Julia value slot.
 
@@ -7076,7 +7100,7 @@ Construct one generation into a caller-rooted Julia value slot.
 create_julia_runtime_host :: proc(state: ^core.Euclid_General_State, asset_config: ^files.Asset_Root_Config = nil) -> ^julialib.jl_value_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L727)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L727)
 
 Construct the Julia-defined runtime host after the stable script is loaded.
 
@@ -7091,7 +7115,7 @@ Returns:
 create_julia_runtime_service :: proc(allocator: mem.Allocator, profile_path: string = "", asset_config: ^files.Asset_Root_Config = nil) -> (: ^Julia_Runtime_Service, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L403)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L403)
 
 Create bounded consumer inboxes, staging storage, and the persistent Julia owner worker.
 On partial failure, resources are released in reverse construction order. The caller owns
@@ -7105,7 +7129,7 @@ the returned service and must stop Julia before destroy_julia_runtime_service.
 create_julia_runtime_service_with_worker :: proc(allocator: mem.Allocator, profile_path: string, asset_config: ^files.Asset_Root_Config, worker_start: Julia_Runtime_Worker_Start_Proc) -> (: ^Julia_Runtime_Service, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L413)
 
 Create and unwind the service using an injectable worker-start operation.
 
@@ -7117,7 +7141,7 @@ Create and unwind the service using an injectable worker-start operation.
 current_animation_generation :: proc(state: ^core.Euclid_General_State) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L674)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L674)
 
 Read the current animation generation from the runtime service (0 when absent).
 
@@ -7129,7 +7153,7 @@ Read the current animation generation from the runtime service (0 when absent).
 current_terminal_generation :: proc(state: ^core.Euclid_General_State) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L188)
 
 Return the active Terminal session generation, or zero when it is unavailable.
 
@@ -7141,7 +7165,7 @@ Return the active Terminal session generation, or zero when it is unavailable.
 current_view_snapshot_text :: proc(state: ^core.Euclid_General_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L10)
 
 Return canonical presentation text only when it belongs to the active animation.
 The returned string aliases service-owned published slot storage until replacement.
@@ -7154,7 +7178,7 @@ The returned string aliases service-owned published slot storage until replaceme
 decode_highlight_identity :: proc(command: ^julialib.jl_value_t) -> protocol.Highlight_Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting.odin#L69)
 
 Copy the pointer-free identity while its enclosing command remains rooted.
 
@@ -7166,7 +7190,7 @@ Copy the pointer-free identity while its enclosing command remains rooted.
 decode_highlight_result :: proc(command: ^julialib.jl_value_t) -> protocol.Highlight_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting.odin#L77)
 
 Decode a rooted typed run vector; no Julia pointer escapes the synchronous send.
 
@@ -7178,7 +7202,7 @@ Decode a rooted typed run vector; no Julia pointer escapes the synchronous send.
 decode_julia_animation_control :: proc(message: ^bridgemodel.Julia_Host_Ingress) -> (: Julia_Decoded_Control, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L998)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L998)
 
 Decode one animation control into a bridge-private compatibility request.
 
@@ -7190,7 +7214,7 @@ Decode one animation control into a bridge-private compatibility request.
 decode_julia_completion :: proc(message: ^bridgemodel.Julia_Host_Egress) -> (: Julia_Event, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L158)
 
 Normalize one typed completion envelope for display-owned metadata handling.
 
@@ -7202,7 +7226,7 @@ Normalize one typed completion envelope for display-owned metadata handling.
 decode_julia_control :: proc(message: ^bridgemodel.Julia_Host_Ingress) -> (: Julia_Decoded_Control, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1026)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1026)
 
 Decode one runtime or harness control into a bridge-private execution record.
 
@@ -7214,7 +7238,7 @@ Decode one runtime or harness control into a bridge-private execution record.
 destroy_julia_interface_instance :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L177)
 
 Destroy registry allocations owned by one retired interface generation.
 
@@ -7226,7 +7250,7 @@ Destroy registry allocations owned by one retired interface generation.
 destroy_julia_interface_resources :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L165)
 
 Destroy Julia interface arena resources prior to freeing the interface struct.
 
@@ -7241,7 +7265,7 @@ Parameters:
 destroy_julia_runtime_mailboxes :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L368)
 
 Destroy consumer storage after both owners and all native payload borrowers stop.
 
@@ -7253,7 +7277,7 @@ Destroy consumer storage after both owners and all native payload borrowers stop
 destroy_julia_runtime_service :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L675)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L675)
 
 Join the stopped worker and release receiver inboxes and service staging storage.
 The shutdown request must already have completed; destroying a live worker would violate
@@ -7267,7 +7291,7 @@ Julia ownership and may leave queued payloads unprocessed.
 destroy_unstarted_julia_runtime_service :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L468)
 
 Release initialized service storage before a worker has started.
 
@@ -7279,7 +7303,7 @@ Release initialized service storage before a worker has started.
 diagnostic_occurrence_should_log :: proc(count: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L478)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L478)
 
 Report whether one cumulative occurrence count is a power of two.
 This bounds repeated diagnostics while retaining increasing pressure visibility.
@@ -7292,7 +7316,7 @@ This bounds repeated diagnostics while retaining increasing pressure visibility.
 discard_julia_runtime_generation :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L236)
 
 Retire the runtime host's uncommitted candidate after rollback.
 
@@ -7304,7 +7328,7 @@ Retire the runtime host's uncommitted candidate after rollback.
 drain_julia_egress :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L359)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L359)
 
 Dispatch every accepted envelope and reset the display inbox before returning.
 
@@ -7316,7 +7340,7 @@ Dispatch every accepted envelope and reset the display inbox before returning.
 drain_julia_worker_ingress :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, count: int) -> (: Julia_Worker_Run_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1083)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1083)
 
 Dispatch the entire accepted ingress batch before pumping ordinary Julia actor work.
 
@@ -7328,7 +7352,7 @@ Dispatch the entire accepted ingress batch before pumping ordinary Julia actor w
 dynview_native_circle_document_compiles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L538)
 
 Verify authored inline shapes survive native document import and compilation.
 
@@ -7340,7 +7364,7 @@ Verify authored inline shapes survive native document import and compilation.
 dynview_native_document_classifies_whole_inline_math :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L312)
 
 Verify the document facade classifies and strips complete inline math natively.
 
@@ -7352,7 +7376,7 @@ Verify the document facade classifies and strips complete inline math natively.
 dynview_native_document_numbers_technical_display_rows :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L225)
 
 Verify technical display rows receive stable document-local equation numbers.
 
@@ -7364,7 +7388,7 @@ Verify technical display rows receive stable document-local equation numbers.
 dynview_native_document_publishes_authoritative_semantics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L137)
 
 Verify document import publishes semantics without legacy render commands.
 
@@ -7376,7 +7400,7 @@ Verify document import publishes semantics without legacy render commands.
 dynview_native_document_publishes_mixed_containers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L169)
 
 Verify nested quotations retain enclosing list identity through publication.
 
@@ -7388,7 +7412,7 @@ Verify nested quotations retain enclosing list identity through publication.
 dynview_native_document_replays_mixed_runs :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L112)
 
 Verify mixed native document runs preserve ordering, styles, and display breaks.
 
@@ -7400,7 +7424,7 @@ Verify mixed native document runs preserve ordering, styles, and display breaks.
 dynview_native_document_reuses_interned_source :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L483)
 
 Verify repeated facade submissions reuse native semantics without store growth.
 
@@ -7412,7 +7436,7 @@ Verify repeated facade submissions reuse native semantics without store growth.
 dynview_native_document_snapshot_survives_animation_reset :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L274)
 
 Verify a sealed native document snapshot remains valid after animation reset.
 
@@ -7424,7 +7448,7 @@ Verify a sealed native document snapshot remains valid after animation reset.
 dynview_native_expect_snapshot_semantics :: proc(t: ^testing.T, slot: ^View_Snapshot, runtime: ^dynviewmodel.Dynview_System, document: dynviewmodel.Dynview_Document, copied_source: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L250)
 
 Verify copied semantic aliases remain valid and install directly after reset.
 
@@ -7436,7 +7460,7 @@ Verify copied semantic aliases remain valid and install directly after reset.
 dynview_native_group_documents_publish_semantics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L193)
 
 Verify group animation documents survive bridge import without fallback staging.
 
@@ -7448,7 +7472,7 @@ Verify group animation documents survive bridge import without fallback staging.
 dynview_native_math_maps_large_operator_script_programs :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L388)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L388)
 
 Verify native large-operator scripts occupy the renderer's sup/sub program slots.
 
@@ -7460,7 +7484,7 @@ Verify native large-operator scripts occupy the renderer's sup/sub program slots
 dynview_native_math_maps_stretch_delimiter_modes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L454)
 
 Verify semantic stretch delimiters reach the renderer's established codes.
 
@@ -7472,7 +7496,7 @@ Verify semantic stretch delimiters reach the renderer's established codes.
 dynview_native_math_preserves_mathbb_style :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L364)
 
 Verify blackboard-bold operations retain the request's dedicated style.
 
@@ -7484,7 +7508,7 @@ Verify blackboard-bold operations retain the request's dedicated style.
 dynview_native_math_repeats_reported_formula :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L419)
 
 Verify complex Terminal math can be imported twice into one staging stream.
 
@@ -7496,7 +7520,7 @@ Verify complex Terminal math can be imported twice into one staging stream.
 dynview_native_math_request_preserves_styles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L336)
 
 Verify explicit raw-math root style and presentation metadata reach native import.
 
@@ -7508,7 +7532,7 @@ Verify explicit raw-math root style and presentation metadata reach native impor
 dynview_native_math_source_survives_animation_reset :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L75)
 
 Verify raw math is interned once and copied independently into snapshot staging.
 
@@ -7520,7 +7544,7 @@ Verify raw math is interned once and copied independently into snapshot staging.
 dynview_native_matrix_snapshot_is_valid :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L505)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L505)
 
 Verify default matrix descriptors remain canonical through snapshot sealing.
 
@@ -7532,7 +7556,7 @@ Verify default matrix descriptors remain canonical through snapshot sealing.
 dynview_native_test_document :: proc(state: ^core.Euclid_General_State, source: string, block_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L23)
 
 Stage one document through the native semantic importer for focused tests.
 
@@ -7544,7 +7568,7 @@ Stage one document through the native semantic importer for focused tests.
 dynview_native_test_math :: proc(state: ^core.Euclid_General_State, source: string, root_style: dynparse.Tex_Math_Root_Style, styles: presentation_importer.Dynview_Native_Math_Styles) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/dynview_native_tex_test.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/dynview_native_tex_test.odin#L53)
 
 Intern and import one math source through the native semantic boundary.
 
@@ -7556,7 +7580,7 @@ Intern and import one math source through the native semantic boundary.
 encode_animation_lifecycle_completion :: proc(message: ^bridgemodel.Julia_Host_Egress, decoded: Julia_Decoded_Control, completion: bridgemodel.Julia_Completion) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L936)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L936)
 
 Encode one animation lifecycle completion with its repeated generation identity.
 
@@ -7568,7 +7592,7 @@ Encode one animation lifecycle completion with its repeated generation identity.
 encode_typed_julia_completion :: proc(message: ^bridgemodel.Julia_Host_Egress, decoded: Julia_Decoded_Control, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L950)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L950)
 
 Encode one typed completion with repeated request and slot identity.
 
@@ -7580,7 +7604,7 @@ Encode one typed completion with repeated request and slot identity.
 end_julia :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L62)
 
 Shut down the Julia runtime and flush Julia-side teardown hooks.
 
@@ -7595,7 +7619,7 @@ Notes:
 execute_animation_lifecycle_transition :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L297)
 
 Execute one validated reload, selection, or reset against the supervisor.
 
@@ -7607,7 +7631,7 @@ Execute one validated reload, selection, or reset against the supervisor.
 execute_julia_control :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, message: ^bridgemodel.Julia_Host_Ingress, decoded: Julia_Decoded_Control) -> (: Julia_Event, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L893)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L893)
 
 Execute one typed control while borrowing its Julia-inbox envelope.
 
@@ -7619,7 +7643,7 @@ Execute one typed control while borrowing its Julia-inbox envelope.
 execute_julia_control_handler :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, message: ^bridgemodel.Julia_Host_Ingress, event: ^Julia_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L855)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L855)
 
 Dispatch one typed control to its concrete owner-thread handler.
 
@@ -7631,7 +7655,7 @@ Dispatch one typed control to its concrete owner-thread handler.
 execute_julia_runtime_initialize :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, event: ^Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L845)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L845)
 
 Initialize the Julia worker host and publish its resulting state.
 
@@ -7643,7 +7667,7 @@ Initialize the Julia worker host and publish its resulting state.
 expect_compass_filled_sweep :: proc(t: ^testing.T, contact: ^particlemodel.Dust_Tool_Contact) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L781)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L781)
 
 Assert one compound contact carries the expected previous and current legs.
 
@@ -7655,7 +7679,7 @@ Assert one compound contact carries the expected previous and current legs.
 expect_native_modifier_replay_rejected :: proc(t: ^testing.T, state: ^core.Euclid_General_State, batch: bridge_scene.Scene_Command_Batch, entity: u64, before_position: geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi_shapes_test.odin#L986)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi_shapes_test.odin#L986)
 
 Reject replay of a committed tick while preserving its canonical point position.
 
@@ -7667,7 +7691,7 @@ Reject replay of a committed tick while preserving its canonical point position.
 expect_native_tool_position :: proc(t: ^testing.T, actual, expected: geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L196)
 
 Allow solver roundoff without hiding a measurable tool-pose displacement.
 
@@ -7679,7 +7703,7 @@ Allow solver roundoff without hiding a measurable tool-pose displacement.
 expect_native_tool_style :: proc(t: ^testing.T, state: ^core.Euclid_General_State, host: shapemodel.Shape_Entity, active: u16) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L238)
 
 Assert physical tool visibility and contact feature, not construction ink.
 
@@ -7691,7 +7715,7 @@ Assert physical tool visibility and contact feature, not construction ink.
 explicit_reload_requests_animation_lifecycle_update :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L297)
 
 Verify an explicit reload request schedules owner-thread lifecycle work.
 
@@ -7703,7 +7727,7 @@ Verify an explicit reload request schedules owner-thread lifecycle work.
 fill_animation_tick_slot :: proc(state: ^core.Euclid_General_State, slot: ^Animation_Tick_Slot, total_dt, authored_dt: f32, accelerated: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L184)
 
 Populate one animation tick slot and snapshot its query state for the request.
 
@@ -7715,7 +7739,7 @@ Populate one animation tick slot and snapshot its query state for the request.
 finalize_julia_worker_host :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, frame: ^Julia_Runtime_Gc_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L815)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L815)
 
 Remove the worker host root before shutting down Julia.
 
@@ -7727,7 +7751,7 @@ Remove the worker host root before shutting down Julia.
 find_animation_by_stable_id :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_selection.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_selection.odin#L212)
 
 Find an animation pointer by its registered stable UUID identity.
 
@@ -7739,7 +7763,7 @@ Find an animation pointer by its registered stable UUID identity.
 finish_animation_lifecycle_invocation :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request_id: u64, operation: i32, result: ^julialib.jl_value_t) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L449)
 
 Validate one lifecycle callback result and complete its native barrier.
 
@@ -7751,7 +7775,7 @@ Validate one lifecycle callback result and complete its native barrier.
 finish_euclid_generation :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations.odin#L79)
 
 Complete native initialization after one generation registers its callbacks.
 
@@ -7763,7 +7787,7 @@ Complete native initialization after one generation registers its callbacks.
 finish_julia_request_submission :: proc(service: ^Julia_Runtime_Service, request_id: u64, kind: Julia_Request_Kind, outcome: bridgemodel.Communication_Send_Outcome) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L184)
 
 Apply common request identity, saturation, and lifecycle bookkeeping.
 
@@ -7775,7 +7799,7 @@ Apply common request identity, saturation, and lifecycle bookkeeping.
 flush_pending_view_content :: proc(service: ^Julia_Runtime_Service) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L515)
 
 Reliably transfer one retained presentation before its request completion event.
 
@@ -7787,7 +7811,7 @@ Reliably transfer one retained presentation before its request completion event.
 format_julia_exception_message :: proc(sprint_fn: ^julialib.jl_value_t, showerror_fn: ^julialib.jl_value_t, ex: ^julialib.jl_value_t, bt_val: ^julialib.jl_value_t) -> ^julialib.jl_value_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L406)
 
 Format a Julia exception through Base.sprint(showerror, ...), with optional backtrace.
 
@@ -7802,7 +7826,7 @@ Returns:
 generate_animation_tick :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Tick_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L524)
 
 Resolve one checked tick handle and produce its immutable scene batch.
 
@@ -7814,7 +7838,7 @@ Resolve one checked tick handle and produce its immutable scene batch.
 get_animation_query_value :: proc(state: ^core.Euclid_General_State, identity: animation_model.Animation_Value_Identity, payload: []u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L119)
 
 Copy one canonical opaque value into Julia-owned destination storage.
 
@@ -7835,7 +7859,7 @@ Returns:
 get_animation_value :: proc(state: ^core.Euclid_General_State, identity_abi: Animation_Value_Abi_Identity, destination: ^u8, byte_count: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L141)
 
 Copy one opaque value from the active query snapshot and staged writes.
 
@@ -7847,7 +7871,7 @@ Copy one opaque value from the active query snapshot and staged writes.
 get_bridge_feature_flags :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L796)
 
 Return bridge feature flags that advertise optional ABI capabilities.
 
@@ -7862,7 +7886,7 @@ Returns:
 get_bridge_version :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L788)
 
 Return the bridge ABI version expected by Julia-side integration code.
 
@@ -7877,7 +7901,7 @@ Returns:
 highlight_bridge_test_identity :: proc() -> protocol.Highlight_Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting_test.odin#L10)
 
 Construct a source/cache identity distinct from the host's current generation.
 
@@ -7889,7 +7913,7 @@ Construct a source/cache identity distinct from the host's current generation.
 highlight_bridge_test_large_result :: proc() -> protocol.Highlight_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting_test.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting_test.odin#L123)
 
 Build maximum-size caller-owned payload storage; the test frees both source and runs.
 
@@ -7901,7 +7925,7 @@ Build maximum-size caller-owned payload storage; the test frees both source and 
 highlight_transport_accepts_maximum_source :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting_test.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting_test.odin#L63)
 
 Verify a maximum adapter source fits the bounded ingress pool including its envelope.
 
@@ -7913,7 +7937,7 @@ Verify a maximum adapter source fits the bounded ingress pool including its enve
 highlight_transport_clones_and_returns_owned_storage :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting_test.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting_test.odin#L23)
 
 Verify source and typed runs are deep-copied and reclaimed by their receiving owners.
 
@@ -7925,7 +7949,7 @@ Verify source and typed runs are deep-copied and reclaimed by their receiving ow
 highlight_transport_pool_exhaustion_is_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting_test.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting_test.odin#L144)
 
 Verify large results grow within the configured hard ceiling and reuse receiver storage.
 
@@ -7937,7 +7961,7 @@ Verify large results grow within the configured hard ceiling and reuse receiver 
 highlight_transport_pressure_reclaims_failed_publications :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting_test.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting_test.odin#L84)
 
 Verify saturation returns explicit pressure and leaves no partially retained payload.
 
@@ -7949,7 +7973,7 @@ Verify saturation returns explicit pressure and leaves no partially retained pay
 include_packaged_script :: proc(exit_on_failure: bool, asset_config: ^files.Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L305)
 
 Include the packaged Julia entry script through Main.include and report failures.
 
@@ -7964,7 +7988,7 @@ Notes:
 include_packaged_script_failure :: proc(exit_on_failure: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L210)
 
 Return false for include failure and exit the process when configured.
 
@@ -7976,7 +8000,7 @@ Return false for include failure and exit the process when configured.
 init_euclid_generation :: proc(state: ^core.Euclid_General_State, generation: ^julialib.jl_value_t) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations.odin#L88)
 
 Initialize one explicitly rooted candidate without executing animation policy.
 
@@ -7988,7 +8012,7 @@ Initialize one explicitly rooted candidate without executing animation policy.
 init_euclid_scripts :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations.odin#L56)
 
 Invoke Julia-side script initialization after native catalogue materialization.
 
@@ -8006,7 +8030,7 @@ Notes:
 init_julia_runtime_mailboxes :: proc(service: ^Julia_Runtime_Service) -> runtime.Allocator_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L321)
 
 Initialize both consumer-owned inboxes before publishing either thread endpoint.
 
@@ -8018,7 +8042,7 @@ Initialize both consumer-owned inboxes before publishing either thread endpoint.
 init_julia_runtime_mailboxes_with :: proc(service: ^Julia_Runtime_Service, mailboxes_init: Julia_Mailboxes_Init_Proc) -> runtime.Allocator_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L328)
 
 Initialize the inbox set through an injectable startup primitive with complete unwind.
 
@@ -8030,7 +8054,7 @@ Initialize the inbox set through an injectable startup primitive with complete u
 initialize_and_restore_julia_candidate :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier, candidate: ^julialib.jl_value_t) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L337)
 
 Register one candidate and select its requested target without entering it.
 
@@ -8042,7 +8066,7 @@ Register one candidate and select its requested target without entering it.
 initialize_julia_content_control :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Runtime_Content_Initialize_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L828)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L828)
 
 Initialize content and install the sole lifetime-stable native host binding.
 
@@ -8054,7 +8078,7 @@ Initialize content and install the sole lifetime-stable native host binding.
 initialize_julia_runtime_host :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L779)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L779)
 
 Construct and validate the rooted runtime host after native state exists.
 
@@ -8066,7 +8090,7 @@ Construct and validate the rooted runtime host after native state exists.
 initialize_julia_runtime_service_storage :: proc(service: ^Julia_Runtime_Service, profile_path: string, asset_config: ^files.Asset_Root_Config) -> runtime.Allocator_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L446)
 
 Initialize all non-worker storage, unwinding each completed stage on failure.
 
@@ -8078,7 +8102,7 @@ Initialize all non-worker storage, unwinding each completed stage on failure.
 initialize_julia_runtime_state :: proc(service: ^Julia_Runtime_Service, profile_path: string, asset_config: ^files.Asset_Root_Config) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L377)
 
 Initialize display-independent state before starting the Julia owner worker.
 
@@ -8090,7 +8114,7 @@ Initialize display-independent state before starting the Julia owner worker.
 initialize_julia_state :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L707)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L707)
 
 Resolve Julia callbacks and register content into unpublished host state.
 This owner-thread task publishes no Ready lifecycle state; startup priming controls that step.
@@ -8103,7 +8127,7 @@ This owner-thread task publishes no Ready lifecycle state; startup priming contr
 initialize_julia_worker_host :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, frame: ^Julia_Runtime_Gc_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L757)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L757)
 
 Initialize Julia and install an empty worker-lifetime runtime-host root.
 
@@ -8115,7 +8139,7 @@ Initialize Julia and install an empty worker-lifetime runtime-host root.
 initiate_julia :: proc(asset_config: ^files.Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L36)
 
 Initialize the Julia runtime and load the packaged bridge script into Main.
 
@@ -8131,7 +8155,7 @@ Notes:
 install_view_snapshot_aliases :: proc(slot: ^View_Snapshot, runtime: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L427)
 
 Install immutable semantic aliases from one published snapshot.
 
@@ -8143,7 +8167,7 @@ Install immutable semantic aliases from one published snapshot.
 install_view_snapshot_buffer :: proc(slot: ^View_Snapshot, buffer: ^dynviewmodel.Dynview_Command_Buffer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L452)
 
 Install immutable command aliases from one published snapshot.
 
@@ -8155,7 +8179,7 @@ Install immutable command aliases from one published snapshot.
 install_view_snapshot_cache_counts :: proc(slot: ^View_Snapshot, cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L466)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L466)
 
 Install semantic family counts and invalidate derived cache state.
 
@@ -8167,7 +8191,7 @@ Install semantic family counts and invalidate derived cache state.
 install_view_snapshot_content :: proc(slot: ^View_Snapshot, runtime: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L417)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L417)
 
 Install immutable snapshot aliases before invalidating display compilation caches.
 The display thread retains the published slot until replacement or invalidation.
@@ -8180,7 +8204,7 @@ The display thread retains the published slot until replacement or invalidation.
 invoke_actor_animation_lifecycle :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, operation: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L463)
 
 Invoke one lifecycle transaction and service its typed native reset barrier.
 
@@ -8192,7 +8216,7 @@ Invoke one lifecycle transaction and service its typed native reset barrier.
 invoke_actor_animation_tick :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Tick_Requested, slot: ^bridgemodel.Animation_Tick_Slot, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L596)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L596)
 
 Transfer one checked primitive tick payload through the actor host adapter.
 
@@ -8204,7 +8228,7 @@ Transfer one checked primitive tick payload through the actor host adapter.
 invoke_animation_lifecycle_transaction :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L619)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L619)
 
 Submit one prepared lifecycle transaction and synchronously route its completion.
 
@@ -8244,7 +8268,7 @@ Run one typed harness request synchronously while routing unrelated egress.
 julia_completion_from_event :: proc(event: Julia_Event) -> bridgemodel.Julia_Completion {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L910)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L910)
 
 Convert shared worker completion storage into its typed transport fields.
 
@@ -8256,7 +8280,7 @@ Convert shared worker completion storage into its typed transport fields.
 julia_control_completion_rejects_mismatched_request_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L497)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L497)
 
 Foreign completion identities cannot clear or recycle the active tick transaction.
 
@@ -8268,7 +8292,7 @@ Foreign completion identities cannot clear or recycle the active tick transactio
 julia_egress_wait_for_capacity :: proc(service: ^Julia_Runtime_Service, outcome: bridgemodel.Communication_Send_Outcome) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L244)
 
 Retry only recoverable receiver pressure; closure/allocation errors terminate explicitly.
 
@@ -8280,7 +8304,7 @@ Retry only recoverable receiver pressure; closure/allocation errors terminate ex
 julia_event_from_completion :: proc(completion: bridgemodel.Julia_Completion, request_kind: Julia_Request_Kind, event_kind: Julia_Event_Kind) -> Julia_Event {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L920)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L920)
 
 Normalize one typed completion for existing lifecycle and evidence handlers.
 
@@ -8292,7 +8316,7 @@ Normalize one typed completion for existing lifecycle and evidence handlers.
 julia_event_on_animation_tick :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L523)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L523)
 
 Clear the animation-tick pending flag.
 
@@ -8304,7 +8328,7 @@ Clear the animation-tick pending flag.
 julia_event_on_shutdown :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L513)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L513)
 
 Mark the service stopped when a shutdown completes successfully.
 
@@ -8316,7 +8340,7 @@ Mark the service stopped when a shutdown completes successfully.
 julia_interface_handles_valid :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L142)
 
 Report whether the required Julia callbacks were resolved for an interface generation.
 Report whether every required Julia interface handle is present.
@@ -8329,7 +8353,7 @@ Report whether every required Julia interface handle is present.
 julia_interface_staging_slot :: proc(state: ^core.Euclid_General_State) -> (: ^bridgemodel.Euclid_Julia_Interface, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L128)
 
 Return the inactive state-owned interface generation slot for staged registration.
 
@@ -8341,7 +8365,7 @@ Return the inactive state-owned interface generation slot for staged registratio
 julia_mailbox_test_prepare_lifecycle_completion :: proc(service: ^Julia_Runtime_Service, succeeded: bool) -> bridgemodel.Animation_Lifecycle_Completed {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L255)
 
 Establish a committed or rolled-back lifecycle transaction independent of mailbox storage.
 
@@ -8353,7 +8377,7 @@ Establish a committed or rolled-back lifecycle transaction independent of mailbo
 julia_mailbox_test_prepare_tick_completion :: proc(service: ^Julia_Runtime_Service) -> bridgemodel.Animation_Tick_Completed {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L174)
 
 Initialize an exact completed tick slot, retaining the independent world-update protocol.
 
@@ -8365,7 +8389,7 @@ Initialize an exact completed tick slot, retaining the independent world-update 
 julia_mailbox_test_service :: proc(t: ^testing.T) -> ^Julia_Runtime_Service {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L24)
 
 Initialize an inbox-only service with real native storage and no embedded Julia runtime.
 
@@ -8377,7 +8401,7 @@ Initialize an inbox-only service with real native storage and no embedded Julia 
 julia_mailbox_test_service_destroy :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L34)
 
 Destroy receiver-owned native storage after test borrows and producers have stopped.
 
@@ -8389,7 +8413,7 @@ Destroy receiver-owned native storage after test borrows and producers have stop
 julia_runtime_diagnostics :: proc(service: ^Julia_Runtime_Service) -> Julia_Runtime_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L302)
 
 Return display-owned lifecycle, failure, and backpressure diagnostics.
 This is a scalar snapshot and does not synchronize with or invoke the Julia owner thread.
@@ -8402,7 +8426,7 @@ This is a scalar snapshot and does not synchronize with or invoke the Julia owne
 julia_runtime_mailboxes_initialize :: proc(service: ^Julia_Runtime_Service) -> runtime.Allocator_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L344)
 
 Establish one growing arena per direction with logical message-byte admission bounds.
 
@@ -8414,7 +8438,7 @@ Establish one growing arena per direction with logical message-byte admission bo
 julia_runtime_worker :: proc(data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1230)
 
 Own Julia lifecycle and publish termination only after the rooted host frame is gone.
 
@@ -8426,7 +8450,7 @@ Own Julia lifecycle and publish termination only after the rooted host frame is 
 julia_runtime_worker_run_host :: proc(service: ^Julia_Runtime_Service) -> Julia_Worker_Run_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1192)
 
 Own the rooted Julia host stack frame and serialized requests until shutdown.
 The returned shutdown event is published only after this stack frame is gone.
@@ -8439,7 +8463,7 @@ The returned shutdown event is published only after this stack frame is gone.
 julia_runtime_worker_start :: proc(data: rawptr) -> ^thread.Thread {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L363)
 
 Start the persistent Julia owner worker with its service payload.
 
@@ -8451,7 +8475,7 @@ Start the persistent Julia owner worker with its service payload.
 julia_service_asset_config :: proc(service: ^Julia_Runtime_Service) -> files.Asset_Root_Config {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L290)
 
 Borrow the asset-root selection retained for the Julia service lifetime.
 
@@ -8463,7 +8487,7 @@ Borrow the asset-root selection retained for the Julia service lifetime.
 julia_shutdown_recovers_from_ingress_saturation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L612)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L612)
 
 Shutdown admission recovers after ingress saturation without consuming a rejected ID.
 
@@ -8475,7 +8499,7 @@ Shutdown admission recovers after ingress saturation without consuming a rejecte
 julia_terminal_callbacks_complete :: proc(host: ^Julia_Runtime_Host) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_callbacks.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_callbacks.odin#L92)
 
 Report whether every required Terminal callback was bound.
 
@@ -8487,7 +8511,7 @@ Report whether every required Terminal callback was bound.
 julia_terminal_dispatch_ingress :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, message: ^bridgemodel.Julia_Host_Ingress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L585)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L585)
 
 Dispatch one typed Terminal ingress envelope on the sole Julia owner thread.
 
@@ -8499,7 +8523,7 @@ Dispatch one typed Terminal ingress envelope on the sole Julia owner thread.
 julia_terminal_emit_completion :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request_id: protocol.Request_Id, complete: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L288)
 
 Emit one completed or incomplete Julia Terminal evaluation command.
 
@@ -8511,7 +8535,7 @@ Emit one completed or incomplete Julia Terminal evaluation command.
 julia_terminal_emit_completions :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L509)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L509)
 
 Copy every ready completion result into the display-owned inbox.
 
@@ -8523,7 +8547,7 @@ Copy every ready completion result into the display-owned inbox.
 julia_terminal_emit_evaluation :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, command: ^julialib.jl_value_t) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L306)
 
 Copy one Julia evaluation command into a display-inbox Terminal envelope.
 
@@ -8535,7 +8559,7 @@ Copy one Julia evaluation command into a display-inbox Terminal envelope.
 julia_terminal_emit_highlights :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting.odin#L131)
 
 Drain complete highlight commands with a GC root covering every field access and copy.
 
@@ -8547,7 +8571,7 @@ Drain complete highlight commands with a GC root covering every field access and
 julia_terminal_emit_input_lease :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request_id: protocol.Request_Id, acquired: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L213)
 
 Publish Julia's evaluation-scoped input lease through the ordinary Terminal egress.
 
@@ -8559,7 +8583,7 @@ Publish Julia's evaluation-scoped input lease through the ordinary Terminal egre
 julia_terminal_emit_output :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, command: ^julialib.jl_value_t, request_id: protocol.Request_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L272)
 
 Copy one Julia Terminal output command into receiver-owned storage.
 
@@ -8571,7 +8595,7 @@ Copy one Julia Terminal output command into receiver-owned storage.
 julia_terminal_emit_ready_commands :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L544)
 
 Publish ready lifecycle, tick, and editor outcomes before ordered evaluation output.
 
@@ -8583,7 +8607,7 @@ Publish ready lifecycle, tick, and editor outcomes before ordered evaluation out
 julia_terminal_emit_session_lifecycle :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L396)
 
 Publish every ready Terminal session lifecycle observation.
 
@@ -8595,7 +8619,7 @@ Publish every ready Terminal session lifecycle observation.
 julia_terminal_emit_session_ready :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L340)
 
 Fetch and publish Julia's startup banner for one installed Terminal session.
 
@@ -8607,7 +8631,7 @@ Fetch and publish Julia's startup banner for one installed Terminal session.
 julia_terminal_emit_tick_stream :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L421)
 
 Publish every ready tick-stream configure or stop request.
 
@@ -8619,7 +8643,7 @@ Publish every ready tick-stream configure or stop request.
 julia_terminal_ingest_active_operation_outcome :: proc(host: ^Julia_Runtime_Host, outcome: bridgemodel.Active_Operation_Outcome_Ready) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L58)
 
 Hand one correlated native operation result to the Julia owner without blocking.
 
@@ -8631,7 +8655,7 @@ Hand one correlated native operation result to the Julia owner without blocking.
 julia_terminal_ingest_active_operation_progress :: proc(host: ^Julia_Runtime_Host, progress: bridgemodel.Active_Operation_Progress_Ready) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L90)
 
 Hand one generation-qualified native progress sample to the Julia owner.
 
@@ -8643,7 +8667,7 @@ Hand one generation-qualified native progress sample to the Julia owner.
 julia_terminal_ingest_capabilities :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: protocol.Terminal_Capabilities_Accepted) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_interactive.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_interactive.odin#L100)
 
 Install the immutable display capability contract and acknowledge its acceptance.
 
@@ -8655,7 +8679,7 @@ Install the immutable display capability contract and acknowledge its acceptance
 julia_terminal_ingest_completion :: proc(host: ^Julia_Runtime_Host, request: protocol.Completion_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L122)
 
 Register one borrowed completion source with the rooted Julia Terminal host.
 
@@ -8667,7 +8691,7 @@ Register one borrowed completion source with the rooted Julia Terminal host.
 julia_terminal_ingest_evaluation :: proc(host: ^Julia_Runtime_Host, request: protocol.Evaluation_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L28)
 
 Submit one borrowed evaluation source to the rooted Julia Terminal host.
 
@@ -8679,7 +8703,7 @@ Submit one borrowed evaluation source to the rooted Julia Terminal host.
 julia_terminal_ingest_geometry :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: protocol.Terminal_Geometry_Accepted) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_interactive.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_interactive.odin#L70)
 
 Install generation-ordered pane dimensions and acknowledge the exact snapshot.
 
@@ -8691,7 +8715,7 @@ Install generation-ordered pane dimensions and acknowledge the exact snapshot.
 julia_terminal_ingest_highlight :: proc(host: ^Julia_Runtime_Host, request: protocol.Highlight_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting.odin#L39)
 
 Box the immutable identity and source under explicit roots on the Julia owner thread.
 
@@ -8703,7 +8727,7 @@ Box the immutable identity and source under explicit roots on the Julia owner th
 julia_terminal_ingest_interactive_input :: proc(host: ^Julia_Runtime_Host, request: protocol.Terminal_Interactive_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_interactive.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_interactive.odin#L29)
 
 Copy a bounded display-owned input packet into the current Julia evaluation.
 
@@ -8715,7 +8739,7 @@ Copy a bounded display-owned input packet into the current Julia evaluation.
 julia_terminal_ingest_tick_configuration :: proc(host: ^Julia_Runtime_Host, acknowledgement: protocol.Tick_Stream_Configuration_Acknowledged) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L156)
 
 Deliver one native tick-stream configuration result on the Julia owner thread.
 
@@ -8727,7 +8751,7 @@ Deliver one native tick-stream configuration result on the Julia owner thread.
 julia_terminal_ingest_tick_pulse :: proc(host: ^Julia_Runtime_Host, pulse: protocol.Tick_Pulse) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L184)
 
 Deliver one coalesced native fixed-step pulse on the Julia owner thread.
 
@@ -8739,7 +8763,7 @@ Deliver one coalesced native fixed-step pulse on the Julia owner thread.
 julia_terminal_interactive_call :: proc(callback: ^julialib.jl_value_t, frame: ^Julia_Terminal_Request_Gc_Frame, argument_count: u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_interactive.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_interactive.odin#L58)
 
 Invoke a rooted interactive adapter callback and expose exceptions to diagnostics.
 
@@ -8751,7 +8775,7 @@ Invoke a rooted interactive adapter callback and expose exceptions to diagnostic
 julia_terminal_lifecycle_command_read :: proc(host: ^Julia_Runtime_Host) -> Julia_Terminal_Lifecycle_Command {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L366)
 
 Read primitive lifecycle fields while the Julia command is rooted.
 
@@ -8763,7 +8787,7 @@ Read primitive lifecycle fields while the Julia command is rooted.
 julia_terminal_send_completion :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, command: ^julialib.jl_value_t, kind: i32, request_id: protocol.Request_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L457)
 
 Publish one rooted Julia completion command through the native protocol.
 
@@ -8775,7 +8799,7 @@ Publish one rooted Julia completion command through the native protocol.
 julia_terminal_send_highlight :: proc(service: ^Julia_Runtime_Service, command: ^julialib.jl_value_t, kind: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting.odin#L94)
 
 Translate transport exhaustion to one explicit failure instead of retrying allocation forever.
 
@@ -8787,7 +8811,7 @@ Translate transport exhaustion to one explicit failure instead of retrying alloc
 julia_terminal_service :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L553)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L553)
 
 Pump bounded Julia Terminal work and publish every ready evaluation command.
 
@@ -8799,7 +8823,7 @@ Pump bounded Julia Terminal work and publish every ready evaluation command.
 julia_terminal_session_call :: proc(host: ^Julia_Runtime_Host, callback: ^julialib.jl_value_t, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L12)
 
 Invoke one Terminal session lifecycle callback on the Julia owner thread.
 
@@ -8811,7 +8835,7 @@ Invoke one Terminal session lifecycle callback on the Julia owner thread.
 julia_terminal_start_session :: proc(host: ^Julia_Runtime_Host, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_interactive.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_interactive.odin#L18)
 
 Advance native Terminal identity only after Julia accepts the session start.
 
@@ -8823,7 +8847,7 @@ Advance native Terminal identity only after Julia accepts the session start.
 julia_worker_start_failure_releases_service :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L488)
 
 Worker-start failure unwinds initialized native inboxes and reports construction failure.
 
@@ -8835,7 +8859,7 @@ Worker-start failure unwinds initialized native inboxes and reports construction
 log_julia_mailbox_diagnostics :: proc(direction: string, mailbox: ^bridgemodel.Consumer_Mailbox($T)) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L695)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L695)
 
 Report bounded native pressure and measured publication costs after the worker has joined.
 
@@ -8847,7 +8871,7 @@ Report bounded native pressure and measured publication costs after the worker h
 mailbox_closed_ingress_stops_uninitialized_host :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L595)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L595)
 
 A closed inbox drains accepted work before stopping the uninitialized host without spinning.
 
@@ -8859,7 +8883,7 @@ A closed inbox drains accepted work before stopping the uninitialized host witho
 mailbox_display_drain_preserves_budget_and_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L332)
 
 Normal display service exhausts the full accepted FIFO and reopens admission.
 
@@ -8871,7 +8895,7 @@ Normal display service exhausts the full accepted FIFO and reopens admission.
 mailbox_lifecycle_wait_releases_deferred_content :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L426)
 
 Lifecycle barriers must release a deferred presentation borrow before receiving completion.
 
@@ -8883,7 +8907,7 @@ Lifecycle barriers must release a deferred presentation borrow before receiving 
 mailbox_protocol_round_trips_egress :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L98)
 
 Every typed egress variant preserves ordering; dynamic payloads have independent storage.
 
@@ -8895,7 +8919,7 @@ Every typed egress variant preserves ordering; dynamic payloads have independent
 mailbox_protocol_round_trips_ingress :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L41)
 
 Every typed ingress variant preserves its scalars and copies nested text.
 
@@ -8907,7 +8931,7 @@ Every typed ingress variant preserves its scalars and copies nested text.
 mailbox_service_initialization_unwinds_and_repeats :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L464)
 
 Partial and repeated startup release both inboxes without changing thread purpose.
 
@@ -8919,7 +8943,7 @@ Partial and repeated startup release both inboxes without changing thread purpos
 mailbox_shutdown_admission_preserves_control :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L353)
 
 Accepted shutdown closes ordinary ingress admission while its correlated control survives.
 
@@ -8931,7 +8955,7 @@ Accepted shutdown closes ordinary ingress admission while its correlated control
 mailbox_startup_content_is_display_owned :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L406)
 
 Startup content remains valid after its transport batch has been recycled.
 
@@ -8943,7 +8967,7 @@ Startup content remains valid after its transport batch has been recycled.
 mailbox_test_collect :: proc(user_data: rawptr, message: ^bridgemodel.Julia_Host_Egress) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L322)
 
 Observe ordered evaluation events inside the transient dispatch borrow.
 
@@ -8955,7 +8979,7 @@ Observe ordered evaluation events inside the transient dispatch borrow.
 mailbox_test_expect_copy :: proc(t: ^testing.T, source, actual: $T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L160)
 
 Canonicalize pointer fields to the same aligned scratch while comparing exact payload bytes.
 
@@ -8967,7 +8991,7 @@ Canonicalize pointer fields to the same aligned scratch while comparing exact pa
 mailbox_test_fail_event_init :: proc(service: ^Julia_Runtime_Service) -> runtime.Allocator_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L455)
 
 Fail the second inbox initialization after the first acquired native storage.
 
@@ -8979,7 +9003,7 @@ Fail the second inbox initialization after the first acquired native storage.
 mailbox_test_fail_worker_start :: proc(data: rawptr) -> ^thread.Thread {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L482)
 
 Reject native worker creation after inbox and snapshot initialization has succeeded.
 
@@ -8991,7 +9015,7 @@ Reject native worker creation after inbox and snapshot initialization has succee
 mailbox_test_rejects_invalid_exercise_header :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L545)
 
 Malformed, blank, and oversized instructions fail before mailbox publication.
 
@@ -9003,7 +9027,7 @@ Malformed, blank, and oversized instructions fail before mailbox publication.
 mailbox_view_content_retry_preserves_latest_bytes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L370)
 
 Deep-copy latest-value retries without retaining sender data or delaying receiver recycling.
 
@@ -9015,7 +9039,7 @@ Deep-copy latest-value retries without retaining sender data or delaying receive
 make_animation_lifecycle_payload :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Animation_Lifecycle_Requested, operation: i32) -> Native_Animation_Lifecycle_Payload {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L436)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L436)
 
 Build one primitive lifecycle payload for the current runtime generation.
 
@@ -9027,7 +9051,7 @@ Build one primitive lifecycle payload for the current runtime generation.
 make_animation_tick_payload :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Animation_Tick_Requested, slot: ^bridgemodel.Animation_Tick_Slot) -> Native_Animation_Tick_Payload {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L578)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L578)
 
 Build one primitive tick payload for the reserved immutable slot.
 
@@ -9039,7 +9063,7 @@ Build one primitive tick payload for the reserved immutable slot.
 make_scenario_view_content :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Scenario_View_Content_Requested) -> bridgemodel.View_Content_Ready {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L451)
 
 Build correlated debug presentation without retaining its ingress batch.
 
@@ -9051,7 +9075,7 @@ Build correlated debug presentation without retaining its ingress batch.
 make_view_content :: proc(state: ^core.Euclid_General_State, mime: presentation_model.Presentation_Mime, source: []u8) -> bridgemodel.View_Content_Ready {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L424)
 
 Build a borrowed canonical presentation value; publication or retention copies its bytes.
 
@@ -9063,7 +9087,7 @@ Build a borrowed canonical presentation value; publication or retention copies i
 mark_julia_reload_failed :: proc(service: ^Julia_Runtime_Service, package_identity: [32]byte) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L514)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L514)
 
 Preserve the active generation and suppress retries for one broken package revision.
 
@@ -9075,7 +9099,7 @@ Preserve the active generation and suppress retries for one broken package revis
 mark_julia_runtime_ready :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L545)
 
 Publish readiness after startup registration and priming have completed.
 Initialization alone is insufficient: the display may submit normal work only after this.
@@ -9088,7 +9112,7 @@ Initialization alone is insufficient: the display may submit normal work only af
 native_and_delayed_julia_share_display_formation_time :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L66)
 
 Populate one delayed Julia result spanning native-covered and uncovered time.
 
@@ -9100,7 +9124,7 @@ Populate one delayed Julia result spanning native-covered and uncovered time.
 native_compass_descent_and_rise_show_both_legs :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L336)
 
 Verify both compass legs descend and rise while the host is visible.
 
@@ -9112,7 +9136,7 @@ Verify both compass legs descend and rise while the host is visible.
 native_compass_highlight_preserves_real_locks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L173)
 
 Verify highlights retain both ordinary locks without enabling filled sweep contact.
 
@@ -9124,7 +9148,7 @@ Verify highlights retain both ordinary locks without enabling filled sweep conta
 native_compound_abi_kinds_are_closed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L82)
 
 Keep every compound ABI discriminator symmetric with its native evaluator.
 
@@ -9136,7 +9160,7 @@ Keep every compound ABI discriminator symmetric with its native evaluator.
 native_compound_pen_samples_preserve_tool_ownership :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L138)
 
 Verify native compound pen motion survives real constraint solving and retirement.
 
@@ -9148,7 +9172,7 @@ Verify native compound pen motion survives real constraint solving and retiremen
 native_conic_abi_kinds_are_closed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_modifier_test.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_modifier_test.odin#L208)
 
 Keep conic and construction ABI discriminators symmetric.
 
@@ -9160,7 +9184,7 @@ Keep conic and construction ABI discriminators symmetric.
 native_conic_contact_count_respects_branches_and_elevation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_dust_test.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_dust_test.odin#L102)
 
 Contact follows only selected floor nibs; elevated drawing and all travel stay contact-free.
 
@@ -9172,7 +9196,7 @@ Contact follows only selected floor nibs; elevated drawing and all travel stay c
 native_conic_lifecycle_placement_requires_the_owner_handoff :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_modifier_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_modifier_test.odin#L15)
 
 Admit only setup on the quiesced lifecycle owner, rejecting ordinary uncaptured work.
 
@@ -9184,7 +9208,7 @@ Admit only setup on the quiesced lifecycle owner, rejecting ordinary uncaptured 
 native_conic_rejection_is_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_modifier_test.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_modifier_test.odin#L184)
 
 Invalid hosts and tool parameters reject the whole sample without partial mutation.
 
@@ -9196,7 +9220,7 @@ Invalid hosts and tool parameters reject the whole sample without partial mutati
 native_conic_test_sample :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request: modifier.Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_modifier_test.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_modifier_test.odin#L52)
 
 Capture one native sample in the ordinary scene batch and commit it at its owner.
 
@@ -9208,7 +9232,7 @@ Capture one native sample in the ordinary scene batch and commit it at its owner
 native_conic_test_state :: proc(t: ^testing.T) -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_modifier_test.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_modifier_test.odin#L45)
 
 Use real permanent apparatus and native conic hosts in owner-boundary tests.
 
@@ -9220,7 +9244,7 @@ Use real permanent apparatus and native conic hosts in owner-boundary tests.
 native_cycloid_publishes_complete_guide_samples_and_preserves_host_orientation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin#L85)
 
 Verify a real Cycloid host keeps orientation and rail identities while publishing ink.
 
@@ -9232,7 +9256,7 @@ Verify a real Cycloid host keeps orientation and rail identities while publishin
 native_expect_cycloid_guide :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request: modifier.Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin#L123)
 
 Check complete guide state and preserved interpolation history after publication.
 
@@ -9244,7 +9268,7 @@ Check complete guide state and preserved interpolation history after publication
 native_expect_hyperbola_sample :: proc(t: ^testing.T, state: ^core.Euclid_General_State, host: u64, selection: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_modifier_test.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_modifier_test.odin#L169)
 
 Keep selected ink and apparatus rotation in the native owner after completion.
 
@@ -9256,7 +9280,7 @@ Keep selected ink and apparatus rotation in the native owner after completion.
 native_expect_trochoid_guide :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request: modifier.Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin#L175)
 
 Check synchronized ring values and caller-owned visibility after a native draw.
 
@@ -9268,7 +9292,7 @@ Check synchronized ring values and caller-owned visibility after a native draw.
 native_extension_publishes_real_line_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L26)
 
 Verify an extension publishes the original anchor and the sampled moving endpoint.
 
@@ -9280,7 +9304,7 @@ Verify an extension publishes the original anchor and the sampled moving endpoin
 native_first_and_second_circles_show_active_compass :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L368)
 
 Verify the first circle shows the compass without requiring a prior transfer.
 
@@ -9292,7 +9316,7 @@ Verify the first circle shows the compass without requiring a prior transfer.
 native_hyperbola_publishes_all_branch_selections_and_inactive_rise :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_modifier_test.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_modifier_test.odin#L121)
 
 One common frontier moves both carriages while immutable selection controls contact.
 
@@ -9304,7 +9328,7 @@ One common frontier moves both carriages while immutable selection controls cont
 native_interval_capacity_rejection_is_atomic :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L103)
 
 Reject interval overflow before scene geometry or accepted time can partially publish.
 
@@ -9316,7 +9340,7 @@ Reject interval overflow before scene geometry or accepted time can partially pu
 native_modifier_kind_from_abi :: proc(kind: i32) -> (: modifier.Modifier_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L243)
 
 Resolve one ABI kind to a native modifier kind for transaction capture.
 
@@ -9328,7 +9352,7 @@ Resolve one ABI kind to a native modifier kind for transaction capture.
 native_modifier_request_from_abi :: proc(request_abi: Bridge_Native_Modifier_Request, kind: modifier.Modifier_Kind) -> modifier.Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L734)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L734)
 
 Copy ABI fields into the native request without changing capture or validation order.
 
@@ -9340,7 +9364,7 @@ Copy ABI fields into the native request without changing capture or validation o
 native_parabola_contact_admission_is_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_dust_test.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_dust_test.odin#L64)
 
 Reject a full contact queue before changing the apparatus or analytic frontier.
 
@@ -9352,7 +9376,7 @@ Reject a full contact queue before changing the apparatus or analytic frontier.
 native_parabola_nib_pushes_grounded_dust :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_dust_test.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_dust_test.odin#L12)
 
 Prove ordinary contact impulses push existing dust outward from the nib, not the vertex.
 
@@ -9364,7 +9388,7 @@ Prove ordinary contact impulses push existing dust outward from the nib, not the
 native_parabola_publishes_synchronized_pose_and_frontier :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_conic_modifier_test.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_conic_modifier_test.odin#L71)
 
 Preserve host orientation, configured linkage, brush and exact reversed frontier.
 
@@ -9376,7 +9400,7 @@ Preserve host orientation, configured linkage, brush and exact reversed frontier
 native_pen_descent_and_rise_preserve_joint_contract :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L252)
 
 Verify descent shows the pen and leaves its upper joint free for later motion.
 
@@ -9388,7 +9412,7 @@ Verify descent shows the pen and leaves its upper joint free for later motion.
 native_pen_pose_moves_both_joints_after_descent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L288)
 
 Verify the native tilted and dragged pen maintains its full physical length.
 
@@ -9400,7 +9424,7 @@ Verify the native tilted and dragged pen maintains its full physical length.
 native_pen_transfer_preserves_hidden_host :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L113)
 
 Preserve caller-owned visibility during pen travel instead of implicitly showing it.
 
@@ -9412,7 +9436,7 @@ Preserve caller-owned visibility during pen travel instead of implicitly showing
 native_recording_line_first_visible_sample_does_not_flash :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L127)
 
 On first visibility, the rendered line must grow from the start, not the far end.
 
@@ -9424,7 +9448,7 @@ On first visibility, the rendered line must grow from the start, not the far end
 native_recording_playback_advances_more_than_thirty_two_waits_and_pauses :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L361)
 
 Preserve a copied run while fixed-step waits progress beyond the live queue bound.
 
@@ -9436,7 +9460,7 @@ Preserve a copied run while fixed-step waits progress beyond the live queue boun
 native_recording_playback_cancels_an_active_operation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L693)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L693)
 
 Cancel an in-flight construction on the display owner and hide its partial host.
 
@@ -9448,7 +9472,7 @@ Cancel an in-flight construction on the display owner and hide its partial host.
 native_recording_playback_cancels_circle_region_reveal :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L543)
 
 Cancel a live native region reveal and reclaim its generation-qualified particles.
 
@@ -9460,7 +9484,7 @@ Cancel a live native region reveal and reclaim its generation-qualified particle
 native_recording_playback_completes_after_timed_run :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L17)
 
 Rebuild the figure after playback without reacquiring the fixed-step mutex.
 
@@ -9472,7 +9496,7 @@ Rebuild the figure after playback without reacquiring the fixed-step mutex.
 native_recording_playback_ignores_tree_navigation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L249)
 
 Keep the in-flight action when tree navigation changes, but stop on owner retirement.
 
@@ -9484,7 +9508,7 @@ Keep the in-flight action when tree navigation changes, but stop on owner retire
 native_recording_playback_loops_after_unpaused_hold :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L192)
 
 Keep the last frame through the hold and rewind only when timed playback continues.
 
@@ -9496,7 +9520,7 @@ Keep the last frame through the hold and rewind only when timed playback continu
 native_recording_playback_preserves_both_reflection_directions :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L898)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L898)
 
 Keep directed reflection axes distinguishable at the half-turn sample.
 
@@ -9508,7 +9532,7 @@ Keep directed reflection axes distinguishable at the half-turn sample.
 native_recording_playback_preserves_filled_circle_sweep :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L397)
 
 Commit a filled arc with its captured signed sweep through a native recipe.
 
@@ -9520,7 +9544,7 @@ Commit a filled arc with its captured signed sweep through a native recipe.
 native_recording_playback_records_ordered_action_evidence :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L278)
 
 Preserve each completed action and terminal cursor position in semantic evidence.
 
@@ -9532,7 +9556,7 @@ Preserve each completed action and terminal cursor position in semantic evidence
 native_recording_playback_replays_conics_and_tool_highlights :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L418)
 
 Replay conics and both temporary highlight sequences through native admission.
 
@@ -9544,7 +9568,7 @@ Replay conics and both temporary highlight sequences through native admission.
 native_recording_playback_replays_curves_and_activation_sampled_transforms :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L729)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L729)
 
 Replay analytic curves and ordered transforms against fresh native identities.
 
@@ -9556,7 +9580,7 @@ Replay analytic curves and ordered transforms against fresh native identities.
 native_recording_playback_replays_lune_reveal_and_visibility :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L576)
 
 Replay a directional region through reveal completion and ordered controls.
 
@@ -9568,7 +9592,7 @@ Replay a directional region through reveal completion and ordered controls.
 native_recording_playback_replays_pentagon_and_vertex_group_transform :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L480)
 
 Replay a pentagon with fresh identities, whole-vertex motion, and ordered visibility.
 
@@ -9580,7 +9604,7 @@ Replay a pentagon with fresh identities, whole-vertex motion, and ordered visibi
 native_recording_playback_restarts_after_mid_action_completion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L158)
 
 Skip from a paused live operation, then restart the retained take from its baseline.
 
@@ -9592,7 +9616,7 @@ Skip from a paused live operation, then restart the retained take from its basel
 native_recording_playback_status_abi_layout_is_stable :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L271)
 
 Keep the Julia-facing playback snapshot layout fixed across the native bridge.
 
@@ -9604,7 +9628,7 @@ Keep the Julia-facing playback snapshot layout fixed across the native bridge.
 native_recording_show_completed_reveals_figure_and_hides_compass :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_recording_playback_test.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_recording_playback_test.odin#L55)
 
 Show the complete circle and line without leaving the partial circle or compass.
 
@@ -9616,7 +9640,7 @@ Show the complete circle and line without leaving the partial circle or compass.
 native_reflected_marker_publishes_real_arc :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L53)
 
 Verify reflected markers publish through both canonical transform and arc owners.
 
@@ -9628,7 +9652,7 @@ Verify reflected markers publish through both canonical transform and arc owners
 native_rolling_abi_kinds_are_closed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin#L212)
 
 Verify every rolling discriminator reaches its native sampled family.
 
@@ -9640,7 +9664,7 @@ Verify every rolling discriminator reaches its native sampled family.
 native_rolling_placement_uses_the_quiesced_lifecycle_owner :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin#L18)
 
 Keep rolling setup usable when switching between conics and named rolling content.
 
@@ -9652,7 +9676,7 @@ Keep rolling setup usable when switching between conics and named rolling conten
 native_rolling_rejects_stale_hosts_transactionally :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin#L193)
 
 Reject a missing curve before mutating either permanent guide or compass joint.
 
@@ -9664,7 +9688,7 @@ Reject a missing curve before mutating either permanent guide or compass joint.
 native_rolling_test_request :: proc(kind: modifier.Modifier_Kind) -> modifier.Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin#L66)
 
 Copy one partial reversed-domain sample, leaving lifecycle and clocks to Julia.
 
@@ -9676,7 +9700,7 @@ Copy one partial reversed-domain sample, leaving lifecycle and clocks to Julia.
 native_rolling_test_state :: proc(t: ^testing.T) -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin#L44)
 
 Establish permanent guides with deliberately different geometry from later samples.
 
@@ -9688,7 +9712,7 @@ Establish permanent guides with deliberately different geometry from later sampl
 native_scene_batch_does_not_require_julia_interface :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L91)
 
 Accept a native scene batch when the application has no Julia interface installed.
 
@@ -9700,7 +9724,7 @@ Accept a native scene batch when the application has no Julia interface installe
 native_shape_test_position :: proc(t: ^testing.T, state: ^core.Euclid_General_State, packed: u64) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L15)
 
 Read a defining point after native publication and ordinary constraint solving.
 
@@ -9712,7 +9736,7 @@ Read a defining point after native publication and ordinary constraint solving.
 native_sweep_and_julia_reveal_share_supersession :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L233)
 
 A later direct reveal supersedes a native reveal even when all records are occupied.
 
@@ -9724,7 +9748,7 @@ A later direct reveal supersedes a native reveal even when all records are occup
 native_sweep_capacity_rejection_preserves_scene :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L217)
 
 Exhausted formation storage rejects native geometry and tool changes atomically.
 
@@ -9736,7 +9760,7 @@ Exhausted formation storage rejects native geometry and tool changes atomically.
 native_sweep_matches_captured_julia_formation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L164)
 
 Compare the actual captured Julia reveal and native reveal at the same commit endpoint.
 
@@ -9748,7 +9772,7 @@ Compare the actual captured Julia reveal and native reveal at the same commit en
 native_sweep_test_capture :: proc(t: ^testing.T, state: ^core.Euclid_General_State, batch: ^bridge_scene.Scene_Command_Batch, host: u64, elapsed: f32 = 0) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L137)
 
 Capture the native formation sample without entering Julia or publishing early.
 
@@ -9760,7 +9784,7 @@ Capture the native formation sample without entering Julia or publishing early.
 native_sweep_test_prepare_delayed_tick :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service) -> ^bridgemodel.Animation_Tick_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L33)
 
 Prepare the service-owned slot for one delayed Julia interval batch.
 
@@ -9772,7 +9796,7 @@ Prepare the service-owned slot for one delayed Julia interval batch.
 native_sweep_test_prepare_sector :: proc(state: ^core.Euclid_General_State, host: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L202)
 
 Feed the published arc into the same prepared sector representation used by rendering.
 
@@ -9784,7 +9808,7 @@ Feed the published arc into the same prepared sector representation used by rend
 native_sweep_test_state :: proc(t: ^testing.T) -> (: ^core.Euclid_General_State, : u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_sweep_reveal_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_sweep_reveal_test.odin#L15)
 
 Supply a real compass and filled sector with the ordinary reveal-test lifecycle.
 
@@ -9796,7 +9820,7 @@ Supply a real compass and filled sector with the ordinary reveal-test lifecycle.
 native_tool_batch_rejects_contact_overflow_before_descent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L403)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L403)
 
 Verify native floor contacts participate in transactional capacity preflight.
 
@@ -9808,7 +9832,7 @@ Verify native floor contacts participate in transactional capacity preflight.
 native_tool_marker_requires_initialized_tool_ownership :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L440)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L440)
 
 Reject absent native tool sentinels rather than silently dropping their outputs.
 
@@ -9820,7 +9844,7 @@ Reject absent native tool sentinels rather than silently dropping their outputs.
 native_tool_test_sample :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request: modifier.Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L220)
 
 Apply a fully validated native sample through its ordinary owner APIs.
 
@@ -9832,7 +9856,7 @@ Apply a fully validated native sample through its ordinary owner APIs.
 native_tool_test_state :: proc() -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_tool_modifier_test.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_tool_modifier_test.odin#L204)
 
 Initialize real tool hosts and constraints in the test-owned world.
 
@@ -9844,7 +9868,7 @@ Initialize real tool hosts and constraints in the test-owned world.
 native_trochoid_publishes_both_ring_modes_and_exact_completion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/native_rolling_modifier_test.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/native_rolling_modifier_test.odin#L145)
 
 Verify both modes retain exact frontiers, host rotation, brush, and guide phase.
 
@@ -9856,7 +9880,7 @@ Verify both modes retain exact frontiers, host rotation, brush, and guide phase.
 newest_completed_animation_tick_index :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L431)
 
 Find the newest accepted completion without relying on event payload retention.
 Older completed sequences may be superseded because only the latest canonical intent is
@@ -9870,7 +9894,7 @@ useful at the next fixed-step publication boundary.
 newest_completed_view_snapshot_index :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L203)
 
 Find the newest completed slot without relying on event ordering or retention.
 Slot generation is authoritative because completion events only trigger display metadata.
@@ -9883,7 +9907,7 @@ Slot generation is authoritative because completion events only trigger display 
 notify_animation_cycle_boundary :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L232)
 
 Mark that an animation cycle boundary occurred so host-side systems can consume it once.
 
@@ -9898,7 +9922,7 @@ Parameters:
 owned_view_content_clear :: proc(destination: ^bridgemodel.Owned_View_Content) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/owned_view_content.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/owned_view_content.odin#L24)
 
 End owner-local retention without mutating any message in a mailbox batch.
 
@@ -9910,7 +9934,7 @@ End owner-local retention without mutating any message in a mailbox batch.
 owned_view_content_store :: proc(destination: ^bridgemodel.Owned_View_Content, content: bridgemodel.View_Content_Ready) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/owned_view_content.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/owned_view_content.odin#L7)
 
 Copy retained presentation into a stable owner's bounded record before batch recycling.
 
@@ -9922,7 +9946,7 @@ Copy retained presentation into a stable owner's bounded record before batch rec
 prepare_active_group_transform_submission :: proc(state: ^core.Euclid_General_State, request_id: u64, request_abi: Bridge_Active_Group_Transform_Request, submission: ^operations.Active_Operation_Submission_Request) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L523)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L523)
 
 Copy and validate all activation-time transform targets before batch capture.
 
@@ -9934,7 +9958,7 @@ Copy and validate all activation-time transform targets before batch capture.
 prepare_active_modifier_submission :: proc(state: ^core.Euclid_General_State, request_id: u64, request_abi: Bridge_Native_Modifier_Request, submission: ^operations.Active_Operation_Submission_Request) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L591)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L591)
 
 Build and validate one copied modifier submission before capturing it in the batch.
 
@@ -9946,7 +9970,7 @@ Build and validate one copied modifier submission before capturing it in the bat
 prepare_active_polygon_trace_submission :: proc(state: ^core.Euclid_General_State, request_id: u64, request_abi: Bridge_Active_Polygon_Trace_Request, submission: ^operations.Active_Operation_Submission_Request) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L456)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L456)
 
 Copy and validate all ordered polygon targets before batch capture.
 
@@ -9958,7 +9982,7 @@ Copy and validate all ordered polygon targets before batch capture.
 prepare_animation_content_specification :: proc(state: ^core.Euclid_General_State, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, reloading: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/content_specification.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/content_specification.odin#L25)
 
 Prepare the entering value while retaining the active value for Exit and rollback Enter.
 
@@ -9970,7 +9994,7 @@ Prepare the entering value while retaining the active value for Exit and rollbac
 prepare_animation_lifecycle_slot :: proc(state: ^core.Euclid_General_State, handle: bridgemodel.Animation_Lifecycle_Slot_Handle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L580)
 
 Snapshot display-owned lifecycle intent into one reserved transaction slot.
 
@@ -9982,7 +10006,7 @@ Snapshot display-owned lifecycle intent into one reserved transaction slot.
 prepare_animation_tick_slot :: proc(state: ^core.Euclid_General_State, slot_index: int, dt, authored_dt: f32, accelerated: bool) -> (: ^Animation_Tick_Slot, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L141)
 
 Move accumulated timing into a reserved immutable slot before transport submission.
 
@@ -9994,7 +10018,7 @@ Move accumulated timing into a reserved immutable slot before transport submissi
 prepare_julia_exception_format :: proc(exception_type: cstring, exception: ^julialib.jl_value_t) -> (: Julia_Exception_Format, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L338)
 
 Resolve Base formatters and capture the pending exception backtrace.
 
@@ -10006,7 +10030,7 @@ Resolve Base formatters and capture the pending exception backtrace.
 prepare_julia_interface_content :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L108)
 
 Prepare Julia callback state without discarding the admitted catalogue registry.
 
@@ -10018,7 +10042,7 @@ Prepare Julia callback state without discarding the admitted catalogue registry.
 prepare_julia_interface_generation :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L72)
 
 Reset and resolve one state-owned Julia interface generation slot.
 The slot address remains stable for the host-state lifetime. Its registry arena is
@@ -10035,7 +10059,7 @@ Parameters:
 prepare_julia_interface_reload_candidate :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L392)
 
 Register and resolve the requested animation in one inactive interface.
 
@@ -10047,7 +10071,7 @@ Register and resolve the requested animation in one inactive interface.
 prepare_manual_animation_tick_slot :: proc(service: ^Julia_Runtime_Service, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) -> ^bridgemodel.Animation_Tick_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_values_test.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_values_test.odin#L376)
 
 Prepare one completed tick with a recorded authored interval.
 
@@ -10059,7 +10083,7 @@ Prepare one completed tick with a recorded authored interval.
 prepare_view_snapshot_builders :: proc(slot: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L141)
 
 Initialize every future arena-backed payload builder for one free slot generation.
 
@@ -10071,7 +10095,7 @@ Initialize every future arena-backed payload builder for one free slot generatio
 prepare_view_snapshot_byte_builders :: proc(slot: ^View_Snapshot) -> [3]storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L126)
 
 Initialize the byte-backed builders for one view snapshot generation.
 
@@ -10083,7 +10107,7 @@ Initialize the byte-backed builders for one view snapshot generation.
 prepare_view_snapshot_slot :: proc(slot: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L175)
 
 Reset and prepare arena storage only after the slot has returned to Free.
 
@@ -10095,7 +10119,7 @@ Reset and prepare arena storage only after the slot has returned to Free.
 presentation_bridge_status :: proc(outcome: bridgemodel.Communication_Send_Outcome) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-presentation.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-presentation.odin#L21)
 
 Map presentation transport outcomes onto the stable bridge status contract.
 
@@ -10107,7 +10131,7 @@ Map presentation transport outcomes onto the stable bridge status contract.
 presentation_mime_from_abi :: proc(value: i32) -> (: presentation_model.Presentation_Mime, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-presentation.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-presentation.odin#L9)
 
 Decode the stable ABI MIME value into its native representation.
 
@@ -10119,7 +10143,7 @@ Decode the stable ABI MIME value into its native representation.
 print_formatted_julia_exception :: proc(context_of_error: string, format: Julia_Exception_Format) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L323)
 
 Format and print one retained Julia exception, reporting formatter success.
 
@@ -10131,7 +10155,7 @@ Format and print one retained Julia exception, reporting formatter success.
 print_julia_exception :: proc(context_of_error: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L372)
 
 Print Julia exception type, message, and backtrace for a named bridge context.
 
@@ -10147,7 +10171,7 @@ Notes:
 print_julia_exception_static :: proc(context_of_error: string, ex_type: cstring, ex: ^julialib.jl_value_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L394)
 
 Print the original Julia exception identity when Julia formatting is unavailable.
 
@@ -10159,7 +10183,7 @@ Print the original Julia exception identity when Julia formatting is unavailable
 process_julia_terminal_ingress :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, message: ^bridgemodel.Julia_Host_Ingress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1141)
 
 Dispatch one Terminal ingress envelope and release its Julia-inbox borrow.
 
@@ -10171,7 +10195,7 @@ Dispatch one Terminal ingress envelope and release its Julia-inbox borrow.
 process_julia_worker_control :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, message: ^bridgemodel.Julia_Host_Ingress, decoded: Julia_Decoded_Control) -> Julia_Worker_Request_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1118)
 
 Execute one typed control and attach its bounded completion evidence.
 
@@ -10183,7 +10207,7 @@ Execute one typed control and attach its bounded completion evidence.
 process_julia_worker_ingress :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, message: ^bridgemodel.Julia_Host_Ingress) -> (: Julia_Worker_Run_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1154)
 
 Process one borrowed worker ingress envelope and report whether the loop may continue.
 
@@ -10195,7 +10219,7 @@ Process one borrowed worker ingress envelope and report whether the loop may con
 programmatic_selection_rejects_unregistered_target :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L278)
 
 Verify a target outside the registry cannot disturb current selection.
 
@@ -10207,7 +10231,7 @@ Verify a target outside the registry cannot disturb current selection.
 programmatic_selection_synchronizes_tree_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L246)
 
 Verify programmatic selection synchronizes flags, ancestry, and reveal intent.
 
@@ -10219,7 +10243,7 @@ Verify programmatic selection synchronizes flags, ancestry, and reveal intent.
 publish_active_operation_outcome_acknowledgment :: proc(state: ^core.Euclid_General_State, identity: operations.Active_Operation_Outcome_Identity) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L95)
 
 Publish a Julia receipt without mutating display-owned operation storage.
 
@@ -10231,7 +10255,7 @@ Publish a Julia receipt without mutating display-owned operation storage.
 publish_animation_completion_state :: proc(state: ^core.Euclid_General_State, slot: ^Animation_Tick_Slot, committed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L302)
 
 Resolve completion intent only for the current result and start its native arrival.
 
@@ -10243,7 +10267,7 @@ Resolve completion intent only for the current result and start its native arriv
 publish_available_animation_tick :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L230)
 
 Commit one completed generation-matched animation batch at a frame boundary.
 Event draining updates service metadata, while completed slot storage remains authoritative.
@@ -10257,7 +10281,7 @@ Every completed slot is recycled after selecting and attempting the newest valid
 publish_available_view_snapshot :: proc(state: ^core.Euclid_General_State, drain_events: bool = true) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L47)
 
 Publish the newest valid complete snapshot and recycle superseded storage.
 
@@ -10269,7 +10293,7 @@ Publish the newest valid complete snapshot and recycle superseded storage.
 publish_exercise_header_clones_validated_bytes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L560)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L560)
 
 Exercise-header updates own accepted bytes; hides carry a fresh identity and no text.
 
@@ -10281,7 +10305,7 @@ Exercise-header updates own accepted bytes; hides carry a fresh identity and no 
 publish_julia_interface_reload :: proc(state: ^core.Euclid_General_State, previous_interface: ^bridgemodel.Euclid_Julia_Interface, staged_slot: int, service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L492)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L492)
 
 Publish one validated interface generation and retire its predecessor.
 
@@ -10293,7 +10317,7 @@ Publish one validated interface generation and retire its predecessor.
 publish_or_retain_view_content :: proc(service: ^Julia_Runtime_Service, content: bridgemodel.View_Content_Ready) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L491)
 
 Preserve the newest domain-owned retry only for recoverable count/storage pressure.
 
@@ -10305,7 +10329,7 @@ Preserve the newest domain-owned retry only for recoverable count/storage pressu
 publish_presentation_snapshot :: proc(state: ^core.Euclid_General_State, staging: ^dynviewmodel.Dynview_System, request: Presentation_Snapshot_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L82)
 
 Materialize one canonical presentation through the existing snapshot publisher.
 The caller owns staging and guarantees that any semantic document remains borrowed
@@ -10319,7 +10343,7 @@ until this procedure returns.
 publish_presented_text :: proc(state: ^core.Euclid_General_State, mime_value: i32, source: ^u8, byte_count: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-presentation.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-presentation.odin#L35)
 
 Copy exact MIME-bearing bytes into the display-owned inbox.
 
@@ -10331,7 +10355,7 @@ Copy exact MIME-bearing bytes into the display-owned inbox.
 publish_presented_text_clones_exact_counted_bytes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L515)
 
 Presentation publication copies exact counted bytes, including embedded NUL, before return.
 
@@ -10343,7 +10367,7 @@ Presentation publication copies exact counted bytes, including embedded NUL, bef
 publish_view_snapshot_slot :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L14)
 
 Publish the latest complete semantic snapshot into display-owned dynview.
 Publication copies validated semantic spans, then recycles the previous published slot.
@@ -10357,7 +10381,7 @@ Invalid or stale generations clear selection-incompatible display content.
 published_view_snapshot_equals :: proc(service: ^Julia_Runtime_Service, candidate: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L54)
 
 Compare complete semantic payloads without relying on hashes or generations.
 
@@ -10369,7 +10393,7 @@ Compare complete semantic payloads without relying on hashes or generations.
 pump_active_operation_outcomes :: proc(state: ^core.Euclid_General_State) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L21)
 
 Publish retained outcomes nonblockingly; full or closed mailboxes preserve slots.
 
@@ -10381,7 +10405,7 @@ Publish retained outcomes nonblockingly; full or closed mailboxes preserve slots
 pump_active_operation_progress :: proc(state: ^core.Euclid_General_State) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L61)
 
 Publish the latest committed elapsed sample for each live native operation.
 
@@ -10393,7 +10417,7 @@ Publish the latest committed elapsed sample for each live native operation.
 record_animation_loaded :: proc(state: ^core.Euclid_General_State, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, generation: ^julialib.jl_value_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L739)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L739)
 
 Record one successful UUID binding against its owning runtime generation.
 
@@ -10405,7 +10429,7 @@ Record one successful UUID binding against its owning runtime generation.
 record_animation_tick_outcome :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot, committed: bool, reject_reason: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L317)
 
 Record the commit/reject bookkeeping and trace event for one completed tick.
 
@@ -10417,7 +10441,7 @@ Record the commit/reject bookkeeping and trace event for one completed tick.
 record_julia_event_failure :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L529)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L529)
 
 Record a failed Julia event and fail the lifecycle on terminal events.
 
@@ -10429,7 +10453,7 @@ Record a failed Julia event and fail the lifecycle on terminal events.
 record_runtime_reload_event :: proc(state: ^core.Euclid_General_State, event_name: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L25)
 
 Record one reload lifecycle event using current runtime service state.
 
@@ -10448,7 +10472,7 @@ Returns:
 recycle_rejected_animation_tick :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Tick_Completed) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L206)
 
 Recycle a rejected completion only when its handle owns the exact completed slot.
 
@@ -10460,7 +10484,7 @@ Recycle a rejected completion only when its handle owns the exact completed slot
 refresh_packaged_assets :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, package_identity: [32]byte) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L125)
 
 Re-extract packaged assets, rolling back and reporting on failure.
 
@@ -10475,7 +10499,7 @@ Returns:
 reject_julia_interface_reload :: proc(transaction: ^Julia_Interface_Reload_Transaction, message: string, discard_candidate: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L355)
 
 Roll back one candidate transaction after an explicit diagnostic.
 
@@ -10487,7 +10511,7 @@ Roll back one candidate transaction after an explicit diagnostic.
 release_completed_animation_ticks :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L446)
 
 Release all consumed or superseded accepted animation slots.
 Pending slots remain worker-owned and must not be recycled by the display thread.
@@ -10500,7 +10524,7 @@ Pending slots remain worker-owned and must not be recycled by the display thread
 release_julia_egress :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L122)
 
 End one transient display-owner borrow and recycle exhausted local batch storage.
 
@@ -10512,7 +10536,7 @@ End one transient display-owner borrow and recycle exhausted local batch storage
 release_published_view_snapshot :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L248)
 
 Clear display aliases before releasing the slot that owns their storage.
 
@@ -10524,7 +10548,7 @@ Clear display aliases before releasing the slot that owns their storage.
 release_superseded_completed_view_snapshots :: proc(service: ^Julia_Runtime_Service, newest_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L220)
 
 Release older complete generations after selecting the newest publication.
 Pending and currently published slots retain their ownership states unchanged.
@@ -10537,7 +10561,7 @@ Pending and currently published slots retain their ownership states unchanged.
 reload_candidate_gc_stack :: proc(service: ^Julia_Runtime_Service, package_identity: [32]byte) -> ^^julialib.jl_gcframe_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L286)
 
 Require the Julia owner thread's GC stack before rooting a reload candidate.
 
@@ -10549,7 +10573,7 @@ Require the Julia owner thread's GC stack before rooting a reload candidate.
 reload_packaged_assets_if_updated :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested, target: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L68)
 
 Detect packaged asset updates and hot-reload Julia script/interface state when changed.
 
@@ -10561,7 +10585,7 @@ Detect packaged asset updates and hot-reload Julia script/interface state when c
 report_missing_julia_terminal_callbacks :: proc(host: ^Julia_Runtime_Host) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_callbacks.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_callbacks.odin#L131)
 
 Report which required Terminal callbacks were absent during host construction.
 
@@ -10570,12 +10594,24 @@ Report which required Terminal callbacks were absent during host construction.
 ### `request_animation_selection`
 
 ```odin
-request_animation_selection :: proc(state: ^core.Euclid_General_State, selected: ^bridgemodel.Euclid_Julia_Animation_Interface, placement_id: uuid.Identifier = {}) -> viewmodel.Ui_Inspection_View_Admission {...}
+request_animation_selection :: proc(state: ^core.Euclid_General_State, selected: ^bridgemodel.Euclid_Julia_Animation_Interface, placement_id: uuid.Identifier = {}, reveal_in_tree := true) -> viewmodel.Ui_Inspection_View_Admission {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_selection.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_selection.odin#L25)
 
 Route stable selection through bounded inspection admission before changing display state.
+
+<a id="symbol-odin-odin-src-bridge-host-procedure-request-animation-tree-reveal"></a>
+
+### `request_animation_tree_reveal`
+
+```odin
+request_animation_tree_reveal :: proc(state: ^core.Euclid_General_State, selected: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_selection.odin#L87)
+
+Request a tree reveal for selections that originate outside visible tree interaction.
 
 <a id="symbol-odin-odin-src-bridge-host-procedure-reserve-animation-lifecycle-slot"></a>
 
@@ -10585,7 +10621,7 @@ Route stable selection through bounded inspection admission before changing disp
 reserve_animation_lifecycle_slot :: proc(service: ^Julia_Runtime_Service) -> (: bridgemodel.Animation_Lifecycle_Slot_Handle, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L561)
 
 Reserve the single bounded lifecycle slot and advance its incarnation.
 
@@ -10597,7 +10633,7 @@ Reserve the single bounded lifecycle slot and advance its incarnation.
 reserve_animation_tick_slot :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L415)
 
 Reserve free fixed storage for one worker-produced animation result.
 Slots are service-owned and recycled in place; no animation-tick allocation is permitted.
@@ -10610,7 +10646,7 @@ Slots are service-owned and recycled in place; no animation-tick allocation is p
 reserve_view_candidate :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L40)
 
 Reserve one snapshot slot for lazy preparation by request-owned Julia work.
 
@@ -10622,7 +10658,7 @@ Reserve one snapshot slot for lazy preparation by request-owned Julia work.
 reserve_view_snapshot :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L30)
 
 Return a free snapshot slot that is neither pending nor displayed.
 Published slots are intentionally unavailable even after their semantic data is copied,
@@ -10636,7 +10672,7 @@ because presentation bytes still alias the slot.
 reset_animation_lifecycle_progress :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L196)
 
 Reset accumulated animation timing and native formation progress after commit.
 
@@ -10648,7 +10684,7 @@ Reset accumulated animation timing and native formation progress after commit.
 reset_animation_switch_state :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L758)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L758)
 
 Retire animation-owned native state into the generation about to initiate.
 
@@ -10660,7 +10696,7 @@ Retire animation-owned native state into the generation about to initiate.
 reset_view_snapshot_slot_payload :: proc(slot: ^View_Snapshot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L99)
 
 Clear generation payload metadata without copying the slot-owned arena owner.
 
@@ -10672,7 +10708,7 @@ Clear generation payload metadata without copying the slot-owned arena owner.
 reset_view_snapshot_staging :: proc(staging: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L392)
 
 Reset worker-only semantic emission storage for one generation.
 Capacity remains allocated; only populated lengths, errors, and cache validity are reset.
@@ -10685,7 +10721,7 @@ Capacity remains allocated; only populated lengths, errors, and cache validity a
 resolve_base_module :: proc() -> ^julialib.jl_module_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L201)
 
 Resolve Julia Base module handle used for exception formatting.
 
@@ -10697,7 +10733,7 @@ Resolve Julia Base module handle used for exception formatting.
 resolve_julia_interface_callbacks :: proc(iface: ^bridgemodel.Euclid_Julia_Interface, main_module: ^julialib.jl_module_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L98)
 
 Resolve the Julia callback function handles for one interface generation slot.
 
@@ -10709,7 +10745,7 @@ Resolve the Julia callback function handles for one interface generation slot.
 resolve_julia_sysimage_path :: proc(asset_config: ^files.Asset_Root_Config = nil) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L25)
 
 Resolve the mandatory verified Julia sysimage from packaged assets.
 
@@ -10721,7 +10757,7 @@ Resolve the mandatory verified Julia sysimage from packaged assets.
 resolve_main_include_function :: proc(exit_on_failure: bool) -> (: ^julialib.jl_value_t, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L264)
 
 Resolve the Main.include function used to load packaged Julia scripts.
 
@@ -10733,7 +10769,7 @@ Resolve the Main.include function used to load packaged Julia scripts.
 resolve_main_module :: proc() -> ^julialib.jl_module_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L192)
 
 Resolve Julia Main module handle used for bridge function lookup.
 
@@ -10745,7 +10781,7 @@ Resolve Julia Main module handle used for bridge function lookup.
 resolve_packaged_julia_content_path :: proc(exit_on_failure: bool, asset_config: ^files.Asset_Root_Config = nil) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L234)
 
 Resolve the packaged Julia content directory used by generation loading.
 
@@ -10757,7 +10793,7 @@ Resolve the packaged Julia content directory used by generation loading.
 resolve_packaged_julia_project_path :: proc(exit_on_failure: bool, asset_config: ^files.Asset_Root_Config = nil) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L219)
 
 Resolve the packaged Julia project directory that owns Project.toml.
 
@@ -10769,7 +10805,7 @@ Resolve the packaged Julia project directory that owns Project.toml.
 resolve_packaged_script_include_path :: proc(exit_on_failure: bool, asset_config: ^files.Asset_Root_Config = nil) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/bootstrap.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/bootstrap.odin#L249)
 
 Resolve the packaged Julia script path needed for Main.include.
 
@@ -10781,7 +10817,7 @@ Resolve the packaged Julia script path needed for Main.include.
 restore_animation_completion_intent :: proc(state: ^core.Euclid_General_State, selecting, reopening_completed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L242)
 
 Restore held completion after reload or apply completed-first to a new selection.
 
@@ -10793,7 +10829,7 @@ Restore held completion after reload or apply completed-first to a new selection
 retain_display_view_content :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Egress) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L133)
 
 Retain only the newest presentation until the display can validate its generation.
 
@@ -10805,7 +10841,7 @@ Retain only the newest presentation until the display can validate its generatio
 retire_stopped_julia_ingress :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1069)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1069)
 
 Retire unprocessed ingress only after a fatal failure or accepted terminal shutdown.
 
@@ -10817,7 +10853,7 @@ Retire unprocessed ingress only after a fatal failure or accepted terminal shutd
 retire_superseded_animation_intervals :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, published_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L289)
 
 Retire interval coverage for accepted results superseded before publication.
 
@@ -10829,7 +10865,7 @@ Retire interval coverage for accepted results superseded before publication.
 rollback_animation_tick_slot :: proc(service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot, total_dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L208)
 
 Recycle a tick slot and retain its elapsed time after a failed submission.
 
@@ -10841,7 +10877,7 @@ Recycle a tick slot and retain its elapsed time after a failed submission.
 rollback_julia_interface_reload :: proc(state: ^core.Euclid_General_State, previous_interface, staged_interface: ^bridgemodel.Euclid_Julia_Interface, service: ^Julia_Runtime_Service, package_identity: [32]byte) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L475)
 
 Restore the active generation after staged registration or activation fails.
 
@@ -10853,7 +10889,7 @@ Restore the active generation after staged registration or activation fails.
 route_animation_egress_completion :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Egress) -> Animation_Egress_Route_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L290)
 
 Route checked animation tick and lifecycle completions to their slot owners.
 
@@ -10865,7 +10901,7 @@ Route checked animation tick and lifecycle completions to their slot owners.
 route_julia_egress_batch :: proc(service: ^Julia_Runtime_Service, request_id: u64, expected: bridgemodel.Julia_Event_Kind, defer_content: bool) -> (result: Julia_Egress_Batch_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L365)
 
 Keep correlated results by value while routing the tail of a paused-admission batch.
 
@@ -10877,7 +10913,7 @@ Keep correlated results by value while routing the tail of a paused-admission ba
 route_julia_egress_message :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Egress) -> (: Julia_Event, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L316)
 
 Route one borrowed egress envelope and return any accepted Julia event.
 
@@ -10889,7 +10925,7 @@ Route one borrowed egress envelope and return any accepted Julia event.
 route_retained_display_view_content :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L144)
 
 Route one retained presentation after its owning lifecycle boundary commits.
 
@@ -10911,7 +10947,7 @@ Execute one harness scenario callback after deterministic stepping.
 schedule_animation_tick :: proc(state: ^core.Euclid_General_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L42)
 
  Perform a single animation frame update for the julia system, including
  updating the state, hot-reloading julia code and assets, etc. as required.
@@ -10931,7 +10967,7 @@ Notes:
 seal_view_snapshot_record_payloads :: proc(slot: ^View_Snapshot) -> (: View_Snapshot_Sealed_Records, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L347)
 
 Seal every appended semantic record family as one immutable payload set.
 
@@ -10943,7 +10979,7 @@ Seal every appended semantic record family as one immutable payload set.
 select_animation_by_stable_id :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_selection.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_selection.odin#L133)
 
 Select one animation by stable UUID without involving UI input handling.
 
@@ -10962,7 +10998,7 @@ Returns:
 select_animation_programmatically :: proc(state: ^core.Euclid_General_State, selected: ^bridgemodel.Euclid_Julia_Animation_Interface, placement_id: uuid.Identifier = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_selection.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_selection.odin#L16)
 
 Synchronize one programmatic animation selection and request its tree reveal.
 
@@ -10974,7 +11010,7 @@ Synchronize one programmatic animation selection and request its tree reveal.
 select_default_animation :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_selection.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_selection.odin#L96)
 
 Select the first authored animation as the default selection.
 
@@ -10986,7 +11022,7 @@ Select the first authored animation as the default selection.
 send_julia_ingress_control :: proc(service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Ingress) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L174)
 
 Enqueue one already-owned typed control value without blocking the display thread.
 
@@ -10998,7 +11034,7 @@ Enqueue one already-owned typed control value without blocking the display threa
 send_presented_text :: proc(state: ^core.Euclid_General_State, mime: presentation_model.Presentation_Mime, source: []u8) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L480)
 
 Enqueue canonical view content without blocking, retaining only the newest retry.
 
@@ -11010,7 +11046,7 @@ Enqueue canonical view content without blocking, retaining only the newest retry
 send_scenario_presented_text :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Scenario_View_Content_Requested) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L471)
 
 Publish scenario content from the Julia owner, retaining the newest retry.
 
@@ -11022,7 +11058,7 @@ Publish scenario content from the Julia owner, retaining the newest retry.
 send_scenario_view_content :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Scenario_View_Content_Requested) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L251)
 
 Copy bounded scenario presentation source into Julia-inbox storage.
 
@@ -11034,7 +11070,7 @@ Copy bounded scenario presentation source into Julia-inbox storage.
 send_terminal_completion_request :: proc(service: ^Julia_Runtime_Service, request: protocol.Completion_Requested) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L266)
 
 Copy bounded completion source into Julia-inbox storage.
 
@@ -11046,7 +11082,7 @@ Copy bounded completion source into Julia-inbox storage.
 send_terminal_completion_result :: proc(service: ^Julia_Runtime_Service, result: protocol.Completion_Result) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L326)
 
 Copy completion insertion into the display-owned inbox.
 
@@ -11058,7 +11094,7 @@ Copy completion insertion into the display-owned inbox.
 send_terminal_completion_until_sent :: proc(service: ^Julia_Runtime_Service, result: protocol.Completion_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L486)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L486)
 
 Reject permanent capacity failures before retrying transient completion backpressure.
 
@@ -11070,7 +11106,7 @@ Reject permanent capacity failures before retrying transient completion backpres
 send_terminal_egress :: proc(service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Egress) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L297)
 
 Enqueue one typed worker-owned Terminal result without blocking.
 
@@ -11082,7 +11118,7 @@ Enqueue one typed worker-owned Terminal result without blocking.
 send_terminal_evaluation :: proc(service: ^Julia_Runtime_Service, request: protocol.Evaluation_Requested) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L236)
 
 Copy bounded evaluation source into Julia-inbox storage.
 
@@ -11094,7 +11130,7 @@ Copy bounded evaluation source into Julia-inbox storage.
 send_terminal_highlight_request :: proc(service: ^Julia_Runtime_Service, request: protocol.Highlight_Requested) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting.odin#L10)
 
 Copy bounded source into Julia-inbox storage; never retain caller storage.
 
@@ -11106,7 +11142,7 @@ Copy bounded source into Julia-inbox storage; never retain caller storage.
 send_terminal_highlight_result :: proc(service: ^Julia_Runtime_Service, result: protocol.Highlight_Result) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_highlighting.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_highlighting.odin#L25)
 
 Publish only complete results, reporting storage/queue pressure without partial envelopes.
 
@@ -11118,7 +11154,7 @@ Publish only complete results, reporting storage/queue pressure without partial 
 send_terminal_ingress :: proc(service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Ingress) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L222)
 
 Clone and enqueue one typed Terminal ingress message without blocking.
 
@@ -11130,7 +11166,7 @@ Clone and enqueue one typed Terminal ingress message without blocking.
 send_terminal_output :: proc(service: ^Julia_Runtime_Service, output: protocol.Terminal_Output_Batch) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L311)
 
 Copy ordered Terminal bytes into the display-owned inbox.
 
@@ -11142,7 +11178,7 @@ Copy ordered Terminal bytes into the display-owned inbox.
 send_terminal_output_until_sent :: proc(service: ^Julia_Runtime_Service, output: protocol.Terminal_Output_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L258)
 
 Retry one dynamic Terminal output batch until sent or runtime shutdown.
 
@@ -11154,7 +11190,7 @@ Retry one dynamic Terminal output batch until sent or runtime shutdown.
 send_terminal_session_ready :: proc(service: ^Julia_Runtime_Service, ready: protocol.Terminal_Session_Ready) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L341)
 
 Copy Julia's startup banner into the display-owned inbox.
 
@@ -11166,7 +11202,7 @@ Copy Julia's startup banner into the display-owned inbox.
 send_terminal_value_until_sent :: proc(service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/terminal_host.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/terminal_host.odin#L230)
 
 Copy one Julia evaluation command into a display-inbox Terminal envelope.
 
@@ -11178,7 +11214,7 @@ Copy one Julia evaluation command into a display-inbox Terminal envelope.
 send_typed_julia_completion :: proc(service: ^Julia_Runtime_Service, decoded: Julia_Decoded_Control, event: Julia_Event) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L984)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L984)
 
 Publish one matching typed completion into the display-owned inbox.
 
@@ -11190,7 +11226,7 @@ Publish one matching typed completion into the display-owned inbox.
 set_animation_value :: proc(state: ^core.Euclid_General_State, identity_abi: Animation_Value_Abi_Identity, source: ^u8, byte_count: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L75)
 
 Copy one Julia-owned opaque value into canonical animation storage.
 
@@ -11211,7 +11247,7 @@ Returns:
 set_null_animations :: proc(state: ^core.Euclid_General_State, entry: ^julialib.jl_value_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L172)
 
 Register the Julia entry that defines null/default animation behavior.
 
@@ -11227,7 +11263,7 @@ Parameters:
 shutdown_julia_runtime_host :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, frame: ^Julia_Runtime_Gc_Frame, decoded: Julia_Decoded_Control, event: ^Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L1099)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L1099)
 
 Own the rooted Julia host stack frame and serialized requests until shutdown.
 
@@ -11239,7 +11275,7 @@ Own the rooted Julia host stack frame and serialized requests until shutdown.
 stage_and_validate_julia_interface_reload :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L275)
 
 Stage catalogue state and validate one fully described reload transaction.
 
@@ -11251,7 +11287,7 @@ Stage catalogue state and validate one fully described reload transaction.
 stage_julia_interface_content :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L370)
 
 Materialize the admitted candidate catalogue into the inactive native registry.
 
@@ -11263,7 +11299,7 @@ Materialize the admitted candidate catalogue into the inactive native registry.
 stage_julia_interface_reload :: proc(state: ^core.Euclid_General_State, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested, package_identity: [32]byte, stable_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L298)
 
 Register and validate one fresh interface before retiring the active generation.
 
@@ -11275,7 +11311,7 @@ Register and validate one fresh interface before retiring the active generation.
 stage_julia_runtime_generation :: proc(service: ^Julia_Runtime_Service, generation: ^julialib.jl_value_t) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L217)
 
 Root one candidate generation in the runtime host before actor validation.
 
@@ -11287,7 +11323,7 @@ Root one candidate generation in the runtime host before actor validation.
 stage_packaged_content_reload :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, package_identity: [32]byte) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L144)
 
 Admit the refreshed package database without replacing the active catalogue.
 
@@ -11299,7 +11335,7 @@ Admit the refreshed package database without replacing the active catalogue.
 stage_presentation_content :: proc(staging: ^dynviewmodel.Dynview_System, request: Presentation_Snapshot_Request, block_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L146)
 
 Stage semantic content when available, otherwise preserve exact literal bytes.
 
@@ -11311,7 +11347,7 @@ Stage semantic content when available, otherwise preserve exact literal bytes.
 stage_presentation_snapshot :: proc(staging: ^dynviewmodel.Dynview_System, request: Presentation_Snapshot_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L119)
 
 Stage one output block whose canonical source is owned separately by the snapshot.
 
@@ -11323,7 +11359,7 @@ Stage one output block whose canonical source is owned separately by the snapsho
 stage_presentation_text_command :: proc(staging: ^dynviewmodel.Dynview_System, source: string, block_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L181)
 
 Append exact bytes and one text-bearing command without a C-string conversion.
 
@@ -11335,7 +11371,7 @@ Append exact bytes and one text-bearing command without a C-string conversion.
 submit_active_group_transform :: proc(state: ^core.Euclid_General_State, request_id: u64, request_abi: ^Bridge_Active_Group_Transform_Request) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L414)
 
 Capture one bounded group-transform operation in the current Julia batch.
 
@@ -11347,7 +11383,7 @@ Capture one bounded group-transform operation in the current Julia batch.
 submit_active_modifier :: proc(state: ^core.Euclid_General_State, request_id: u64, request_abi: Bridge_Native_Modifier_Request) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L394)
 
 Capture a copied operation request in callback order within the active Julia batch.
 
@@ -11359,7 +11395,7 @@ Capture a copied operation request in callback order within the active Julia bat
 submit_active_polygon_trace :: proc(state: ^core.Euclid_General_State, request_id: u64, request_abi: ^Bridge_Active_Polygon_Trace_Request) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L435)
 
 Capture one bounded polygon trace operation in callback order within the Julia batch.
 
@@ -11371,7 +11407,7 @@ Capture one bounded polygon trace operation in callback order within the Julia b
 submit_animation_tick_slot :: proc(service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot, slot_index: int, total_dt: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L79)
 
 Submit one fully prepared animation tick slot and finalize request bookkeeping.
 
@@ -11383,7 +11419,7 @@ Submit one fully prepared animation tick slot and finalize request bookkeeping.
 submit_runtime_shutdown_until :: proc(service: ^Julia_Runtime_Service, started_at: time.Tick, timeout_seconds: f64) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L134)
 
 Retry typed shutdown admission while routing egress to relieve bounded pressure.
 
@@ -11395,7 +11431,7 @@ Retry typed shutdown admission while routing egress to relieve bounded pressure.
 synchronize_animation_lifecycle :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L125)
 
 Run selection, reset, or reload only after asynchronous work is quiescent.
 
@@ -11407,7 +11443,7 @@ Run selection, reset, or reload only after asynchronous work is quiescent.
 terminal_and_animation_schedule_ticks_unless_paused :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animations_test.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animations_test.odin#L344)
 
 Terminal and authored animations schedule ticks and respect both pause controls.
 
@@ -11419,7 +11455,7 @@ Terminal and authored animations schedule ticks and respect both pause controls.
 terminal_egress_has_dynamic_payload :: proc(value: bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L281)
 
 Identify dynamic egress payloads that require validated publication helpers.
 
@@ -11431,7 +11467,7 @@ Identify dynamic egress payloads that require validated publication helpers.
 terminal_ingress_has_dynamic_payload :: proc(value: bridgemodel.Julia_Host_Ingress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L208)
 
 Identify dynamic ingress payloads that require validated publication helpers.
 
@@ -11443,7 +11479,7 @@ Identify dynamic ingress payloads that require validated publication helpers.
 try_receive_julia_egress :: proc(service: ^Julia_Runtime_Service) -> (: ^bridgemodel.Julia_Host_Egress, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L12)
 
 Borrow one display-inbox envelope until dispatch ends; retained payloads must be copied.
 
@@ -11455,7 +11491,7 @@ Borrow one display-inbox envelope until dispatch ends; retained payloads must be
 try_request_animation_completed :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L91)
 
 Submit a distinct authored completion using the existing bounded scene-result slot.
 
@@ -11467,7 +11503,7 @@ Submit a distinct authored completion using the existing bounded scene-result sl
 try_request_animation_tick :: proc(state: ^core.Euclid_General_State, dt: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/tick_slots.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/tick_slots.odin#L106)
 
 Submit one bounded animation tick without blocking the display thread.
 The display thread snapshots query state before submission. On saturation, the slot is
@@ -11481,7 +11517,7 @@ recycled and elapsed time is retained for the next request instead of partially 
 try_route_julia_egress :: proc(service: ^Julia_Runtime_Service, request_id: u64 = 0, expected: bridgemodel.Julia_Event_Kind = .Initialized, defer_content := false) -> (: Julia_Event, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/egress.odin#L349)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/egress.odin#L349)
 
 Route the full accepted batch, retaining the first matching completion before reset.
 
@@ -11493,7 +11529,7 @@ Route the full accepted batch, retaining the first matching completion before re
 try_submit_animation_lifecycle :: proc(service: ^Julia_Runtime_Service, handle: bridgemodel.Animation_Lifecycle_Slot_Handle, runtime_generation, animation_generation: u64) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L71)
 
 Submit one typed animation lifecycle transaction through its compatibility handler.
 
@@ -11505,7 +11541,7 @@ Submit one typed animation lifecycle transaction through its compatibility handl
 try_submit_animation_tick :: proc(service: ^Julia_Runtime_Service, submission: Julia_Animation_Tick_Submission) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L50)
 
 Submit one typed animation tick carrying checked slot identity.
 
@@ -11527,7 +11563,7 @@ Submit one typed harness request with receiver-owned scenario-name bytes.
 try_submit_runtime_content_initialize :: proc(service: ^Julia_Runtime_Service, native_state: ^core.Euclid_General_State) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L31)
 
 Submit typed content initialization with one lifetime-stable native binding.
 
@@ -11539,7 +11575,7 @@ Submit typed content initialization with one lifetime-stable native binding.
 try_submit_runtime_initialize :: proc(service: ^Julia_Runtime_Service) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L13)
 
 Submit typed runtime initialization while retaining shared admission bookkeeping.
 
@@ -11551,7 +11587,7 @@ Submit typed runtime initialization while retaining shared admission bookkeeping
 try_submit_runtime_shutdown :: proc(service: ^Julia_Runtime_Service) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L117)
 
 Submit typed runtime shutdown and close admission to later control work.
 
@@ -11563,7 +11599,7 @@ Submit typed runtime shutdown and close admission to later control work.
 update_animation_lifecycle :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_lifecycle.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_lifecycle.odin#L322)
 
 Apply one lifecycle transition on the Julia owner thread.
 
@@ -11575,7 +11611,7 @@ Apply one lifecycle transition on the Julia owner thread.
 validate_julia_interface_reload :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/animation_reload.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/animation_reload.odin#L443)
 
 Validate one rooted candidate against the inactive interface and publish on success.
 
@@ -11587,7 +11623,7 @@ Validate one rooted candidate against the inactive interface and publish on succ
 view_snapshot_arena_test_service :: proc(t: ^testing.T) -> ^Julia_Runtime_Service {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L19)
 
 Allocate a service with initialized snapshot arenas but no worker or channels.
 
@@ -11599,7 +11635,7 @@ Allocate a service with initialized snapshot arenas but no worker or channels.
 view_snapshot_arena_test_service_destroy :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L27)
 
 Destroy test-owned snapshot arenas and service storage.
 
@@ -11611,7 +11647,7 @@ Destroy test-owned snapshot arenas and service storage.
 view_snapshot_builder_saturation_preserves_payload :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L60)
 
 Verify slot-owned builders reject overflow transactionally at their hard limit.
 
@@ -11623,7 +11659,7 @@ Verify slot-owned builders reject overflow transactionally at their hard limit.
 view_snapshot_command_text_spans_valid :: proc(command: dynviewmodel.Dynview_Command, text_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L118)
 
 Validate every text-bearing span in one semantic command against the sealed blob.
 
@@ -11635,7 +11671,7 @@ Validate every text-bearing span in one semantic command against the sealed blob
 view_snapshot_document_block_is_valid :: proc(document: dynviewmodel.Dynview_Document, block: dynviewmodel.Dynview_Document_Block) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L301)
 
 Validate one block's kind, source, and child range within its document.
 
@@ -11647,7 +11683,7 @@ Validate one block's kind, source, and child range within its document.
 view_snapshot_document_display_row_is_valid :: proc(slot: ^View_Snapshot, document: dynviewmodel.Dynview_Document, row: dynviewmodel.Dynview_Document_Display_Row) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L340)
 
 Validate one display row's source range, programs, alignment, and number.
 
@@ -11659,7 +11695,7 @@ Validate one display row's source range, programs, alignment, and number.
 view_snapshot_document_inline_is_valid :: proc(slot: ^View_Snapshot, document: dynviewmodel.Dynview_Document, item: dynviewmodel.Dynview_Document_Inline) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L358)
 
 Validate one inline's semantic kind, byte spans, and optional math program.
 
@@ -11671,7 +11707,7 @@ Validate one inline's semantic kind, byte spans, and optional math program.
 view_snapshot_document_inline_link_is_valid :: proc(document: dynviewmodel.Dynview_Document, item: dynviewmodel.Dynview_Document_Inline) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L392)
 
 Validate one optional link target against its owning document text span.
 
@@ -11683,7 +11719,7 @@ Validate one optional link target against its owning document text span.
 view_snapshot_document_is_valid :: proc(slot: ^View_Snapshot, document: dynviewmodel.Dynview_Document) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L285)
 
 Validate one document descriptor before slicing any child records.
 
@@ -11695,7 +11731,7 @@ Validate one document descriptor before slicing any child records.
 view_snapshot_document_list_sequence_is_valid :: proc(blocks: []dynviewmodel.Dynview_Document_Block) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L263)
 
 Validate flattened list labels, body ownership, and item-start adjacency.
 
@@ -11707,7 +11743,7 @@ Validate flattened list labels, body ownership, and item-start adjacency.
 view_snapshot_document_overflow_rejected :: proc(t: ^testing.T, slot: ^View_Snapshot, payloads: View_Snapshot_Record_Payloads) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L203)
 
 Require an overflowing document transaction to reject before publication.
 
@@ -11719,7 +11755,7 @@ Require an overflowing document transaction to reject before publication.
 view_snapshot_document_transfer_rejects_overflow :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L248)
 
 Verify semantic document bytes and records reject one element beyond each limit.
 
@@ -11731,7 +11767,7 @@ Verify semantic document bytes and records reject one element beyond each limit.
 view_snapshot_document_validation_rejects_malformed_display_rows :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L287)
 
 Verify display row ownership and math references cannot escape sealed records.
 
@@ -11743,7 +11779,7 @@ Verify display row ownership and math references cannot escape sealed records.
 view_snapshot_document_validation_rejects_malformed_lists :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L386)
 
 Verify malformed list identity and label/body sequences reject publication.
 
@@ -11755,7 +11791,7 @@ Verify malformed list identity and label/body sequences reject publication.
 view_snapshot_document_validation_rejects_malformed_ranges :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L340)
 
 Verify malformed semantic ownership ranges fail before publication.
 
@@ -11767,7 +11803,7 @@ Verify malformed semantic ownership ranges fail before publication.
 view_snapshot_documents_are_valid :: proc(slot: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L229)
 
 Validate all semantic document ownership ranges and inline references.
 
@@ -11779,7 +11815,7 @@ Validate all semantic document ownership ranges and inline references.
 view_snapshot_expect_malformed_math_rejected :: proc(t: ^testing.T, slot: ^View_Snapshot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L503)
 
 Verify program and node corruption cannot reach display-owned storage.
 
@@ -11791,7 +11827,7 @@ Verify program and node corruption cannot reach display-owned storage.
 view_snapshot_expect_record_limits :: proc(t: ^testing.T, slot: ^View_Snapshot, payloads: View_Snapshot_Record_Test_Payloads) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L113)
 
 Verify all record families admit their exact limits, preserve order, and seal.
 
@@ -11803,7 +11839,7 @@ Verify all record families admit their exact limits, preserve order, and seal.
 view_snapshot_free_slot_prepares_all_builders :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L34)
 
 Verify one free slot prepares every future payload builder at fixed limits.
 
@@ -11815,7 +11851,7 @@ Verify one free slot prepares every future payload builder at fixed limits.
 view_snapshot_is_valid :: proc(slot: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L9)
 
 Validate all semantic bounds and require a closed, error-free command stream.
 Sealed aliases are checked before any copy into display-owned storage.
@@ -11828,7 +11864,7 @@ Sealed aliases are checked before any copy into display-owned storage.
 view_snapshot_matches_current :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_publication.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_publication.odin#L264)
 
 Match one view snapshot against the active interface generation and animation.
 Runtime generation prevents recycled double-buffer addresses from validating stale work.
@@ -11841,7 +11877,7 @@ Runtime generation prevents recycled double-buffer addresses from validating sta
 view_snapshot_math_command_semantics_are_valid :: proc(command: dynviewmodel.Dynview_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L54)
 
 Validate atom and explicit-glue metadata before snapshot publication.
 
@@ -11853,7 +11889,7 @@ Validate atom and explicit-glue metadata before snapshot publication.
 view_snapshot_math_node_is_valid :: proc(node: dynviewmodel.Dynview_Math_Node, program: dynviewmodel.Dynview_Math_Program) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L177)
 
 Validate one node's contiguous and kind-specific child references.
 
@@ -11865,7 +11901,7 @@ Validate one node's contiguous and kind-specific child references.
 view_snapshot_math_program_is_valid :: proc(slot: ^View_Snapshot, program: dynviewmodel.Dynview_Math_Program) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L160)
 
 Validate one math program and its root against populated snapshot records.
 
@@ -11877,7 +11913,7 @@ Validate one math program and its root against populated snapshot records.
 view_snapshot_math_record_validation_rejects_malformed_structure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L533)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L533)
 
 Verify program and node corruption cannot reach display-owned storage.
 
@@ -11889,7 +11925,7 @@ Verify program and node corruption cannot reach display-owned storage.
 view_snapshot_math_records_are_valid :: proc(slot: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L138)
 
 Validate math program ranges and node-local text and child spans.
 
@@ -11901,7 +11937,7 @@ Validate math program ranges and node-local text and child spans.
 view_snapshot_math_semantics_validate_atom_and_glue_enums :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L575)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L575)
 
 Verify snapshot math semantics accept every class and reject malformed metadata.
 
@@ -11913,7 +11949,7 @@ Verify snapshot math semantics accept every class and reject malformed metadata.
 view_snapshot_math_table_descriptor_is_valid :: proc(descriptor: dynviewmodel.Dynview_Math_Table_Descriptor) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L48)
 
 Validate one sealed native table descriptor at the publication boundary.
 
@@ -11925,7 +11961,7 @@ Validate one sealed native table descriptor at the publication boundary.
 view_snapshot_node_index_is_valid :: proc(index: int, program: dynviewmodel.Dynview_Math_Program, optional: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L208)
 
 Validate a required or optional node index within one program-owned range.
 
@@ -11937,7 +11973,7 @@ Validate a required or optional node index within one program-owned range.
 view_snapshot_range_is_valid :: proc(start, count, total: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L224)
 
 Validate one record range; empty ranges permit the canonical zero start.
 
@@ -11949,7 +11985,7 @@ Validate one record range; empty ranges permit the canonical zero start.
 view_snapshot_record_overflow_rejected :: proc(t: ^testing.T, slot: ^View_Snapshot, payloads: View_Snapshot_Record_Test_Payloads) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L180)
 
 Require an overflowing record transaction to publish no slice or seal.
 
@@ -11961,7 +11997,7 @@ Require an overflowing record transaction to publish no slice or seal.
 view_snapshot_record_payload_is_valid :: proc(builder: ^$Builder/storage.Bounded_Element_Builder($Element), payload: []Element, max_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L95)
 
 Require one record slice to alias its sealed builder's populated prefix.
 
@@ -11973,7 +12009,7 @@ Require one record slice to alias its sealed builder's populated prefix.
 view_snapshot_record_payloads_are_valid :: proc(slot: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L72)
 
 Require every record slice to be the populated prefix of its sealed builder.
 
@@ -11985,7 +12021,7 @@ Require every record slice to be the populated prefix of its sealed builder.
 view_snapshot_record_transfer_accepts_exact_limits :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L138)
 
 Verify all record families admit their exact limits, preserve order, and seal.
 
@@ -11997,7 +12033,7 @@ Verify all record families admit their exact limits, preserve order, and seal.
 view_snapshot_record_transfer_rejects_each_overflow :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L215)
 
 Verify every record family rejects one element beyond its hard limit.
 
@@ -12009,7 +12045,7 @@ Verify every record family rejects one element beyond its hard limit.
 view_snapshot_record_validation_rejects_forged_aliases :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L458)
 
 Verify record validation rejects same-length slices outside sealed storage.
 
@@ -12021,7 +12057,7 @@ Verify record validation rejects same-length slices outside sealed storage.
 view_snapshot_reload_stale_completion_defers_arena_reset :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L681)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L681)
 
 Verify a reload makes completion stale without reclaiming worker-owned storage early.
 
@@ -12033,7 +12069,7 @@ Verify a reload makes completion stale without reclaiming worker-owned storage e
 view_snapshot_reservation_respects_slot_saturation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L642)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L642)
 
 Verify saturation never selects pending or published snapshot storage.
 
@@ -12045,7 +12081,7 @@ Verify saturation never selects pending or published snapshot storage.
 view_snapshot_reset_requires_free_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L606)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L606)
 
 Verify pending, complete, and published slots cannot reset arena storage.
 
@@ -12057,7 +12093,7 @@ Verify pending, complete, and published slots cannot reset arena storage.
 view_snapshot_shutdown_release_clears_published_views :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L742)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L742)
 
 Verify shutdown release detaches every display alias before slot destruction.
 
@@ -12069,7 +12105,7 @@ Verify shutdown release detaches every display alias before slot destruction.
 view_snapshot_slice_equal :: proc(left, right: []$Element) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L86)
 
 Return true when two payload slices have identical values in identical order.
 
@@ -12081,7 +12117,7 @@ Return true when two payload slices have identical values in identical order.
 view_snapshot_slot_teardown_covers_all_states :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L773)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L773)
 
 Verify teardown destroys every slot arena regardless of retained slot state.
 
@@ -12093,7 +12129,7 @@ Verify teardown destroys every slot arena regardless of retained slot state.
 view_snapshot_slots_destroy :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L219)
 
 Destroy every snapshot-slot arena after Julia worker ownership has ended.
 
@@ -12105,7 +12141,7 @@ Destroy every snapshot-slot arena after Julia worker ownership has ended.
 view_snapshot_slots_init :: proc(service: ^Julia_Runtime_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_storage.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_storage.odin#L201)
 
 Initialize all fixed snapshot-slot arena owners in place.
 
@@ -12117,7 +12153,7 @@ Initialize all fixed snapshot-slot arena owners in place.
 view_snapshot_span_is_valid :: proc(offset, count, total: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L219)
 
 Validate one nonnegative offset/count pair without overflowing its upper bound.
 
@@ -12129,7 +12165,7 @@ Validate one nonnegative offset/count pair without overflowing its upper bound.
 view_snapshot_stale_publication_defers_arena_reset :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L707)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L707)
 
 Verify stale published storage becomes reusable without resetting while displayed.
 
@@ -12141,7 +12177,7 @@ Verify stale published storage becomes reusable without resetting while displaye
 view_snapshot_subspan_is_valid :: proc(owner_start, owner_count, child_start, child_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L406)
 
 Require one child range to be fully contained by its owner range.
 
@@ -12153,7 +12189,7 @@ Require one child range to be fully contained by its owner range.
 view_snapshot_supersession_defers_arena_reset :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L655)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L655)
 
 Verify superseded completion storage remains intact until its next free reuse.
 
@@ -12165,7 +12201,7 @@ Verify superseded completion storage remains intact until its next free reuse.
 view_snapshot_text_payload_is_valid :: proc(builder: ^storage.Bounded_Byte_Builder, payload: []u8, max_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_validation.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_validation.odin#L107)
 
 Require one published byte slice to be the populated prefix of its sealed builder.
 
@@ -12177,7 +12213,7 @@ Require one published byte slice to be the populated prefix of its sealed builde
 view_snapshot_text_transfer_enforces_capacity_and_sealing :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/view_snapshot_arena_test.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/view_snapshot_arena_test.odin#L80)
 
 Verify text transfer truncates fallback, admits exact semantic capacity, and seals.
 
@@ -12189,7 +12225,7 @@ Verify text transfer truncates fallback, admits exact semantic capacity, and sea
 wait_animation_lifecycle_completion :: proc(service: ^Julia_Runtime_Service, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L602)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L602)
 
 Route egress until the correlated lifecycle transaction completes.
 
@@ -12201,7 +12237,7 @@ Route egress until the correlated lifecycle transaction completes.
 wait_runtime_shutdown_completion :: proc(service: ^Julia_Runtime_Service, request_id: u64, started_at: time.Tick, timeout_seconds: f64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/requests.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/requests.odin#L153)
 
 Route egress until the exact typed shutdown completion arrives or time expires.
 
@@ -12215,7 +12251,7 @@ Route egress until the exact typed shutdown completion arrives or time expires.
 Animation_Content_Invocation :: struct {animation_identity: uuid.Identifier, runtime_generation: u64, animation_generation: u64, operation: bridgemodel.Animation_Operation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/content_specification.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/content_specification.odin#L12)
 
 Exact callback identity supplied by the host; padding matches the Julia isbits ABI.
 
@@ -12227,7 +12263,7 @@ Exact callback identity supplied by the host; padding matches the Julia isbits A
 Animation_Egress_Route_Result :: struct {event: Julia_Event, accepted: bool, handled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L188)
 
 Result of attempting to route one checked animation completion envelope.
 
@@ -12239,7 +12275,7 @@ Result of attempting to route one checked animation completion envelope.
 Animation_Implementation_Path_Metadata :: struct {byte_count: i32, node_kind: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L27)
 
 Return the copied path length and native catalogue node kind.
 
@@ -12251,7 +12287,7 @@ Return the copied path length and native catalogue node kind.
 Animation_Value_Abi_Identity :: struct {key: u64, schema_low: u64, schema_high: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/abi-animations.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/abi-animations.odin#L20)
 
 Carry one animation key and deterministic schema identity across the C ABI.
 
@@ -12263,7 +12299,7 @@ Carry one animation key and deterministic schema identity across the C ABI.
 Builder_Circle_Enqueue_Result :: struct {circle: buildermodel.Circle_Identity, command: buildermodel.Command_Identity, circle_geometry: buildermodel.Circle_Geometry, status: Builder_Status}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L64)
 
 Return the resolved geometry and admission outcome for one circle construction.
 
@@ -12275,7 +12311,7 @@ Return the resolved geometry and admission outcome for one circle construction.
 Builder_Circle_Move_Enqueue_Result :: struct {command: buildermodel.Command_Identity, circle_geometry: buildermodel.Circle_Geometry, status: Builder_Status}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L80)
 
 Return the complete admitted circle geometry and its FIFO command identity.
 
@@ -12287,7 +12323,7 @@ Return the complete admitted circle geometry and its FIFO command identity.
 Builder_Line_Enqueue_Result :: struct {line: buildermodel.Line_Identity, command: buildermodel.Command_Identity, status: Builder_Status}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L57)
 
 Return the logical line, construction command, and admission outcome together.
 
@@ -12299,7 +12335,7 @@ Return the logical line, construction command, and admission outcome together.
 Builder_Line_Move_Enqueue_Result :: struct {command: buildermodel.Command_Identity, first_position: geometry.Vector3, second_position: geometry.Vector3, status: Builder_Status}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L72)
 
 Return the resolved geometry and admission outcome for one line move.
 
@@ -12311,7 +12347,7 @@ Return the resolved geometry and admission outcome for one line move.
 Builder_Point_Enqueue_Result :: struct {point: buildermodel.Point_Identity, command: buildermodel.Command_Identity, status: Builder_Status}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/builder_scheduler.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/builder_scheduler.odin#L50)
 
 Return the logical point, construction command, and admission outcome together.
 
@@ -12323,7 +12359,7 @@ Return the logical point, construction command, and admission outcome together.
 Julia_Animation_Lifecycle_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, roots: [3]^julialib.jl_value_t}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L111)
 
 Three-root Julia GC frame used for one actor-owned animation lifecycle call.
 
@@ -12335,7 +12371,7 @@ Three-root Julia GC frame used for one actor-owned animation lifecycle call.
 Julia_Animation_Tick_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, roots: [3]^julialib.jl_value_t}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L104)
 
 Three-root Julia GC frame used for one actor-owned animation tick.
 
@@ -12347,7 +12383,7 @@ Three-root Julia GC frame used for one actor-owned animation tick.
 Julia_Egress_Batch_Result :: struct {count: int, event: Julia_Event, matched: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L195)
 
 Completion retained by value while the accepted egress batch is exhausted.
 
@@ -12359,7 +12395,7 @@ Completion retained by value while the accepted egress batch is exhausted.
 Julia_Runtime_Diagnostics :: struct {lifecycle: Julia_Lifecycle_State, active_request_id: u64, active_request_kind: Julia_Request_Kind, failed_request_count: u64, last_failed_request_id: u64, last_failed_request_kind: Julia_Request_Kind, request_saturation_count: u64, reload_state: Julia_Reload_State, runtime_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L270)
 
 Display-safe service diagnostics contain copied scalar state only. They never expose
 worker-owned Julia handles or require a Julia call to inspect service health.
@@ -12372,7 +12408,7 @@ worker-owned Julia handles or require a Julia call to inspect service health.
 Julia_Runtime_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, root: rawptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L83)
 
 One-root Julia GC frame installed for the complete initialized worker lifetime.
 
@@ -12384,7 +12420,7 @@ One-root Julia GC frame installed for the complete initialized worker lifetime.
 Julia_Runtime_Host :: struct {runtime: ^julialib.jl_value_t, native_state: ^core.Euclid_General_State, terminal_startup_banner: ^julialib.jl_value_t, terminal_start_session: ^julialib.jl_value_t, terminal_close_session: ^julialib.jl_value_t, terminal_ingest_evaluation: ^julialib.jl_value_t, active_operation_outcome_ingest: ^julialib.jl_value_t, active_operation_outcome_type: ^julialib.jl_value_t, active_operation_progress_ingest: ^julialib.jl_value_t, active_operation_progress_type: ^julialib.jl_value_t, terminal_ingest_interactive_input: ^julialib.jl_value_t, terminal_ingest_geometry: ^julialib.jl_value_t, terminal_ingest_capabilities: ^julialib.jl_value_t, terminal_ingest_completion_preview: ^julialib.jl_value_t, terminal_ingest_completion_candidates: ^julialib.jl_value_t, terminal_pump: ^julialib.jl_value_t, idle_wait: time.Duration, terminal_shutdown: ^julialib.jl_value_t, terminal_take_evaluation: ^julialib.jl_value_t, terminal_take_completion: ^julialib.jl_value_t, terminal_ingest_highlight: ^julialib.jl_value_t, terminal_take_highlight: ^julialib.jl_value_t, terminal_highlight_identity_type: ^julialib.jl_value_t, terminal_take_session_lifecycle: ^julialib.jl_value_t, terminal_ingest_tick_configuration: ^julialib.jl_value_t, terminal_ingest_tick_pulse: ^julialib.jl_value_t, terminal_take_tick_stream: ^julialib.jl_value_t, animation_tick: ^julialib.jl_value_t, animation_tick_payload_type: ^julialib.jl_value_t, animation_lifecycle: ^julialib.jl_value_t, animation_lifecycle_acknowledge_reset: ^julialib.jl_value_t, animation_lifecycle_payload_type: ^julialib.jl_value_t, terminal_request_id: protocol.Request_Id, terminal_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L45)
 
 Stack-local Julia host handle retained by the worker's persistent GC frame.
 
@@ -12396,7 +12432,7 @@ Stack-local Julia host handle retained by the worker's persistent GC frame.
 Julia_Terminal_Command_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, command: ^julialib.jl_value_t}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L97)
 
 One-root Julia GC frame retaining a primitive host command during field boxing.
 
@@ -12408,7 +12444,7 @@ One-root Julia GC frame retaining a primitive host command during field boxing.
 Julia_Terminal_Lifecycle_Command :: struct {kind: i32, generation: u64, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L283)
 
 Decoded scalar fields from one Julia-owned Terminal lifecycle command.
 
@@ -12420,7 +12456,7 @@ Decoded scalar fields from one Julia-owned Terminal lifecycle command.
 Julia_Terminal_Request_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, roots: [7]^julialib.jl_value_t}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L90)
 
 Seven-root Julia GC frame used while constructing one Terminal ingress call.
 
@@ -12432,7 +12468,7 @@ Seven-root Julia GC frame used while constructing one Terminal ingress call.
 Julia_Worker_Request_Result :: struct {event: Julia_Event, shutting_down: bool, accepted: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L142)
 
 Result of processing one serialized Julia worker request.
 
@@ -12444,7 +12480,7 @@ Result of processing one serialized Julia worker request.
 Mailbox_Test_Collector :: struct {requests: [64]protocol.Request_Id, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/mailbox_protocol_test.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/mailbox_protocol_test.odin#L18)
 
 Record dispatched values rather than retaining any mailbox envelope or nested pointers.
 
@@ -12456,7 +12492,7 @@ Record dispatched values rather than retaining any mailbox envelope or nested po
 Native_Animation_Lifecycle_Payload :: struct {request_id: u64, runtime_generation: u64, animation_generation: u64, operation: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L132)
 
 Mirror Julia's primitive-only NativeAnimationLifecyclePayload isbits layout.
 
@@ -12468,7 +12504,7 @@ Mirror Julia's primitive-only NativeAnimationLifecyclePayload isbits layout.
 Native_Animation_Tick_Payload :: struct {request_id: u64, runtime_generation: u64, animation_generation: u64, sequence: u64, slot_index: i32, reservation_generation: u64, dt: f32, operation: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L118)
 
 Mirror Julia's primitive-only NativeAnimationTickPayload isbits layout.
 
@@ -12480,7 +12516,7 @@ Mirror Julia's primitive-only NativeAnimationTickPayload isbits layout.
 Presentation_Snapshot_Body :: struct {source: string, document: ^dyncore.Dynview_Document}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L258)
 
 One independently interpreted body in a native reading composition.
 
@@ -12492,6 +12528,6 @@ One independently interpreted body in a native reading composition.
 Presentation_Snapshot_Request :: struct {content: bridgemodel.View_Content_Ready, source: string, mode: presentation_source.Presentation_Source_Mode, document: ^dyncore.Dynview_Document, bodies: []Presentation_Snapshot_Body}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/host/runtime_service.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/host/runtime_service.odin#L249)
 
 Presentation_Snapshot_Request groups one current canonical materialization request.

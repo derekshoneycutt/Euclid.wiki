@@ -2,20 +2,20 @@
 
 # Odin Package `native_accessibility`
 
-Source: [`src/view/native/accessibility`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility)
+Source: [`src/view/native/accessibility`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility)
 
 ## Source Files
 
-- [`src/view/native/accessibility/accesskit_translation.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin)
-- [`src/view/native/accessibility/action_adapter.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin)
-- [`src/view/native/accessibility/macos_adapter_core.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_core.odin)
-- [`src/view/native/accessibility/macos_adapter_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin)
-- [`src/view/native/accessibility/owner.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin)
-- [`src/view/native/accessibility/publication_owner_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/publication_owner_test.odin)
-- [`src/view/native/accessibility/unix_adapter.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin)
-- [`src/view/native/accessibility/unix_adapter_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin)
-- [`src/view/native/accessibility/windows_adapter_core.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_core.odin)
-- [`src/view/native/accessibility/windows_adapter_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin)
+- [`src/view/native/accessibility/accesskit_translation.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin)
+- [`src/view/native/accessibility/action_adapter.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin)
+- [`src/view/native/accessibility/macos_adapter_core.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_core.odin)
+- [`src/view/native/accessibility/macos_adapter_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin)
+- [`src/view/native/accessibility/owner.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin)
+- [`src/view/native/accessibility/publication_owner_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/publication_owner_test.odin)
+- [`src/view/native/accessibility/unix_adapter.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin)
+- [`src/view/native/accessibility/unix_adapter_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin)
+- [`src/view/native/accessibility/windows_adapter_core.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_core.odin)
+- [`src/view/native/accessibility/windows_adapter_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin)
 
 ## Enums
 
@@ -27,7 +27,7 @@ Source: [`src/view/native/accessibility`](https://github.com/derekshoneycutt/Euc
 Adapter_Action_Kind :: enum u8 {Focus, Activate, Toggle, Increment, Decrement, Set_Value, Replace_Selected_Text, Replace_Text, Set_Text_Selection, Select, Expand, Collapse, Scroll, Set_Scroll_Value, Show_Context_Menu}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L60)
 
 Adapter_Action_Kind identifies one validated native action for the display owner.
 
@@ -39,7 +39,7 @@ Adapter_Action_Kind identifies one validated native action for the display owner
 Adapter_Action_Status :: enum u8 {Ok, Empty, Closing, Unknown_Target, Stale_Generation, Removed_Target, Unsupported_Action, Disabled_Target, Invalid_Value}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L79)
 
 Adapter_Action_Status identifies one display-thread drain or rejection outcome.
 
@@ -51,7 +51,7 @@ Adapter_Action_Status identifies one display-thread drain or rejection outcome.
 Adapter_Create_Failure :: enum u8 {None, After_Publication}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L10)
 
 Adapter_Create_Failure selects one test-only owner construction boundary.
 
@@ -63,7 +63,7 @@ Adapter_Create_Failure selects one test-only owner construction boundary.
 Adapter_Diagnostic_Event :: enum u8 {Activation, Rejected_Callback, Action, Deactivation, Update, Destroy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L50)
 
 Adapter_Diagnostic_Event identifies one bounded native lifecycle observation.
 
@@ -75,7 +75,7 @@ Adapter_Diagnostic_Event identifies one bounded native lifecycle observation.
 Macos_Failure_Stage :: enum u8 {None, Cocoa_Property_Lookup, Window_Class_Discovery, Focus_Forwarder_Installation, Adapter_Creation, Update, Focus_Update, Queued_Event_Raise, Teardown}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L16)
 
 Macos_Failure_Stage identifies one future Cocoa adapter failure boundary.
 
@@ -87,7 +87,7 @@ Macos_Failure_Stage identifies one future Cocoa adapter failure boundary.
 Windows_Failure_Stage :: enum u8 {None, Initial_Publication, Hwnd_Property_Lookup, Adapter_Creation, Update, Queued_Event_Raise, Teardown}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L34)
 
 Windows_Failure_Stage identifies one HWND adapter failure boundary.
 
@@ -101,7 +101,7 @@ Windows_Failure_Stage identifies one HWND adapter failure boundary.
 accesskit_action_callback :: proc(request: ^accesskit.Action_Request, user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L931)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L931)
 
 accesskit_action_callback copies ingress and frees upstream ownership once.
 
@@ -113,7 +113,7 @@ accesskit_action_callback copies ingress and frees upstream ownership once.
 accesskit_action_supported :: proc(action: accesskit.Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L798)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L798)
 
 accesskit_action_supported admits only actions translated by the shared adapter.
 
@@ -125,7 +125,7 @@ accesskit_action_supported admits only actions translated by the shared adapter.
 accesskit_activation_callback :: proc(user_data: rawptr) -> ^accesskit.Tree_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L772)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L772)
 
 accesskit_activation_callback transfers one protected tree to AccessKit.
 
@@ -137,7 +137,7 @@ accesskit_activation_callback transfers one protected tree to AccessKit.
 accesskit_child_tree_update :: proc(publication: ^portable.Static_Publication) -> ^accesskit.Tree_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L88)
 
 accesskit_child_tree_update builds one complete rooted child update.
 
@@ -149,7 +149,7 @@ accesskit_child_tree_update builds one complete rooted child update.
 accesskit_configure_basic_actions :: proc(node: ^accesskit.Node, actions: portable.Publication_Action_Set) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L181)
 
 accesskit_configure_basic_actions advertises ordinary owner actions.
 
@@ -161,7 +161,7 @@ accesskit_configure_basic_actions advertises ordinary owner actions.
 accesskit_configure_child :: proc(child: ^accesskit.Node, publication: ^portable.Static_Publication) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L18)
 
 accesskit_configure_child copies the complete portable child record.
 
@@ -173,7 +173,7 @@ accesskit_configure_child copies the complete portable child record.
 accesskit_configure_control :: proc(node: ^accesskit.Node, publication: ^portable.Control_Tree_Publication, control: portable.Control_Publication) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L363)
 
 accesskit_configure_control copies one complete portable record into AccessKit.
 
@@ -185,7 +185,7 @@ accesskit_configure_control copies one complete portable record into AccessKit.
 accesskit_configure_control_actions :: proc(node: ^accesskit.Node, actions: portable.Publication_Action_Set) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L230)
 
 accesskit_configure_control_actions advertises owner-supported native actions.
 
@@ -197,7 +197,7 @@ accesskit_configure_control_actions advertises owner-supported native actions.
 accesskit_configure_control_hierarchy :: proc(node: ^accesskit.Node, publication: ^portable.Control_Tree_Publication, control: portable.Control_Publication) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L387)
 
 accesskit_configure_control_hierarchy publishes children and active descendant.
 
@@ -209,7 +209,7 @@ accesskit_configure_control_hierarchy publishes children and active descendant.
 accesskit_configure_control_range :: proc(node: ^accesskit.Node, control: portable.Control_Publication) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L269)
 
 accesskit_configure_control_range publishes one complete finite numeric range.
 
@@ -221,7 +221,7 @@ accesskit_configure_control_range publishes one complete finite numeric range.
 accesskit_configure_control_set_facts :: proc(node: ^accesskit.Node, control: portable.Control_Publication) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L292)
 
 accesskit_configure_control_set_facts publishes TreeItem structural position.
 
@@ -233,7 +233,7 @@ accesskit_configure_control_set_facts publishes TreeItem structural position.
 accesskit_configure_control_state :: proc(node: ^accesskit.Node, control: portable.Control_Publication) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L237)
 
 accesskit_configure_control_state publishes role-specific control state.
 
@@ -245,7 +245,7 @@ accesskit_configure_control_state publishes role-specific control state.
 accesskit_configure_control_text :: proc(node: ^accesskit.Node, publication: ^portable.Control_Tree_Publication, control: portable.Control_Publication) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L323)
 
 accesskit_configure_control_text publishes copied editable text and selection.
 
@@ -257,7 +257,7 @@ accesskit_configure_control_text publishes copied editable text and selection.
 accesskit_configure_extended_actions :: proc(node: ^accesskit.Node, actions: portable.Publication_Action_Set) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L205)
 
 accesskit_configure_extended_actions advertises text and composite actions.
 
@@ -269,7 +269,7 @@ accesskit_configure_extended_actions advertises text and composite actions.
 accesskit_control_push_nodes :: proc(update: ^accesskit.Tree_Update, publication: ^portable.Control_Tree_Publication) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L441)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L443)
 
 accesskit_control_push_nodes transfers every complete child into one update.
 
@@ -281,7 +281,7 @@ accesskit_control_push_nodes transfers every complete child into one update.
 accesskit_control_role :: proc(role: portable.Publication_Role) -> accesskit.Role {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L161)
 
 accesskit_control_role maps one portable control role to AccessKit.
 
@@ -293,7 +293,7 @@ accesskit_control_role maps one portable control role to AccessKit.
 accesskit_control_root_update :: proc(publication: ^portable.Control_Tree_Publication, child_ids: []u64, child_count: int, focus_id: accesskit.Node_Id) -> ^accesskit.Tree_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L407)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L409)
 
 accesskit_control_root_update creates and transfers one complete synthetic root.
 
@@ -305,7 +305,7 @@ accesskit_control_root_update creates and transfers one complete synthetic root.
 accesskit_control_selection_id :: proc(publication: ^portable.Control_Tree_Publication, control: portable.Control_Publication) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L310)
 
 Resolve the text-run node used as the selection anchor for one search input.
 
@@ -317,7 +317,7 @@ Resolve the text-run node used as the selection anchor for one search input.
 accesskit_control_tree_update :: proc(publication: ^portable.Control_Tree_Publication) -> ^accesskit.Tree_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L460)
 
 accesskit_control_tree_update builds one complete rooted control update.
 
@@ -329,7 +329,7 @@ accesskit_control_tree_update builds one complete rooted control update.
 accesskit_copy_action_payload :: proc(request: ^accesskit.Action_Request, publication: ^portable.Control_Tree_Publication, copied: ^portable.Queued_Action) -> portable.Action_Queue_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L864)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L864)
 
 accesskit_copy_action_payload copies one optional native action payload.
 
@@ -341,7 +341,7 @@ accesskit_copy_action_payload copies one optional native action payload.
 accesskit_copy_action_request :: proc(owner: ^Adapter, request: ^accesskit.Action_Request) -> portable.Action_Queue_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L894)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L894)
 
 accesskit_copy_action_request copies one request into bounded owner storage.
 
@@ -353,7 +353,7 @@ accesskit_copy_action_request copies one request into bounded owner storage.
 accesskit_copy_selection_value :: proc(request: ^accesskit.Action_Request, publication: ^portable.Control_Tree_Publication, copied: ^portable.Queued_Action) -> portable.Action_Queue_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L843)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L843)
 
 accesskit_copy_selection_value validates and copies one TextRun selection.
 
@@ -365,7 +365,7 @@ accesskit_copy_selection_value validates and copies one TextRun selection.
 accesskit_copy_text_value :: proc(request: ^accesskit.Action_Request, copied: ^portable.Queued_Action) -> portable.Action_Queue_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L810)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L810)
 
 accesskit_copy_text_value copies one native string into bounded owner storage.
 
@@ -377,7 +377,7 @@ accesskit_copy_text_value copies one native string into bounded owner storage.
 accesskit_deactivation_callback :: proc(user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L944)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L944)
 
 accesskit_deactivation_callback records that native clients no longer need updates.
 
@@ -389,7 +389,7 @@ accesskit_deactivation_callback records that native clients no longer need updat
 accesskit_ordinary_control_role :: proc(role: portable.Publication_Role) -> (: accesskit.Role, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L133)
 
 accesskit_ordinary_control_role maps ordinary controls to AccessKit.
 
@@ -401,7 +401,7 @@ accesskit_ordinary_control_role maps ordinary controls to AccessKit.
 accesskit_physical_bounds :: proc(bounds: portable.Bounds, scale: f64) -> accesskit.Rect {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L7)
 
 accesskit_physical_bounds converts logical UI coordinates to physical pixels.
 
@@ -413,7 +413,7 @@ accesskit_physical_bounds converts logical UI coordinates to physical pixels.
 accesskit_root_tree_update :: proc(publication: ^portable.Static_Publication) -> ^accesskit.Tree_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L69)
 
 accesskit_root_tree_update builds a complete root-only update after removal.
 
@@ -425,7 +425,7 @@ accesskit_root_tree_update builds a complete root-only update after removal.
 accesskit_static_nodes :: proc(publication: ^portable.Static_Publication) -> (: ^accesskit.Node, : ^accesskit.Node) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L43)
 
 accesskit_static_nodes creates the complete root and child records.
 
@@ -437,7 +437,7 @@ accesskit_static_nodes creates the complete root and child records.
 accesskit_text_run_target :: proc(publication: ^portable.Control_Tree_Publication, owner_id: u64) -> accesskit.Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L831)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L831)
 
 accesskit_text_run_target resolves the position node for one editable owner.
 
@@ -449,7 +449,7 @@ accesskit_text_run_target resolves the position node for one editable owner.
 accesskit_tree_update :: proc(publication: ^portable.Static_Publication) -> ^accesskit.Tree_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/accesskit_translation.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/accesskit_translation.odin#L121)
 
 accesskit_tree_update translates one validated static publication.
 
@@ -461,7 +461,7 @@ accesskit_tree_update translates one validated static publication.
 adapter_close_admission :: proc(owner: ^Adapter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L950)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L950)
 
 adapter_close_admission rejects callbacks before native teardown begins.
 
@@ -473,7 +473,7 @@ adapter_close_admission rejects callbacks before native teardown begins.
 adapter_commit_controls :: proc(owner: ^Adapter, input: Adapter_Tree_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L381)
 
 Admit mappings and a complete publication before retiring any predecessor IDs.
 
@@ -485,7 +485,7 @@ Admit mappings and a complete publication before retiring any predecessor IDs.
 adapter_control_by_native_id :: proc(publication: ^portable.Control_Tree_Publication, native_id: u64) -> ^portable.Control_Publication {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L531)
 
 adapter_control_by_native_id finds one current complete publication record.
 
@@ -497,7 +497,7 @@ adapter_control_by_native_id finds one current complete publication record.
 adapter_controls_unchanged :: proc(owner: ^Adapter, input: Adapter_Tree_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L308)
 
 adapter_controls_unchanged resolves existing identities before logical reuse.
 
@@ -509,7 +509,7 @@ adapter_controls_unchanged resolves existing identities before logical reuse.
 adapter_diagnostics_snapshot :: proc(owner: ^Adapter) -> Adapter_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L248)
 
 adapter_diagnostics_snapshot returns one synchronized lifecycle observation.
 
@@ -521,7 +521,7 @@ adapter_diagnostics_snapshot returns one synchronized lifecycle observation.
 adapter_drain_action :: proc(owner: ^Adapter, destination: ^Adapter_Action) -> Adapter_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L744)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L744)
 
 adapter_drain_action validates one copied request against current publication.
 
@@ -533,7 +533,7 @@ adapter_drain_action validates one copied request against current publication.
 adapter_drain_memory :: proc(owner: ^Adapter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L969)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L969)
 
 adapter_drain_memory releases the native domain only after every lease has drained.
 
@@ -545,7 +545,7 @@ adapter_drain_memory releases the native domain only after every lease has drain
 adapter_finish_destroy :: proc(owner: ^Adapter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L963)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L963)
 
 adapter_finish_destroy joins callback leases before destroying native session memory.
 
@@ -557,7 +557,7 @@ adapter_finish_destroy joins callback leases before destroying native session me
 adapter_index_input :: proc(owner: ^Adapter, input: ^Adapter_Tree_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L335)
 
 adapter_index_input rejects duplicate identities before changing active mappings.
 
@@ -569,7 +569,7 @@ adapter_index_input rejects duplicate identities before changing active mappings
 adapter_initialize_static :: proc(owner: ^Adapter, width, height: f64, focused: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L473)
 
 adapter_initialize_static owns the initial synthetic publication.
 
@@ -581,7 +581,7 @@ adapter_initialize_static owns the initial synthetic publication.
 adapter_input_index :: proc(input: Adapter_Tree_Input, identity: portable.Qualified_Identity) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L118)
 
 adapter_input_index finds one semantic identity in staged input.
 
@@ -593,7 +593,7 @@ adapter_input_index finds one semantic identity in staged input.
 adapter_macos_failures_snapshot :: proc(owner: ^Adapter) -> Macos_Failure_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L191)
 
 adapter_macos_failures_snapshot returns one synchronized failure observation.
 
@@ -605,7 +605,7 @@ adapter_macos_failures_snapshot returns one synchronized failure observation.
 adapter_map_click_action :: proc(control: ^portable.Control_Publication, destination: ^Adapter_Action) -> Adapter_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L608)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L608)
 
 adapter_map_click_action toggles branches and selects leaf TreeItems.
 
@@ -617,7 +617,7 @@ adapter_map_click_action toggles branches and selects leaf TreeItems.
 adapter_map_control_action :: proc(control: ^portable.Control_Publication, request: portable.Queued_Action, destination: ^Adapter_Action) -> Adapter_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L693)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L693)
 
 adapter_map_control_action maps one supported native action to its owner command.
 
@@ -629,7 +629,7 @@ adapter_map_control_action maps one supported native action to its owner command
 adapter_prepare_memory :: proc(owner: ^Adapter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L49)
 
 adapter_prepare_memory initializes the independently retired native session domain.
 
@@ -641,7 +641,7 @@ adapter_prepare_memory initializes the independently retired native session doma
 adapter_prepare_staging :: proc(owner: ^Adapter, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L82)
 
 adapter_prepare_staging replaces display-only scratch without retaining frame data.
 
@@ -653,7 +653,7 @@ adapter_prepare_staging replaces display-only scratch without retaining frame da
 adapter_projection_release :: proc(owner: ^Adapter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L39)
 
 adapter_projection_release drops borrowed semantic text before the next snapshot reset.
 
@@ -665,7 +665,7 @@ adapter_projection_release drops borrowed semantic text before the next snapshot
 adapter_projection_workspace :: proc(owner: ^Adapter, count: int) -> (: []Adapter_Control_Input, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L20)
 
 adapter_projection_workspace lends reusable native-owner storage for one display copy.
 
@@ -677,7 +677,7 @@ adapter_projection_workspace lends reusable native-owner storage for one display
 adapter_publish_button :: proc(owner: ^Adapter, input: portable.Button_Publication_Input, identity: portable.Qualified_Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L452)
 
 adapter_publish_button owns static publication and native identity lifetime.
 
@@ -689,7 +689,7 @@ adapter_publish_button owns static publication and native identity lifetime.
 adapter_publish_controls :: proc(owner: ^Adapter, input: Adapter_Tree_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L360)
 
 adapter_publish_controls owns one complete portable control publication.
 
@@ -701,7 +701,7 @@ adapter_publish_controls owns one complete portable control publication.
 adapter_publish_present_button :: proc(owner: ^Adapter, input: portable.Button_Publication_Input, identity: portable.Qualified_Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L414)
 
 adapter_publish_present_button publishes one present button with stable identity.
 
@@ -713,7 +713,7 @@ adapter_publish_present_button publishes one present button with stable identity
 adapter_publish_removed_button :: proc(owner: ^Adapter, input: portable.Button_Publication_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L437)
 
 adapter_publish_removed_button retires the prior child after root publication.
 
@@ -725,7 +725,7 @@ adapter_publish_removed_button retires the prior child after root publication.
 adapter_record_action_rejection :: proc(owner: ^Adapter, status: Adapter_Action_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L167)
 
 adapter_record_action_rejection retains one typed display-thread rejection.
 
@@ -737,7 +737,7 @@ adapter_record_action_rejection retains one typed display-thread rejection.
 adapter_record_control_tree_construction :: proc(owner: ^Adapter, controls: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L259)
 
 Count successful AccessKit construction separately from reusable TLSF publication storage.
 
@@ -749,7 +749,7 @@ Count successful AccessKit construction separately from reusable TLSF publicatio
 adapter_record_diagnostic :: proc(owner: ^Adapter, event: Adapter_Diagnostic_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L224)
 
 adapter_record_diagnostic increments one bounded content-free lifecycle counter.
 
@@ -761,7 +761,7 @@ adapter_record_diagnostic increments one bounded content-free lifecycle counter.
 adapter_record_macos_failure :: proc(owner: ^Adapter, stage: Macos_Failure_Stage) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L179)
 
 adapter_record_macos_failure retains one content-free Cocoa failure stage.
 
@@ -773,7 +773,7 @@ adapter_record_macos_failure retains one content-free Cocoa failure stage.
 adapter_record_windows_failure :: proc(owner: ^Adapter, stage: Windows_Failure_Stage) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L201)
 
 adapter_record_windows_failure retains one content-free HWND failure stage.
 
@@ -785,7 +785,7 @@ adapter_record_windows_failure retains one content-free HWND failure stage.
 adapter_resolve_control_ids :: proc(owner: ^Adapter, input: Adapter_Tree_Input, native_ids: []u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L223)
 
 adapter_resolve_control_ids assigns monotonic IDs to staged identities.
 
@@ -797,7 +797,7 @@ adapter_resolve_control_ids assigns monotonic IDs to staged identities.
 adapter_resolve_relation :: proc(input: Adapter_Tree_Input, native_ids: []u64, identity: portable.Qualified_Identity) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L208)
 
 adapter_resolve_relation maps one optional semantic identity to a native ID.
 
@@ -809,7 +809,7 @@ adapter_resolve_relation maps one optional semantic identity to a native ID.
 adapter_retire_absent_controls :: proc(owner: ^Adapter, controls: []portable.Control_Publication_Input) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L291)
 
 adapter_retire_absent_controls retires IDs missing from the new tree.
 
@@ -821,7 +821,7 @@ adapter_retire_absent_controls retires IDs missing from the new tree.
 adapter_rollback_mappings :: proc(owner: ^Adapter, first_new_id: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L351)
 
 adapter_rollback_mappings retires unpublished new IDs without reusing numbers.
 
@@ -833,7 +833,7 @@ adapter_rollback_mappings retires unpublished new IDs without reusing numbers.
 adapter_simple_action_mapping :: proc(action: accesskit.Action) -> Adapter_Action_Mapping {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L628)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L628)
 
 adapter_simple_action_mapping maps one payload-free native action.
 
@@ -845,7 +845,7 @@ adapter_simple_action_mapping maps one payload-free native action.
 adapter_stage_control :: proc(input: Adapter_Tree_Input, native_ids: []u64, source: Adapter_Control_Input, index: int, destination: ^portable.Control_Publication_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L243)
 
 adapter_stage_control resolves one record's hierarchy relations.
 
@@ -857,7 +857,7 @@ adapter_stage_control resolves one record's hierarchy relations.
 adapter_stage_controls :: proc(owner: ^Adapter, input: Adapter_Tree_Input, controls: []portable.Control_Publication_Input, count: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L266)
 
 adapter_stage_controls resolves native IDs into complete portable records.
 
@@ -869,7 +869,7 @@ adapter_stage_controls resolves native IDs into complete portable records.
 adapter_stage_identity_unique :: proc(input: Adapter_Tree_Input, source: Adapter_Control_Input, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L131)
 
 adapter_stage_identity_unique rejects one duplicate staged identity.
 
@@ -881,7 +881,7 @@ adapter_stage_identity_unique rejects one duplicate staged identity.
 adapter_stage_validation :: proc(input: Adapter_Tree_Input, controls: []portable.Control_Publication_Input, memory: ^storage.Tlsf_Owner) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L181)
 
 adapter_stage_validation validates relations without consuming registry IDs.
 
@@ -893,7 +893,7 @@ adapter_stage_validation validates relations without consuming registry IDs.
 adapter_stage_validation_control :: proc(input: Adapter_Tree_Input, source: Adapter_Control_Input, index: int, controls: []portable.Control_Publication_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L142)
 
 adapter_stage_validation_control resolves one temporary relation record.
 
@@ -905,7 +905,7 @@ adapter_stage_validation_control resolves one temporary relation record.
 adapter_validate_action :: proc(owner: ^Adapter, request: portable.Queued_Action, publication: portable.Static_Publication, destination: ^Adapter_Action) -> Adapter_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L493)
 
 adapter_validate_action resolves one current request into display-owned facts.
 
@@ -917,7 +917,7 @@ adapter_validate_action resolves one current request into display-owned facts.
 adapter_validate_control_action :: proc(owner: ^Adapter, request: portable.Queued_Action, publication: ^portable.Control_Tree_Publication, destination: ^Adapter_Action) -> Adapter_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L720)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L720)
 
 adapter_validate_control_action resolves one current ordinary-control request.
 
@@ -929,7 +929,7 @@ adapter_validate_control_action resolves one current ordinary-control request.
 adapter_validate_numeric_action :: proc(control: ^portable.Control_Publication, request: portable.Queued_Action, destination: ^Adapter_Action) -> Adapter_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L544)
 
 adapter_validate_numeric_action validates and copies one exact ranged value.
 
@@ -941,7 +941,7 @@ adapter_validate_numeric_action validates and copies one exact ranged value.
 adapter_validate_selection_action :: proc(control: ^portable.Control_Publication, request: portable.Queued_Action, destination: ^Adapter_Action) -> Adapter_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L593)
 
 adapter_validate_selection_action checks indices against current text.
 
@@ -953,7 +953,7 @@ adapter_validate_selection_action checks indices against current text.
 adapter_validate_text_action :: proc(control: ^portable.Control_Publication, request: portable.Queued_Action, destination: ^Adapter_Action) -> Adapter_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/action_adapter.odin#L569)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/action_adapter.odin#L569)
 
 adapter_validate_text_action copies one already-bounded UTF-8 replacement.
 
@@ -965,7 +965,7 @@ adapter_validate_text_action copies one already-bounded UTF-8 replacement.
 adapter_windows_failures_snapshot :: proc(owner: ^Adapter) -> Windows_Failure_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L213)
 
 adapter_windows_failures_snapshot returns one synchronized failure observation.
 
@@ -977,7 +977,7 @@ adapter_windows_failures_snapshot returns one synchronized failure observation.
 macos_adapter_admit_with_operations :: proc(owner: ^Adapter, window: rawptr, operations: Macos_Adapter_Operations, process_state: ^Adapter_Process_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_core.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_core.odin#L64)
 
 macos_adapter_admit_with_operations validates and creates one native adapter.
 
@@ -989,7 +989,7 @@ macos_adapter_admit_with_operations validates and creates one native adapter.
 macos_adapter_destroy_with_operations :: proc(owner: ^Adapter, operations: Macos_Adapter_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_core.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_core.odin#L141)
 
 macos_adapter_destroy_with_operations closes callbacks before native release.
 
@@ -1001,7 +1001,7 @@ macos_adapter_destroy_with_operations closes callbacks before native release.
 macos_adapter_lifecycle_owns_updates_focus_events_and_teardown :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L229)
 
 Verify sessions deduplicate class setup and own all native transfers.
 
@@ -1013,7 +1013,7 @@ Verify sessions deduplicate class setup and own all native transfers.
 macos_adapter_notify_control_update_with_operations :: proc(owner: ^Adapter, operations: Macos_Adapter_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_core.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_core.odin#L88)
 
 macos_adapter_notify_control_update_with_operations owns update event transfer.
 
@@ -1025,7 +1025,7 @@ macos_adapter_notify_control_update_with_operations owns update event transfer.
 macos_adapter_partial_admission_failures_are_typed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L184)
 
 Verify partial native admission failures close callbacks with typed stages.
 
@@ -1037,7 +1037,7 @@ Verify partial native admission failures close callbacks with typed stages.
 macos_adapter_publish_controls_with_operations :: proc(owner: ^Adapter, window: rawptr, input: Adapter_Tree_Input, operations: Macos_Adapter_Operations, process_state: ^Adapter_Process_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_core.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_core.odin#L106)
 
 macos_adapter_publish_controls_with_operations supports portable lifecycle tests.
 
@@ -1049,7 +1049,7 @@ macos_adapter_publish_controls_with_operations supports portable lifecycle tests
 macos_adapter_update_focus_with_operations :: proc(owner: ^Adapter, focused: bool, operations: Macos_Adapter_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_core.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_core.odin#L130)
 
 macos_adapter_update_focus_with_operations owns focus event transfer.
 
@@ -1061,7 +1061,7 @@ macos_adapter_update_focus_with_operations owns focus event transfer.
 macos_install_focus_forwarder :: proc(owner: ^Adapter, window: rawptr, operations: Macos_Adapter_Operations, process_state: ^Adapter_Process_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_core.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_core.odin#L29)
 
 macos_install_focus_forwarder installs irreversible class behavior once.
 
@@ -1073,7 +1073,7 @@ macos_install_focus_forwarder installs irreversible class behavior once.
 macos_raise_queued_events :: proc(operations: Macos_Adapter_Operations, events: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_core.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_core.odin#L20)
 
 macos_raise_queued_events consumes transferred native events exactly once.
 
@@ -1085,7 +1085,7 @@ macos_raise_queued_events consumes transferred native events exactly once.
 macos_test_content_view :: proc(user_data, _: rawptr) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L57)
 
 macos_test_content_view simulates native content-view admission.
 
@@ -1097,7 +1097,7 @@ macos_test_content_view simulates native content-view admission.
 macos_test_create :: proc(user_data, _: rawptr, _: ^Adapter) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L83)
 
 macos_test_create simulates native adapter construction.
 
@@ -1109,7 +1109,7 @@ macos_test_create simulates native adapter construction.
 macos_test_events :: proc(fixture: ^Macos_Test_Fixture) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L93)
 
 macos_test_events returns one opaque transferred event when enabled.
 
@@ -1121,7 +1121,7 @@ macos_test_events returns one opaque transferred event when enabled.
 macos_test_expect_event_delivery :: proc(t: ^testing.T, fixture: ^Macos_Test_Fixture, owner: ^Adapter, operations: Macos_Adapter_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L155)
 
 macos_test_expect_event_delivery checks update suppression and event ownership.
 
@@ -1133,7 +1133,7 @@ macos_test_expect_event_delivery checks update suppression and event ownership.
 macos_test_expect_teardown :: proc(t: ^testing.T, fixture: ^Macos_Test_Fixture, first, second: ^Adapter, operations: Macos_Adapter_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L172)
 
 macos_test_expect_teardown checks native release and callback closure.
 
@@ -1145,7 +1145,7 @@ macos_test_expect_teardown checks native release and callback closure.
 macos_test_free :: proc(user_data, _: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L118)
 
 macos_test_free records one simulated native adapter release.
 
@@ -1157,7 +1157,7 @@ macos_test_free records one simulated native adapter release.
 macos_test_install :: proc(user_data: rawptr, _: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L76)
 
 macos_test_install records one attempted irreversible class mutation.
 
@@ -1169,7 +1169,7 @@ macos_test_install records one attempted irreversible class mutation.
 macos_test_operations :: proc(fixture: ^Macos_Test_Fixture) -> Macos_Adapter_Operations {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L124)
 
 macos_test_operations binds deterministic lifecycle operations to one fixture.
 
@@ -1181,7 +1181,7 @@ macos_test_operations binds deterministic lifecycle operations to one fixture.
 macos_test_raise :: proc(user_data, _: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L112)
 
 macos_test_raise consumes one simulated transferred event object.
 
@@ -1193,7 +1193,7 @@ macos_test_raise consumes one simulated transferred event object.
 macos_test_tree_input :: proc(controls: []Adapter_Control_Input) -> Adapter_Tree_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L140)
 
 macos_test_tree_input returns one rooted representative animation button.
 
@@ -1205,7 +1205,7 @@ macos_test_tree_input returns one rooted representative animation button.
 macos_test_update :: proc(user_data, _: rawptr, _: ^Adapter) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L98)
 
 macos_test_update records one native tree update.
 
@@ -1217,7 +1217,7 @@ macos_test_update records one native tree update.
 macos_test_update_focus :: proc(user_data, _: rawptr, _: bool) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L105)
 
 macos_test_update_focus records one native host-focus update.
 
@@ -1229,7 +1229,7 @@ macos_test_update_focus records one native host-focus update.
 macos_test_window_class :: proc(user_data, _: rawptr) -> (: rawptr, : cstring) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/macos_adapter_test.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/macos_adapter_test.odin#L66)
 
 macos_test_window_class simulates runtime window-class discovery.
 
@@ -1241,7 +1241,7 @@ macos_test_window_class simulates runtime window-class discovery.
 native_publication_edit_batch :: proc(t: ^testing.T, owner: ^Adapter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/publication_owner_test.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/publication_owner_test.odin#L107)
 
 Publish alternating labels at fixed live identity and text demand.
 
@@ -1253,7 +1253,7 @@ Publish alternating labels at fixed live identity and text demand.
 native_publication_fill_large_tree :: proc(controls: []Adapter_Control_Input) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/publication_owner_test.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/publication_owner_test.odin#L49)
 
 Populate a large sibling set with an offscreen selected active descendant.
 
@@ -1265,7 +1265,7 @@ Populate a large sibling set with an offscreen selected active descendant.
 native_publication_mapping_churn_and_close_preserve_leases :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/publication_owner_test.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/publication_owner_test.odin#L206)
 
 Verify mapping slots recycle while stale native IDs never target replacement records.
 
@@ -1277,7 +1277,7 @@ Verify mapping slots recycle while stale native IDs never target replacement rec
 native_publication_rename_and_move_keep_mapping_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/publication_owner_test.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/publication_owner_test.odin#L129)
 
 Renaming and sibling movement retain native identity while updating published facts.
 
@@ -1289,7 +1289,7 @@ Renaming and sibling movement retain native identity while updating published fa
 native_publication_scales_and_reuses_unchanged_updates :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/publication_owner_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/publication_owner_test.odin#L10)
 
 Verify large native control trees preserve hierarchy and unchanged owner storage.
 
@@ -1301,7 +1301,7 @@ Verify large native control trees preserve hierarchy and unchanged owner storage
 native_publication_sibling_controls :: proc() -> [3]Adapter_Control_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/publication_owner_test.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/publication_owner_test.odin#L157)
 
 Describe two committed siblings under one Library root before local edits.
 
@@ -1313,7 +1313,7 @@ Describe two committed siblings under one Library root before local edits.
 native_publication_two_thousand_edits_reuse_live_pressure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/publication_owner_test.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/publication_owner_test.odin#L88)
 
 Two publication batches retain current IDs and reclaim all retired descriptor bytes.
 
@@ -1325,7 +1325,7 @@ Two publication batches retain current IDs and reclaim all retired descriptor by
 unix_action_drain_validates_publication_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L692)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L692)
 
 Verify stale requests reject and current clicks resolve the complete UI identity.
 
@@ -1337,7 +1337,7 @@ Verify stale requests reject and current clicks resolve the complete UI identity
 unix_action_request_copies_into_bounded_queue :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L652)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L652)
 
 Verify native requests copy target, kind, and observed publication generation.
 
@@ -1349,7 +1349,7 @@ Verify native requests copy target, kind, and observed publication generation.
 unix_activation_rejects_callback_after_close :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L789)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L789)
 
 Verify closing publication storage prevents a late activation callback.
 
@@ -1361,7 +1361,7 @@ Verify closing publication storage prevents a late activation callback.
 unix_adapter_create :: proc(owner: ^Adapter, width, height: f64, focused: bool, fail_at: Adapter_Create_Failure = .None) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L116)
 
 unix_adapter_create admits one static Linux tree without blocking startup.
 
@@ -1373,7 +1373,7 @@ unix_adapter_create admits one static Linux tree without blocking startup.
 unix_adapter_create_button :: proc(owner: ^Adapter, input: portable.Button_Publication_Input, identity: portable.Qualified_Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L72)
 
 unix_adapter_create_button wraps initial shared button publication.
 
@@ -1385,7 +1385,7 @@ unix_adapter_create_button wraps initial shared button publication.
 unix_adapter_destroy :: proc(owner: ^Adapter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L149)
 
 unix_adapter_destroy closes callbacks before freeing the native adapter.
 
@@ -1397,7 +1397,7 @@ unix_adapter_destroy closes callbacks before freeing the native adapter.
 unix_adapter_drain_action :: proc(owner: ^Adapter, destination: ^Adapter_Action) -> Adapter_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L110)
 
 unix_adapter_drain_action preserves the public Unix API.
 
@@ -1409,7 +1409,7 @@ unix_adapter_drain_action preserves the public Unix API.
 unix_adapter_new :: proc(owner: ^Adapter) -> ^accesskit.Unix_Adapter {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L9)
 
 unix_adapter_new creates one Linux adapter around shared callbacks.
 
@@ -1421,7 +1421,7 @@ unix_adapter_new creates one Linux adapter around shared callbacks.
 unix_adapter_notify_control_update :: proc(owner: ^Adapter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L33)
 
 unix_adapter_notify_control_update forwards one changed complete control tree.
 
@@ -1433,7 +1433,7 @@ unix_adapter_notify_control_update forwards one changed complete control tree.
 unix_adapter_notify_update :: proc(owner: ^Adapter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L17)
 
 unix_adapter_notify_update forwards one changed static publication if active.
 
@@ -1445,7 +1445,7 @@ unix_adapter_notify_update forwards one changed static publication if active.
 unix_adapter_publish_button :: proc(owner: ^Adapter, input: portable.Button_Publication_Input, identity: portable.Qualified_Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L90)
 
 unix_adapter_publish_button wraps shared publication with Unix updates.
 
@@ -1457,7 +1457,7 @@ unix_adapter_publish_button wraps shared publication with Unix updates.
 unix_adapter_publish_controls :: proc(owner: ^Adapter, input: Adapter_Tree_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L50)
 
 unix_adapter_publish_controls wraps shared publication with Unix lifecycle.
 
@@ -1469,7 +1469,7 @@ unix_adapter_publish_controls wraps shared publication with Unix lifecycle.
 unix_adapter_records_service_deactivation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L826)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L826)
 
 Verify service deactivation remains observable without touching publication state.
 
@@ -1481,7 +1481,7 @@ Verify service deactivation remains observable without touching publication stat
 unix_adapter_set_root_bounds :: proc(owner: ^Adapter, outer, inner: portable.Bounds) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter.odin#L138)
 
 unix_adapter_set_root_bounds forwards known X11 outer and inner rectangles.
 
@@ -1493,7 +1493,7 @@ unix_adapter_set_root_bounds forwards known X11 outer and inner rectangles.
 unix_adapter_unwinds_injected_construction_failure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L805)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L805)
 
 Verify injected partial construction unwinds callback-visible publication.
 
@@ -1505,7 +1505,7 @@ Verify injected partial construction unwinds callback-visible publication.
 unix_button_removal_retires_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L745)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L745)
 
 Verify removal retires the native ID and publishes a valid root-only tree.
 
@@ -1517,7 +1517,7 @@ Verify removal retires the native ID and publishes a valid root-only tree.
 unix_control_publication_reappearance_allocates_fresh_id :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L343)
 
 Verify removed controls retire IDs and reappearance allocates monotonically.
 
@@ -1529,7 +1529,7 @@ Verify removed controls retire IDs and reappearance allocates monotonically.
 unix_control_publication_resolves_tree_hierarchy :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L278)
 
 Verify adapter staging resolves semantic hierarchy through monotonic native IDs.
 
@@ -1541,7 +1541,7 @@ Verify adapter staging resolves semantic hierarchy through monotonic native IDs.
 unix_control_publication_routes_full_text :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L553)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L553)
 
 Verify AT-SPI string SetValue retains explicit whole-text replacement intent.
 
@@ -1553,7 +1553,7 @@ Verify AT-SPI string SetValue retains explicit whole-text replacement intent.
 unix_control_publication_routes_numeric_value :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L392)
 
 Verify copied native numeric values are range-validated before owner delivery.
 
@@ -1565,7 +1565,7 @@ Verify copied native numeric values are range-validated before owner delivery.
 unix_control_publication_routes_selected_text :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L524)
 
 Verify selected-text replacement retains one copied UTF-8 payload.
 
@@ -1577,7 +1577,7 @@ Verify selected-text replacement retains one copied UTF-8 payload.
 unix_control_publication_routes_text_selection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L583)
 
 Verify TextRun positions route character selection to the editable owner.
 
@@ -1589,7 +1589,7 @@ Verify TextRun positions route character selection to the editable owner.
 unix_control_publication_routes_toggle :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L236)
 
 Verify live controls route checkbox clicks into owner toggle actions.
 
@@ -1601,7 +1601,7 @@ Verify live controls route checkbox clicks into owner toggle actions.
 unix_control_publication_routes_tree_item_actions :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L621)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L621)
 
 Verify TreeItem clicks toggle branches, select leaves, and retain explicit actions.
 
@@ -1613,7 +1613,7 @@ Verify TreeItem clicks toggle branches, select leaves, and retain explicit actio
 unix_control_tree_update_builds_mixed_tree :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L34)
 
 Verify native translation accepts a complete mixed ordinary-control tree.
 
@@ -1625,7 +1625,7 @@ Verify native translation accepts a complete mixed ordinary-control tree.
 unix_control_tree_update_builds_search_tree_hierarchy :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L115)
 
 Verify native translation accepts nested Search and Tree records.
 
@@ -1637,7 +1637,7 @@ Verify native translation accepts nested Search and Tree records.
 unix_text_action_fixture :: proc(owner: ^Adapter) -> Unix_Text_Action_Fixture {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L458)
 
 unix_text_action_fixture publishes one editable owner with its TextRun child.
 
@@ -1649,7 +1649,7 @@ unix_text_action_fixture publishes one editable owner with its TextRun child.
 unix_toggle_test_controls :: proc(button_identity, checkbox_identity: portable.Qualified_Identity) -> [2]Adapter_Control_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L195)
 
 unix_toggle_test_controls returns one button and checkbox fixture pair.
 
@@ -1661,7 +1661,7 @@ unix_toggle_test_controls returns one button and checkbox fixture pair.
 unix_tree_update_builds_complete_static_tree :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/unix_adapter_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/unix_adapter_test.odin#L20)
 
 Verify native translation builds and transfers one complete root and child update.
 
@@ -1673,7 +1673,7 @@ Verify native translation builds and transfers one complete root and child updat
 windows_adapter_admission_failures_are_terminal_and_typed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L165)
 
 Verify admission failures are typed, terminal, and callback-safe.
 
@@ -1685,7 +1685,7 @@ Verify admission failures are typed, terminal, and callback-safe.
 windows_adapter_admit_with_operations :: proc(owner: ^Adapter, hwnd: rawptr, operations: Windows_Adapter_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_core.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_core.odin#L23)
 
 windows_adapter_admit_with_operations constructs one pre-published HWND adapter.
 
@@ -1697,7 +1697,7 @@ windows_adapter_admit_with_operations constructs one pre-published HWND adapter.
 windows_adapter_destroy_with_operations :: proc(owner: ^Adapter, operations: Windows_Adapter_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_core.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_core.odin#L96)
 
 windows_adapter_destroy_with_operations closes callbacks before native release.
 
@@ -1709,7 +1709,7 @@ windows_adapter_destroy_with_operations closes callbacks before native release.
 windows_adapter_lifecycle_owns_updates_actions_and_teardown :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L222)
 
 Verify one session owns updates, actions, events, and idempotent teardown.
 
@@ -1721,7 +1721,7 @@ Verify one session owns updates, actions, events, and idempotent teardown.
 windows_adapter_notify_control_update_with_operations :: proc(owner: ^Adapter, operations: Windows_Adapter_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_core.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_core.odin#L55)
 
 windows_adapter_notify_control_update_with_operations owns update event transfer.
 
@@ -1733,7 +1733,7 @@ windows_adapter_notify_control_update_with_operations owns update event transfer
 windows_adapter_publish_controls_with_operations :: proc(owner: ^Adapter, hwnd: rawptr, input: Adapter_Tree_Input, operations: Windows_Adapter_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_core.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_core.odin#L73)
 
 windows_adapter_publish_controls_with_operations owns first admission and updates.
 
@@ -1745,7 +1745,7 @@ windows_adapter_publish_controls_with_operations owns first admission and update
 windows_raise_queued_events :: proc(operations: Windows_Adapter_Operations, events: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_core.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_core.odin#L14)
 
 windows_raise_queued_events consumes transferred native events exactly once.
 
@@ -1757,7 +1757,7 @@ windows_raise_queued_events consumes transferred native events exactly once.
 windows_test_create :: proc(user_data, _: rawptr, owner: ^Adapter) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L20)
 
 windows_test_create simulates constructor activation and native admission.
 
@@ -1769,7 +1769,7 @@ windows_test_create simulates constructor activation and native admission.
 windows_test_expect_action_and_teardown :: proc(t: ^testing.T, fixture: ^Windows_Test_Fixture, owner: ^Adapter, operations: Windows_Adapter_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L200)
 
 windows_test_expect_action_and_teardown verifies ingress and release ordering.
 
@@ -1781,7 +1781,7 @@ windows_test_expect_action_and_teardown verifies ingress and release ordering.
 windows_test_expect_constructor_failure :: proc(t: ^testing.T, input: Adapter_Tree_Input) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L148)
 
 windows_test_expect_constructor_failure verifies activation then unwind.
 
@@ -1793,7 +1793,7 @@ windows_test_expect_constructor_failure verifies activation then unwind.
 windows_test_expect_invalid_publication :: proc(t: ^testing.T, input: Adapter_Tree_Input, fixture: ^Windows_Test_Fixture) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L127)
 
 windows_test_expect_invalid_publication verifies pre-admission validation.
 
@@ -1805,7 +1805,7 @@ windows_test_expect_invalid_publication verifies pre-admission validation.
 windows_test_expect_missing_hwnd :: proc(t: ^testing.T, input: Adapter_Tree_Input, fixture: ^Windows_Test_Fixture) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L108)
 
 windows_test_expect_missing_hwnd verifies terminal property-lookup failure.
 
@@ -1817,7 +1817,7 @@ windows_test_expect_missing_hwnd verifies terminal property-lookup failure.
 windows_test_expect_updates :: proc(t: ^testing.T, fixture: ^Windows_Test_Fixture, owner: ^Adapter, operations: Windows_Adapter_Operations, controls: ^[1]Adapter_Control_Input) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L178)
 
 windows_test_expect_updates verifies suppression and queued-event ownership.
 
@@ -1829,7 +1829,7 @@ windows_test_expect_updates verifies suppression and queued-event ownership.
 windows_test_free :: proc(user_data, _: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L49)
 
 windows_test_free verifies callback closure before native release.
 
@@ -1841,7 +1841,7 @@ windows_test_free verifies callback closure before native release.
 windows_test_operations :: proc(fixture: ^Windows_Test_Fixture) -> Windows_Adapter_Operations {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L56)
 
 windows_test_operations binds deterministic lifecycle operations to one fixture.
 
@@ -1853,7 +1853,7 @@ windows_test_operations binds deterministic lifecycle operations to one fixture.
 windows_test_raise :: proc(user_data, _: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L43)
 
 windows_test_raise consumes one simulated transferred event object.
 
@@ -1865,7 +1865,7 @@ windows_test_raise consumes one simulated transferred event object.
 windows_test_restart_controls :: proc() -> [1]Adapter_Control_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L84)
 
 windows_test_restart_controls returns one representative owner button.
 
@@ -1877,7 +1877,7 @@ windows_test_restart_controls returns one representative owner button.
 windows_test_tree_input :: proc(controls: []Adapter_Control_Input) -> Adapter_Tree_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L68)
 
 windows_test_tree_input returns one complete rooted control projection.
 
@@ -1889,7 +1889,7 @@ windows_test_tree_input returns one complete rooted control projection.
 windows_test_update :: proc(user_data, _: rawptr, _: ^Adapter) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/windows_adapter_test.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/windows_adapter_test.odin#L36)
 
 windows_test_update records one changed-generation native update.
 
@@ -1903,7 +1903,7 @@ windows_test_update records one changed-generation native update.
 Adapter :: struct {memory: storage.Tlsf_Owner, native: rawptr, publication: portable.Protected_Publication, control_publication: portable.Protected_Control_Publication, native_ids: portable.Native_Id_Registry, actions: portable.Action_Queue, child_identity: portable.Qualified_Identity, child_native_id: u64, child_present: bool, control_native_ids: []u64, staged_native_ids: []u64, staged_controls: []portable.Control_Publication_Input, staged_index: map[portable.Qualified_Identity]int, projection_workspace: []Adapter_Control_Input, control_count: int, delivered_generation: u64, windows_admission_attempted: bool, diagnostics_mutex: sync.Mutex, diagnostics: Adapter_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L144)
 
 Adapter owns one platform handle and its callback-visible publication.
 
@@ -1915,7 +1915,7 @@ Adapter owns one platform handle and its callback-visible publication.
 Adapter_Action :: struct {kind: Adapter_Action_Kind, identity: portable.Qualified_Identity, numeric_value: f64, payload: [portable.ACTION_PAYLOAD_CAPACITY]u8, payload_length: int, selection_anchor: u16, selection_focus: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L92)
 
 Adapter_Action carries one validated native request without platform pointers.
 
@@ -1927,7 +1927,7 @@ Adapter_Action carries one validated native request without platform pointers.
 Adapter_Control_Input :: struct {identity: portable.Qualified_Identity, parent_identity: portable.Qualified_Identity, active_descendant_identity: portable.Qualified_Identity, controls_identity: portable.Qualified_Identity, control: portable.Control_Publication_Input}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L103)
 
 Adapter_Control_Input pairs one complete portable record with semantic identity.
 
@@ -1939,7 +1939,7 @@ Adapter_Control_Input pairs one complete portable record with semantic identity.
 Adapter_Diagnostics :: struct {activations: u64, rejected_callbacks: u64, actions: u64, deactivations: u64, updates: u64, destroys: u64, control_tree_updates: u64, control_tree_nodes: u64, rejected_actions: u64, last_action_status: Adapter_Action_Status, macos_failures: Macos_Failure_Diagnostics, windows_failures: Windows_Failure_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L121)
 
 Adapter_Diagnostics records content-free callback and owner lifecycle counts.
 
@@ -1951,7 +1951,7 @@ Adapter_Diagnostics records content-free callback and owner lifecycle counts.
 Adapter_Process_State :: struct {mutex: sync.Mutex, native_classes: [ADAPTER_NATIVE_CLASS_CAPACITY]rawptr, native_class_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L137)
 
 Adapter_Process_State retains irreversible native class setup across a session.
 
@@ -1963,6 +1963,6 @@ Adapter_Process_State retains irreversible native class setup across a session.
 Adapter_Tree_Input :: struct {root_bounds: portable.Bounds, bounds_scale: f64, window_focused: bool, controls: []Adapter_Control_Input, identity_index: map[portable.Qualified_Identity]int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/accessibility/owner.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/accessibility/owner.odin#L112)
 
 Adapter_Tree_Input borrows one complete display-owned ordinary-control projection.

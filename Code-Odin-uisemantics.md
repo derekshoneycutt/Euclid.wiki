@@ -2,11 +2,11 @@
 
 # Odin Package `uisemantics`
 
-Source: [`src/view/ui/semantics`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics)
+Source: [`src/view/ui/semantics`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics)
 
 ## Source Files
 
-- [`src/view/ui/semantics/focus.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin)
+- [`src/view/ui/semantics/focus.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/ui/semantics`](https://github.com/derekshoneycutt/Euclid/blob
 semantic_activation_command :: proc(node: viewmodel.Ui_Semantic_Node, event: input.Input_Event) -> viewmodel.Ui_Focus_Command_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L685)
 
 semantic_activation_command maps discrete activation for ordinary controls.
 
@@ -30,7 +30,7 @@ semantic_activation_command maps discrete activation for ordinary controls.
 semantic_append_command :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, command: viewmodel.Ui_Focus_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L472)
 
 semantic_append_command retains one addressed action for current-frame owners.
 
@@ -42,7 +42,7 @@ semantic_append_command retains one addressed action for current-frame owners.
 semantic_apply_external_action :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, target: viewmodel.Ui_Node_Id, kind: viewmodel.Ui_Focus_Command_Kind, numeric_value: f64 = 0) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L555)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L564)
 
 semantic_apply_external_action validates and converges one owner-external action.
 
@@ -54,7 +54,7 @@ semantic_apply_external_action validates and converges one owner-external action
 semantic_apply_external_text_action :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, input: External_Text_Action_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L594)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L603)
 
 semantic_apply_external_text_action validates and copies one bounded text command.
 
@@ -66,7 +66,7 @@ semantic_apply_external_text_action validates and copies one bounded text comman
 semantic_apply_hover_focus :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, snapshot: ^viewmodel.Ui_Semantic_Snapshot, hover: Semantic_Hover_Focus_Input) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L989)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1077)
 
 Apply pointer-origin focus only after the staging tree has passed validation.
 
@@ -78,7 +78,7 @@ Apply pointer-origin focus only after the staging tree has passed validation.
 semantic_begin :: proc(state: ^viewmodel.Ui_Semantic_Focus_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L84)
 
 semantic_begin starts a fresh staging snapshot without disturbing committed data.
 
@@ -90,7 +90,7 @@ semantic_begin starts a fresh staging snapshot without disturbing committed data
 semantic_clear_pointer_focus :: proc(state: ^viewmodel.Ui_Semantic_Focus_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L660)
 
 semantic_clear_pointer_focus clears control focus for a broad pointer target.
 
@@ -102,7 +102,7 @@ semantic_clear_pointer_focus clears control focus for a broad pointer target.
 semantic_command_for_event :: proc(node: viewmodel.Ui_Semantic_Node, event: input.Input_Event) -> (: viewmodel.Ui_Focus_Command_Kind, : i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L768)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L841)
 
 semantic_command_for_event maps one focused role and key to an owner command.
 
@@ -114,7 +114,7 @@ semantic_command_for_event maps one focused role and key to an owner command.
 semantic_command_requested :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, target: viewmodel.Ui_Node_Id, kind: viewmodel.Ui_Focus_Command_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L484)
 
 semantic_command_requested reports one addressed current-frame owner action.
 
@@ -126,7 +126,7 @@ semantic_command_requested reports one addressed current-frame owner action.
 semantic_control_id :: proc(domain: viewmodel.Ui_Node_Domain, local_id: int) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L57)
 
 semantic_control_id qualifies one existing widget identity by owning domain.
 
@@ -138,7 +138,7 @@ semantic_control_id qualifies one existing widget identity by owning domain.
 semantic_control_parent :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, control: Semantic_Control_Registration) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L222)
 
 semantic_control_parent resolves the active accordion panel when applicable.
 
@@ -150,7 +150,7 @@ semantic_control_parent resolves the active accordion panel when applicable.
 semantic_control_reveal :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, control: Semantic_Control_Registration) -> (: viewmodel.Ui_Node_State, : geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L235)
 
 semantic_control_reveal clips selected children and removes hidden focus candidates.
 
@@ -162,7 +162,7 @@ semantic_control_reveal clips selected children and removes hidden focus candida
 semantic_copy_registration :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, registration: viewmodel.Ui_Semantic_Node_Registration) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L199)
 
 Copy admitted text and update the identity index only after all growth succeeds.
 
@@ -174,7 +174,7 @@ Copy admitted text and update the identity index only after all growth succeeds.
 semantic_document_command :: proc(node: viewmodel.Ui_Semantic_Node, key: input.Input_Key) -> (: viewmodel.Ui_Focus_Command_Kind, : i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L720)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L793)
 
 semantic_document_command maps page navigation to the document scroll owner.
 
@@ -186,7 +186,7 @@ semantic_document_command maps page navigation to the document scroll owner.
 semantic_edge_tab_stop :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, reverse: bool) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L400)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L400)
 
 semantic_edge_tab_stop finds the first or last enabled global stop.
 
@@ -198,7 +198,7 @@ semantic_edge_tab_stop finds the first or last enabled global stop.
 semantic_external_scroll_action :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, node: viewmodel.Ui_Semantic_Node, target: viewmodel.Ui_Node_Id, kind: viewmodel.Ui_Focus_Command_Kind, numeric_value: f64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L529)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L538)
 
 Convert and enqueue an external page-scroll action when the node permits it.
 
@@ -210,7 +210,7 @@ Convert and enqueue an external page-scroll action when the node permits it.
 semantic_find_repair_candidate :: proc(current, previous: ^viewmodel.Ui_Semantic_Snapshot, focused: viewmodel.Ui_Node_Id) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L1073)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1161)
 
 semantic_find_repair_candidate chooses deterministic focus after identity retirement.
 
@@ -222,7 +222,7 @@ semantic_find_repair_candidate chooses deterministic focus after identity retire
 semantic_first_candidate :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L1043)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1131)
 
 semantic_first_candidate finds the earliest candidate in global region order.
 
@@ -234,7 +234,7 @@ semantic_first_candidate finds the earliest candidate in global region order.
 semantic_focus_for_press :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, owner: ^viewmodel.Ui_Press_Owner_State, kind: viewmodel.Ui_Press_Owner_Kind, press_id: int, target: viewmodel.Ui_Node_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L662)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L671)
 
 semantic_focus_for_press applies pointer focus for one exact capture owner.
 
@@ -246,7 +246,7 @@ semantic_focus_for_press applies pointer focus for one exact capture owner.
 semantic_focus_moved :: proc(state: ^viewmodel.Ui_Semantic_Focus_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L890)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L967)
 
 semantic_focus_moved reports whether this frame produced a focus command.
 
@@ -258,9 +258,21 @@ semantic_focus_moved reports whether this frame produced a focus command.
 semantic_generation_replacement :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, id: viewmodel.Ui_Node_Id) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L1059)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1147)
 
 semantic_generation_replacement finds the same qualified identity after renewal.
+
+<a id="symbol-odin-odin-src-view-ui-semantics-procedure-semantic-hover-control-matches-target"></a>
+
+### `semantic_hover_control_matches_target`
+
+```odin
+semantic_hover_control_matches_target :: proc(node: viewmodel.Ui_Semantic_Node, target: viewmodel.Ui_Interaction_Target) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1015)
+
+semantic_hover_control_matches_target matches one direct control focus surface.
 
 <a id="symbol-odin-odin-src-view-ui-semantics-procedure-semantic-hover-focus-candidate"></a>
 
@@ -270,7 +282,7 @@ semantic_generation_replacement finds the same qualified identity after renewal.
 semantic_hover_focus_candidate :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, hover: Semantic_Hover_Focus_Input) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L971)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1059)
 
 Find the topmost visible, clipped focus target in the routed hover surface.
 
@@ -282,7 +294,7 @@ Find the topmost visible, clipped focus target in the routed hover surface.
 semantic_hover_node_matches_target :: proc(node: viewmodel.Ui_Semantic_Node, target: viewmodel.Ui_Interaction_Target) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L938)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1033)
 
 Check whether one semantic node belongs to the routed top-level hover surface.
 
@@ -294,7 +306,7 @@ Check whether one semantic node belongs to the routed top-level hover surface.
 semantic_index_traversal :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L371)
 
 Detect tab-order collisions in linear expected work without pairwise scans.
 
@@ -306,7 +318,7 @@ Detect tab-order collisions in linear expected work without pairwise scans.
 semantic_legacy_focus :: proc(state: ^viewmodel.Ui_Semantic_Focus_State) -> (: viewmodel.Ui_Focus_Target, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L896)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L973)
 
 semantic_legacy_focus maps semantic ownership into transitional surface routing.
 
@@ -318,7 +330,7 @@ semantic_legacy_focus maps semantic ownership into transitional surface routing.
 semantic_nearest_candidate :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, reference: viewmodel.Ui_Semantic_Node, require_same_parent: bool) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L1009)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1097)
 
 semantic_nearest_candidate finds the next, then prior, candidate in one local order.
 
@@ -330,7 +342,7 @@ semantic_nearest_candidate finds the next, then prior, candidate in one local or
 semantic_next_tab_stop :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, focused: viewmodel.Ui_Node_Id, reverse: bool) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L440)
 
 semantic_next_tab_stop finds one directional stop and wraps at either edge.
 
@@ -342,7 +354,7 @@ semantic_next_tab_stop finds one directional stop and wraps at either edge.
 semantic_node_index :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, id: viewmodel.Ui_Node_Id) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L105)
 
 semantic_node_index resolves one complete identity in a populated snapshot.
 
@@ -354,7 +366,7 @@ semantic_node_index resolves one complete identity in a populated snapshot.
 semantic_node_is_focus_candidate :: proc(node: viewmodel.Ui_Semantic_Node) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L294)
 
 semantic_node_is_focus_candidate reports whether a published node admits focus.
 
@@ -366,7 +378,7 @@ semantic_node_is_focus_candidate reports whether a published node admits focus.
 semantic_node_is_tab_stop :: proc(node: viewmodel.Ui_Semantic_Node) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L300)
 
 semantic_node_is_tab_stop reports whether a focus candidate enters global traversal.
 
@@ -378,7 +390,7 @@ semantic_node_is_tab_stop reports whether a focus candidate enters global traver
 semantic_node_text :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, offset, length: u32) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L112)
 
 semantic_node_text returns one validated text span owned by its snapshot.
 
@@ -390,7 +402,7 @@ semantic_node_text returns one validated text span owned by its snapshot.
 semantic_publish :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, hover: Semantic_Hover_Focus_Input = {}) -> viewmodel.Ui_Semantic_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L1148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1236)
 
 semantic_publish validates, reconciles, and atomically commits the staging snapshot.
 
@@ -402,7 +414,7 @@ semantic_publish validates, reconciles, and atomically commits the staging snaps
 semantic_reconcile_focus :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, current, previous: ^viewmodel.Ui_Semantic_Snapshot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L1105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1193)
 
 semantic_reconcile_focus preserves valid focus or repairs it against current nodes.
 
@@ -414,7 +426,7 @@ semantic_reconcile_focus preserves valid focus or repairs it against current nod
 semantic_refresh_focus_visible :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, snapshot: ^viewmodel.Ui_Semantic_Snapshot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L1132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1220)
 
 semantic_refresh_focus_visible marks only effective keyboard-origin focus.
 
@@ -426,7 +438,7 @@ semantic_refresh_focus_visible marks only effective keyboard-origin focus.
 semantic_register_control :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, control: Semantic_Control_Registration) -> viewmodel.Ui_Semantic_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L255)
 
 semantic_register_control publishes one ordinary control into staging storage.
 
@@ -438,7 +450,7 @@ semantic_register_control publishes one ordinary control into staging storage.
 semantic_register_node :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, registration: viewmodel.Ui_Semantic_Node_Registration) -> viewmodel.Ui_Semantic_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L171)
 
 semantic_register_node atomically copies one node and its borrowed UTF-8 text.
 
@@ -450,7 +462,7 @@ semantic_register_node atomically copies one node and its borrowed UTF-8 text.
 semantic_registration_status :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, registration: viewmodel.Ui_Semantic_Node_Registration) -> viewmodel.Ui_Semantic_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L142)
 
 semantic_registration_status validates one registration without mutating storage.
 
@@ -462,7 +474,7 @@ semantic_registration_status validates one registration without mutating storage
 semantic_reject :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, status: viewmodel.Ui_Semantic_Status, id: viewmodel.Ui_Node_Id) -> viewmodel.Ui_Semantic_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L127)
 
 semantic_reject marks the current staging publication as unusable.
 
@@ -474,7 +486,7 @@ semantic_reject marks the current staging publication as unusable.
 semantic_request_pointer_focus :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, target: viewmodel.Ui_Node_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L643)
 
 semantic_request_pointer_focus moves focus to one registered staging node.
 
@@ -486,7 +498,7 @@ semantic_request_pointer_focus moves focus to one registered staging node.
 semantic_route_focused_command :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, snapshot: ^viewmodel.Ui_Semantic_Snapshot, frame: input.Input_Frame, event_index: int, claims: ^input.Input_Event_Claim_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L834)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L907)
 
 semantic_route_focused_command routes one non-traversal event to current focus.
 
@@ -498,9 +510,21 @@ semantic_route_focused_command routes one non-traversal event to current focus.
 semantic_route_keyboard :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, frame: input.Input_Frame, terminal_owns_keyboard: bool = false, composing: bool = false) -> input.Input_Event_Claim_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L857)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L934)
 
 semantic_route_keyboard claims traversal and emits bounded role commands in order.
+
+<a id="symbol-odin-odin-src-view-ui-semantics-procedure-semantic-route-tab-arrow-focus"></a>
+
+### `semantic_route_tab_arrow_focus`
+
+```odin
+semantic_route_tab_arrow_focus :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, snapshot: ^viewmodel.Ui_Semantic_Snapshot, frame: input.Input_Frame, event_index: int, claims: ^input.Input_Event_Claim_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L739)
+
+semantic_route_tab_arrow_focus moves roving focus without activating a tab.
 
 <a id="symbol-odin-odin-src-view-ui-semantics-procedure-semantic-route-traversal"></a>
 
@@ -510,7 +534,7 @@ semantic_route_keyboard claims traversal and emits bounded role commands in orde
 semantic_route_traversal :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, frame: input.Input_Frame, event_index: int, terminal_owns_keyboard: bool, claims: ^input.Input_Event_Claim_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L799)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L872)
 
 semantic_route_traversal applies one admitted directional traversal event.
 
@@ -522,7 +546,7 @@ semantic_route_traversal applies one admitted directional traversal event.
 semantic_simple_action_capability :: proc(kind: viewmodel.Ui_Focus_Command_Kind) -> viewmodel.Ui_Node_Action {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L500)
 
 Map payload-free owner commands to the capability required for authorization.
 
@@ -534,7 +558,7 @@ Map payload-free owner commands to the capability required for authorization.
 semantic_simple_external_action :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, node: viewmodel.Ui_Semantic_Node, target: viewmodel.Ui_Node_Id, kind: viewmodel.Ui_Focus_Command_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L524)
 
 semantic_simple_external_action authorizes one payload-free owner command.
 
@@ -546,7 +570,7 @@ semantic_simple_external_action authorizes one payload-free owner command.
 semantic_slider_command :: proc(node: viewmodel.Ui_Semantic_Node, key: input.Input_Key) -> (: viewmodel.Ui_Focus_Command_Kind, : i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L695)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L768)
 
 semantic_slider_command maps repeatable adjustment keys to bounded owner commands.
 
@@ -558,7 +582,7 @@ semantic_slider_command maps repeatable adjustment keys to bounded owner command
 semantic_snapshot :: proc(state: ^viewmodel.Ui_Semantic_Focus_State) -> ^viewmodel.Ui_Semantic_Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L66)
 
 semantic_snapshot returns the immutable snapshot used for current routing.
 
@@ -570,7 +594,7 @@ semantic_snapshot returns the immutable snapshot used for current routing.
 semantic_snapshots_equal :: proc(first, second: ^viewmodel.Ui_Semantic_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L1185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L1273)
 
 Compare populated content only; retained capacities and lookup work are not output.
 
@@ -582,7 +606,7 @@ Compare populated content only; retained capacities and lookup work are not outp
 semantic_staging_snapshot :: proc(state: ^viewmodel.Ui_Semantic_Focus_State) -> ^viewmodel.Ui_Semantic_Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L75)
 
 semantic_staging_snapshot returns the snapshot currently accepting registrations.
 
@@ -594,9 +618,21 @@ semantic_staging_snapshot returns the snapshot currently accepting registrations
 semantic_tab_anchor_index :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, focused: viewmodel.Ui_Node_Id) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L416)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L416)
 
 semantic_tab_anchor_index resolves focus or its nearest tab-stop ancestor.
+
+<a id="symbol-odin-odin-src-view-ui-semantics-procedure-semantic-tab-arrow-target-index"></a>
+
+### `semantic_tab_arrow_target_index`
+
+```odin
+semantic_tab_arrow_target_index :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot, focused: viewmodel.Ui_Semantic_Node, backwards: bool) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L705)
+
+semantic_tab_arrow_target_index resolves an adjacent focusable tab with wraparound.
 
 <a id="symbol-odin-odin-src-view-ui-semantics-procedure-semantic-tab-stop-before"></a>
 
@@ -606,7 +642,7 @@ semantic_tab_anchor_index resolves focus or its nearest tab-stop ancestor.
 semantic_tab_stop_before :: proc(left, right: viewmodel.Ui_Semantic_Node) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L393)
 
 semantic_tab_stop_before reports explicit global traversal order.
 
@@ -618,7 +654,7 @@ semantic_tab_stop_before reports explicit global traversal order.
 semantic_tree_command :: proc(node: viewmodel.Ui_Semantic_Node, key: input.Input_Key) -> viewmodel.Ui_Focus_Command_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L736)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L809)
 
 semantic_tree_command maps composite navigation to advertised tree actions.
 
@@ -630,7 +666,7 @@ semantic_tree_command maps composite navigation to advertised tree actions.
 semantic_validate_parent_chains :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot) -> (: viewmodel.Ui_Semantic_Status, : viewmodel.Ui_Node_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L336)
 
 Mark parent chains iteratively so malformed hierarchies cannot trap focus repair.
 
@@ -642,7 +678,7 @@ Mark parent chains iteratively so malformed hierarchies cannot trap focus repair
 semantic_validate_snapshot :: proc(snapshot: ^viewmodel.Ui_Semantic_Snapshot) -> (: viewmodel.Ui_Semantic_Status, : viewmodel.Ui_Node_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L306)
 
 semantic_validate_snapshot checks complete identity, hierarchy, and traversal policy.
 
@@ -656,7 +692,7 @@ semantic_validate_snapshot checks complete identity, hierarchy, and traversal po
 External_Text_Action_Input :: struct {target: viewmodel.Ui_Node_Id, kind: viewmodel.Ui_Focus_Command_Kind, payload: string, anchor: u16, focus: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L37)
 
 External_Text_Action_Input carries one validated native text request.
 
@@ -668,7 +704,7 @@ External_Text_Action_Input carries one validated native text request.
 Semantic_Control_Registration :: struct {id: viewmodel.Ui_Node_Id, parent: viewmodel.Ui_Node_Id, active_descendant: viewmodel.Ui_Node_Id, controls: viewmodel.Ui_Node_Id, role: viewmodel.Ui_Node_Role, states: viewmodel.Ui_Node_State, actions: viewmodel.Ui_Node_Action_Set, region: viewmodel.Ui_Focus_Region, traversal_order: u32, bounds: geometry.Rectangle, clip_bounds: geometry.Rectangle, text_input_area: geometry.Rectangle, numeric_range: viewmodel.Ui_Numeric_Range, label: string, value: string, placeholder: string, text_cursor_byte: int, text_anchor_byte: int, text_present: bool, level: u32, position_in_set: u32, set_size: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L11)
 
 Semantic_Control_Registration describes one ordinary control registration.
 
@@ -680,6 +716,6 @@ Semantic_Control_Registration describes one ordinary control registration.
 Semantic_Hover_Focus_Input :: struct {enabled: bool, window_focused: bool, pointer_moved: bool, pointer_captured: bool, modal_routing: bool, pointer_target: viewmodel.Ui_Interaction_Target, position: geometry.Vector2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/semantics/focus.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/semantics/focus.odin#L46)
 
 Semantic_Hover_Focus_Input carries the owner-approved pointer-focus request for publication.

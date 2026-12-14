@@ -2,7 +2,7 @@
 
 # Odin Package `bridge`
 
-Source: [`src/bridge`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge)
+Source: [`src/bridge`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge)
 
 ## Source Files
 

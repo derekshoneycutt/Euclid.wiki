@@ -2,23 +2,23 @@
 
 # Odin Package `world`
 
-Source: [`src/view/world`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world)
+Source: [`src/view/world`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world)
 
 ## Source Files
 
-- [`src/view/world/formation_labels.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/formation_labels.odin)
-- [`src/view/world/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin)
-- [`src/view/world/geometry_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin)
-- [`src/view/world/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles.odin)
-- [`src/view/world/particles_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin)
-- [`src/view/world/particles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_test.odin)
-- [`src/view/world/shadow_receivers.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin)
-- [`src/view/world/shadow_receivers_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin)
-- [`src/view/world/surface_shadow.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow.odin)
-- [`src/view/world/surface_shadow_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow_test.odin)
-- [`src/view/world/surface_split.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split.odin)
-- [`src/view/world/surface_split_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split_test.odin)
-- [`src/view/world/tools.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin)
+- [`src/view/world/formation_labels.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/formation_labels.odin)
+- [`src/view/world/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin)
+- [`src/view/world/geometry_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin)
+- [`src/view/world/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles.odin)
+- [`src/view/world/particles_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin)
+- [`src/view/world/particles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_test.odin)
+- [`src/view/world/shadow_receivers.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin)
+- [`src/view/world/shadow_receivers_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin)
+- [`src/view/world/surface_shadow.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow.odin)
+- [`src/view/world/surface_shadow_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow_test.odin)
+- [`src/view/world/surface_split.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split.odin)
+- [`src/view/world/surface_split_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split_test.odin)
+- [`src/view/world/tools.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin)
 
 ## Constants
 
@@ -30,7 +30,7 @@ Source: [`src/view/world`](https://github.com/derekshoneycutt/Euclid/blob/311354
 FORMATION_LABEL_INK_CAPACITY :: 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/formation_labels.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/formation_labels.odin#L16)
 
 Bound one label's copied glyph coverage; 64 glyphs of 16 centroids each.
 
@@ -42,7 +42,7 @@ Bound one label's copied glyph coverage; 64 glyphs of 16 centroids each.
 LEAPER_LIGHT_FALLOFF_HEIGHT :: 0.04
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L22)
 
 LEAPER_LIGHT_FALLOFF_HEIGHT is the hop height that doubles the light radius.
 
@@ -54,7 +54,7 @@ LEAPER_LIGHT_FALLOFF_HEIGHT is the hop height that doubles the light radius.
 LEAPER_LIGHT_GAIN :: 0.9
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L20)
 
 LEAPER_LIGHT_GAIN scales white-hot leaper light before blending.
 
@@ -66,7 +66,7 @@ LEAPER_LIGHT_GAIN scales white-hot leaper light before blending.
 LEAPER_LIGHT_SPREAD :: 4.5
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L18)
 
 LEAPER_LIGHT_SPREAD widens a leaper's ground light relative to its sprite.
 
@@ -78,7 +78,7 @@ LEAPER_LIGHT_SPREAD widens a leaper's ground light relative to its sprite.
 SHADOW_CLIP_VERTEX_CAPACITY :: 16
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L9)
 
 Each clipping edge can add one vertex to a convex polygon.
 
@@ -90,7 +90,7 @@ Each clipping edge can add one vertex to a convex polygon.
 SHADOW_FRAGMENT_VERTEX_CAPACITY :: 512
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L11)
 
 A triangle partitions into at most one board polygon and sixteen ground polygons.
 
@@ -102,7 +102,7 @@ A triangle partitions into at most one board polygon and sixteen ground polygons
 STROKE3D_TITANIUM_MATERIAL :: Tool_Brush_Material{roughness = 0.34, fresnel_0 = 0.48, specular_tint = 0.45, shadow_limit = 0.30}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L93)
 
 Polished, used bare titanium alloy tinted toward Euclid's established tool color.
 
@@ -116,7 +116,7 @@ Polished, used bare titanium alloy tinted toward Euclid's established tool color
 animation_authored_ink_reads_live_preferences :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L18)
 
 Verify authored animation colors follow live user and platform preferences.
 
@@ -128,7 +128,7 @@ Verify authored animation colors follow live user and platform preferences.
 append_tool_brush_occluder :: proc(ctx: ^Tool_Brush_Occluder_Context, receiver, caster: Tool_Brush_Occluder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L381)
 
 Append one relevant caster to a bounded receiver context.
 
@@ -140,7 +140,7 @@ Append one relevant caster to a bounded receiver context.
 append_tool_brush_occluder_filters_and_caps_context :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L822)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L822)
 
 Verify context insertion rejects distant casters and respects fixed capacity.
 
@@ -152,7 +152,7 @@ Verify context insertion rejects distant casters and respects fixed capacity.
 average_shadow_height :: proc(points: []geometry.Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1863)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1863)
 
 Compute average height across one point slice for shadow alpha attenuation.
 
@@ -164,7 +164,7 @@ Compute average height across one point slice for shadow alpha attenuation.
 build_compass_arc_samples :: proc(center: geometry.Vector3, basis: Compass_Top_Circle_Basis, draw: Compass_Arc_Draw, coverage_radius: f32, samples: ^Compass_Arc_Samples) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2428)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2428)
 
 Build fixed strip samples with exact centerline depth and arc parameter.
 
@@ -176,7 +176,7 @@ Build fixed strip samples with exact centerline depth and arc parameter.
 build_native_dust_atlas :: proc(pixels: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L96)
 
 build_native_dust_atlas initializes and rasterizes the complete RGBA8 atlas.
 
@@ -188,7 +188,7 @@ build_native_dust_atlas initializes and rasterizes the complete RGBA8 atlas.
 build_native_dust_circle :: proc(pixels: []u8, tile_x, tile_y: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L43)
 
 build_native_dust_circle writes the soft circular atlas tile.
 
@@ -200,7 +200,7 @@ build_native_dust_circle writes the soft circular atlas tile.
 build_native_dust_hypocycloid :: proc(pixels: []u8, tile_x, tile_y, k: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L63)
 
 build_native_dust_hypocycloid writes one supersampled polygon atlas tile.
 
@@ -212,7 +212,7 @@ build_native_dust_hypocycloid writes one supersampled polygon atlas tile.
 build_pen_polygon_crossing :: proc(state: ^core.Euclid_General_State, pen: ^shapemodel.Shapes_Pen_Draw, polygon: ^shapemodel.Shapes_Polygon_Draw, crossing: ^Pen_Polygon_Crossing) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1706)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1706)
 
 Build one pen/polygon crossing event using z=0 clipping as stage one.
 
@@ -224,7 +224,7 @@ Build one pen/polygon crossing event using z=0 clipping as stage one.
 build_projected_curve_visible_runs :: proc(input: Curve_Visible_Run_Input, buffers: Curve_Visible_Run_Buffers) -> Curve_Visible_Run_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1097)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1097)
 
 Clip world-space curve edges and assemble contiguous projected visible runs.
 
@@ -236,7 +236,7 @@ Clip world-space curve edges and assemble contiguous projected visible runs.
 build_surface_shadow_mesh :: proc(surface: worldmodel.Euclid_Drawing_Surface, scale: worldmodel.Iso_Scale, mesh: ^Surface_Shadow_Mesh) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow.odin#L18)
 
 build_surface_shadow_mesh projects a filled, feathered board silhouette below z = 0.
 
@@ -248,7 +248,7 @@ build_surface_shadow_mesh projects a filled, feathered board silhouette below z 
 build_trochoid_tool_ring_samples :: proc(state: ^core.Euclid_General_State, center: geometry.Vector3, radius, coverage_radius: f32, samples: ^Trochoid_Tool_Ring_Samples) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L785)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L785)
 
 Build one closed guide ring as a welded projected strip.
 
@@ -260,7 +260,7 @@ Build one closed guide ring as a welded projected strip.
 cached_curve_fragment_color :: proc(curve: ^shapemodel.Shapes_Curve_Draw, vertices: []geometry.Vector3, keep_above: bool) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2062)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2062)
 
 cached_curve_fragment_color resolves the visible curve's depth treatment.
 
@@ -272,7 +272,7 @@ cached_curve_fragment_color resolves the visible curve's depth treatment.
 circle_arc_geometry :: proc(center: geometry.Vector3, radius, start_theta, sweep_theta: f32, orientation: quaternion128 = 1) -> Circle_Arc_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1902)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1902)
 
 Package direct canonical arc parameters for shared sampling passes.
 
@@ -284,7 +284,7 @@ Package direct canonical arc parameters for shared sampling passes.
 circle_arc_polyline_topology :: proc(sweep_theta: f32) -> native.Draw_Polyline_Topology {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2119)
 
 circle_arc_polyline_topology closes only complete sampled circumferences.
 
@@ -296,7 +296,7 @@ circle_arc_polyline_topology closes only complete sampled circumferences.
 circle_arc_sample_world :: proc(geom: ^Circle_Arc_Geometry, arc_world: []geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1916)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1916)
 
 Sample the world-space arc points from start through the sweep.
 
@@ -308,7 +308,7 @@ Sample the world-space arc points from start through the sweep.
 collect_formation_label_ink :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, source: string, draw: shapemodel.Shapes_Label_Draw, output: []particlemodel.Formation_Label_Ink_Sample) -> (: int, : viewtext.Ui_Text_Ink_Sample_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/formation_labels.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/formation_labels.odin#L84)
 
 Copy shaped coverage through the crisp label's resolver relative to its anchor.
 
@@ -320,7 +320,7 @@ Copy shaped coverage through the crisp label's resolver relative to its anchor.
 compass_arc_attachment_extent :: proc(brush_size, arc_radius, sweep, projection_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2414)
 
 Return the normalized arc extent occupied by one welded attachment.
 
@@ -332,7 +332,7 @@ Return the normalized arc extent occupied by one welded attachment.
 compass_arc_attachment_extent_is_scaled_and_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L946)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L946)
 
 Verify welded attachment length scales with brush size and remains bounded.
 
@@ -344,7 +344,7 @@ Verify welded attachment length scales with brush size and remains bounded.
 compass_arc_parameter :: proc(index: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2423)
 
 Return the normalized parameter for one fixed compass arc sample.
 
@@ -356,7 +356,7 @@ Return the normalized parameter for one fixed compass arc sample.
 compass_arc_parameter_includes_both_endpoints :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L937)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L937)
 
 Verify fixed arc samples span the complete normalized parameter interval.
 
@@ -368,7 +368,7 @@ Verify fixed arc samples span the complete normalized parameter interval.
 compass_draw_joint1_leg_last :: proc(comp: ^shapemodel.Shapes_Compass_Draw, c0, c1, c2: geometry.Vector2, view_forward: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L825)
 
 Decide if joint1->pivot should be drawn last to preserve hinge-side layering.
 
@@ -384,7 +384,7 @@ Notes:
 compass_top_circle_basis :: proc(p0, p1, p2: geometry.Vector3) -> (: Compass_Top_Circle_Basis, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2374)
 
 Compute the orthonormal arc basis, radius, and outside sweep for a compass.
 
@@ -400,7 +400,7 @@ Returns:
 compute_sweep_delta :: proc(start_theta, end_theta: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L867)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L867)
 
 Compute positive angular sweep between start and end angles.
 
@@ -412,7 +412,7 @@ Compute positive angular sweep between start and end angles.
 curve_reduction_all_mandatory_is_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L354)
 
 Verify mandatory points provide exact equivalence when every point is retained.
 
@@ -424,7 +424,7 @@ Verify mandatory points provide exact equivalence when every point is retained.
 curve_reduction_apply_run :: proc(buffers: Curve_Visible_Run_Buffers, run: Curve_Visible_Run, destination: int, width: f32, budget: Curve_Reduction_Budget) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1324)
 
 curve_reduction_apply_run preflights and compacts one validated run.
 
@@ -436,7 +436,7 @@ curve_reduction_apply_run preflights and compacts one validated run.
 curve_reduction_budget :: proc(projection_size: f32) -> Curve_Reduction_Budget {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1134)
 
 curve_reduction_budget selects one stable logical-pixel quality tier.
 
@@ -448,7 +448,7 @@ curve_reduction_budget selects one stable logical-pixel quality tier.
 curve_reduction_budget_uses_stable_scale_tiers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L341)
 
 Verify fixed tier boundaries do not vary within one scale interval.
 
@@ -460,7 +460,7 @@ Verify fixed tier boundaries do not vary within one scale interval.
 curve_reduction_center_error_boundary_is_inclusive :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L385)
 
 Verify centerline admission includes the exact configured error boundary.
 
@@ -472,7 +472,7 @@ Verify centerline admission includes the exact configured error boundary.
 curve_reduction_clipped_reentry_stays_partitioned :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L462)
 
 Verify clipped re-entry runs reduce independently and retain run boundaries.
 
@@ -484,7 +484,7 @@ Verify clipped re-entry runs reduce independently and retain run boundaries.
 curve_reduction_closed_anchor_is_stable :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L309)
 
 Verify closed reduction retains one deterministic coincident anchor.
 
@@ -496,7 +496,7 @@ Verify closed reduction retains one deterministic coincident anchor.
 curve_reduction_closed_passes :: proc(points: []geometry.Vector2, kinds: []shapemodel.Curve_Point_Kind, summary: Curve_Reduction_Run_Summary, width: f32, budget: Curve_Reduction_Budget) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1264)
 
 curve_reduction_closed_passes validates joins across the canonical seam.
 
@@ -508,7 +508,7 @@ curve_reduction_closed_passes validates joins across the canonical seam.
 curve_reduction_distance_to_chord :: proc(point, first, last: geometry.Vector2) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1158)
 
 curve_reduction_distance_to_chord measures distance to one finite segment.
 
@@ -520,7 +520,7 @@ curve_reduction_distance_to_chord measures distance to one finite segment.
 curve_reduction_distance_uses_finite_chord :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L191)
 
 Verify centerline error uses the finite chord rather than its supporting line.
 
@@ -532,7 +532,7 @@ Verify centerline error uses the finite chord rather than its supporting line.
 curve_reduction_duplicate_projected_cusp_survives :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L500)
 
 Verify duplicate projected samples preserve the stronger cusp semantic.
 
@@ -544,7 +544,7 @@ Verify duplicate projected samples preserve the stronger cusp semantic.
 curve_reduction_input_valid :: proc(buffers: Curve_Visible_Run_Buffers, visible: Curve_Visible_Run_Result, width: f32, budget: Curve_Reduction_Budget) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1298)
 
 curve_reduction_input_valid preflights all bounded slices before mutation.
 
@@ -556,7 +556,7 @@ curve_reduction_input_valid preflights all bounded slices before mutation.
 curve_reduction_invalid_capacity_is_atomic :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L532)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L532)
 
 Verify malformed bounded input rejects atomically without touching storage.
 
@@ -568,7 +568,7 @@ Verify malformed bounded input rejects atomically without touching storage.
 curve_reduction_join_passes :: proc(previous, current, next: geometry.Vector2, width: f32, budget: Curve_Reduction_Budget) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1184)
 
 curve_reduction_join_passes bounds ordinary retained-join extrusion.
 
@@ -580,7 +580,7 @@ curve_reduction_join_passes bounds ordinary retained-join extrusion.
 curve_reduction_mandatory :: proc(points: []geometry.Vector2, kinds: []shapemodel.Curve_Point_Kind, index: int, width: f32, budget: Curve_Reduction_Budget) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1206)
 
 curve_reduction_mandatory reports semantic or existing sharp boundaries.
 
@@ -592,7 +592,7 @@ curve_reduction_mandatory reports semantic or existing sharp boundaries.
 curve_reduction_next_index :: proc(points: []geometry.Vector2, kinds: []shapemodel.Curve_Point_Kind, cursor: [2]int, width: f32, budget: Curve_Reduction_Budget) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1217)
 
 curve_reduction_next_index finds the longest admissible deterministic span.
 
@@ -604,7 +604,7 @@ curve_reduction_next_index finds the longest admissible deterministic span.
 curve_reduction_rejects_unbounded_miter :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L246)
 
 Verify near reversal cannot become bevel fallback through reduction.
 
@@ -616,7 +616,7 @@ Verify near reversal cannot become bevel fallback through reduction.
 curve_reduction_retains_cusps :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L198)
 
 Verify straight candidates collapse while semantic cusp anchors survive.
 
@@ -628,7 +628,7 @@ Verify straight candidates collapse while semantic cusp anchors survive.
 curve_reduction_reveal_prefix_is_stable :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L256)
 
 Verify extension changes only the prior frontier after a committed anchor.
 
@@ -640,7 +640,7 @@ Verify extension changes only the prior frontier after a committed anchor.
 curve_reduction_reverse_domain_retains_cusp :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L433)
 
 Verify reversed traversal retains the same semantic cusp partition.
 
@@ -652,7 +652,7 @@ Verify reversed traversal retains the same semantic cusp partition.
 curve_reduction_span_passes :: proc(points: []geometry.Vector2, first, last: int, budget: Curve_Reduction_Budget) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1170)
 
 curve_reduction_span_passes enforces finite-chord centerline error.
 
@@ -664,7 +664,7 @@ curve_reduction_span_passes enforces finite-chord centerline error.
 curve_reduction_summarize_run :: proc(points: []geometry.Vector2, kinds: []shapemodel.Curve_Point_Kind, width: f32, budget: Curve_Reduction_Budget) -> Curve_Reduction_Run_Summary {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1242)
 
 curve_reduction_summarize_run computes retained anchors without mutation.
 
@@ -676,7 +676,7 @@ curve_reduction_summarize_run computes retained anchors without mutation.
 curve_reduction_thick_stroke_rejects_join :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L231)
 
 Verify stroke width can reject a join that centerline error alone admits.
 
@@ -688,7 +688,7 @@ Verify stroke width can reject a join that centerline error alone admits.
 curve_reduction_write_run :: proc(buffers: Curve_Visible_Run_Buffers, run: Curve_Visible_Run, destination: int, width: f32, budget: Curve_Reduction_Budget) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1277)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1277)
 
 curve_reduction_write_run compacts one preflighted run into earlier storage.
 
@@ -700,7 +700,7 @@ curve_reduction_write_run compacts one preflighted run into earlier storage.
 curve_visible_append_point :: proc(input: Curve_Visible_Run_Input, buffers: Curve_Visible_Run_Buffers, point: geometry.Vector3, kind: shapemodel.Curve_Point_Kind, point_count: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1034)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1034)
 
 Append one projected point and its semantic kind to preflighted output storage.
 
@@ -712,7 +712,7 @@ Append one projected point and its semantic kind to preflighted output storage.
 curve_visible_begin_run :: proc(writer: ^Curve_Visible_Run_Writer, point: geometry.Vector3, kind: shapemodel.Curve_Point_Kind) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1059)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1059)
 
 Begin one visible run with its first projected point and semantic kind.
 
@@ -724,7 +724,7 @@ Begin one visible run with its first projected point and semantic kind.
 curve_visible_count_edge :: proc(counts: ^Curve_Visible_Run_Counts, edge: Curve_Visible_Edge_Kind, active: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L989)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L989)
 
 Add one classified edge's exact storage cost to preflight state.
 
@@ -736,7 +736,7 @@ Add one classified edge's exact storage cost to preflight state.
 curve_visible_edge_kind :: proc(first_in, second_in: bool) -> Curve_Visible_Edge_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L974)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L974)
 
 Classify one source edge by its selected halfspace transition.
 
@@ -748,7 +748,7 @@ Classify one source edge by its selected halfspace transition.
 curve_visible_finish_run :: proc(buffers: Curve_Visible_Run_Buffers, first_point, point_count: int, topology: shapemodel.Curve_Topology, run_count: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1047)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1047)
 
 Store one completed run with closure retained only for an untouched whole path.
 
@@ -760,7 +760,7 @@ Store one completed run with closure retained only for an untouched whole path.
 curve_visible_run_counts :: proc(points: []geometry.Vector3, keep_above: bool) -> Curve_Visible_Run_Counts {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1017)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1017)
 
 Count clipped curve points and contiguous runs without mutating output storage.
 
@@ -772,7 +772,7 @@ Count clipped curve points and contiguous runs without mutating output storage.
 curve_visible_runs_clip_one_crossing :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L69)
 
 Verify one crossing creates an ordinary clipping endpoint and opens closure.
 
@@ -784,7 +784,7 @@ Verify one crossing creates an ordinary clipping endpoint and opens closure.
 curve_visible_runs_preserve_unclipped_closure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L135)
 
 Verify an untouched complete curve retains its explicit closure topology.
 
@@ -796,7 +796,7 @@ Verify an untouched complete curve retains its explicit closure topology.
 curve_visible_runs_reject_insufficient_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L163)
 
 Verify insufficient visible-run storage rejects the complete build atomically.
 
@@ -808,7 +808,7 @@ Verify insufficient visible-run storage rejects the complete build atomically.
 curve_visible_runs_split_exit_and_reentry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L100)
 
 Verify exit and re-entry produce independent open runs without a false cusp.
 
@@ -820,7 +820,7 @@ Verify exit and re-entry produce independent open runs without a false cusp.
 curve_visible_test_scale :: proc() -> worldmodel.Iso_Scale {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L60)
 
 Return one deterministic projection scale for visible curve run tests.
 
@@ -832,7 +832,7 @@ Return one deterministic projection scale for visible curve run tests.
 curve_visible_write_edge :: proc(writer: ^Curve_Visible_Run_Writer, index: int, edge: Curve_Visible_Edge_Kind) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1068)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1068)
 
 Emit one classified source edge into preflighted projected run storage.
 
@@ -844,7 +844,7 @@ Emit one classified source edge into preflighted projected run storage.
 draw_cached_point_is_elevated :: proc(p: ^shapemodel.Shapes_Point_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L761)
 
 Return true when a cached point draw item belongs to the elevated layer.
 
@@ -856,7 +856,7 @@ Return true when a cached point draw item belongs to the elevated layer.
 draw_cached_polygon_is_elevated :: proc(state: ^core.Euclid_General_State, poly: ^shapemodel.Shapes_Polygon_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L767)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L767)
 
 Return true when any cached polygon vertex belongs to the elevated layer.
 
@@ -868,7 +868,7 @@ Return true when any cached polygon vertex belongs to the elevated layer.
 draw_encoded_basic_circle :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, item: ^shapemodel.Shapes_Circle_Draw, high: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L489)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L489)
 
 draw_encoded_basic_circle encodes one circle in its matching depth layer.
 
@@ -880,7 +880,7 @@ draw_encoded_basic_circle encodes one circle in its matching depth layer.
 draw_encoded_basic_curve :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, item: ^shapemodel.Shapes_Curve_Draw, high: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L503)
 
 draw_encoded_basic_curve encodes one curve in its matching depth layer.
 
@@ -892,7 +892,7 @@ draw_encoded_basic_curve encodes one curve in its matching depth layer.
 draw_encoded_basic_filled_circle :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, item: ^shapemodel.Shapes_Filled_Circle_Draw, high: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L496)
 
 draw_encoded_basic_filled_circle encodes one filled circle in its matching layer.
 
@@ -904,7 +904,7 @@ draw_encoded_basic_filled_circle encodes one filled circle in its matching layer
 draw_encoded_basic_label :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, item: ^shapemodel.Shapes_Label_Draw, high: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L456)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L456)
 
 draw_encoded_basic_label submits one world label through the atlas text path.
 
@@ -916,7 +916,7 @@ draw_encoded_basic_label submits one world label through the atlas text path.
 draw_encoded_basic_point :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, item: ^shapemodel.Shapes_Point_Draw, high: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L447)
 
 Render cached low-layer geometry items (labels, primitives, and polygons).
 
@@ -934,7 +934,7 @@ Returns:
 draw_encoded_basic_polygon :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, item: ^shapemodel.Shapes_Polygon_Draw, high: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L510)
 
 draw_encoded_basic_polygon encodes one polygon in its matching depth layer.
 
@@ -946,7 +946,7 @@ draw_encoded_basic_polygon encodes one polygon in its matching depth layer.
 draw_encoded_cached_basic_item :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, item: ^shapemodel.Shapes_Draw_Cache_Item, high: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L517)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L517)
 
 draw_encoded_cached_basic_item dispatches one item in a depth layer.
 
@@ -958,7 +958,7 @@ draw_encoded_cached_basic_item dispatches one item in a depth layer.
 draw_encoded_cached_basic_pass :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, high: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L544)
 
 draw_encoded_cached_basic_pass encodes points and lines in one depth layer.
 
@@ -970,7 +970,7 @@ draw_encoded_cached_basic_pass encodes points and lines in one depth layer.
 draw_encoded_cached_circle :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, circle: ^shapemodel.Shapes_Circle_Draw, keep_above: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2128)
 
 draw_encoded_cached_circle encodes one sampled projected circle or arc.
 
@@ -982,7 +982,7 @@ draw_encoded_cached_circle encodes one sampled projected circle or arc.
 draw_encoded_cached_circle_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, circle: ^shapemodel.Shapes_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2297)
 
 draw_encoded_cached_circle_shadow encodes sampled elevated arc shadows.
 
@@ -994,7 +994,7 @@ draw_encoded_cached_circle_shadow encodes sampled elevated arc shadows.
 draw_encoded_cached_curve :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, curve: ^shapemodel.Shapes_Curve_Draw, keep_above: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2078)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2078)
 
 draw_encoded_cached_curve encodes every z-clipped explicated curve run.
 
@@ -1006,7 +1006,7 @@ draw_encoded_cached_curve encodes every z-clipped explicated curve run.
 draw_encoded_cached_curve_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, curve: ^shapemodel.Shapes_Curve_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2254)
 
 draw_encoded_cached_curve_shadow encodes clipped curve shadows as visible runs.
 
@@ -1018,7 +1018,7 @@ draw_encoded_cached_curve_shadow encodes clipped curve shadows as visible runs.
 draw_encoded_cached_filled_circle :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, circle: ^shapemodel.Shapes_Filled_Circle_Draw, keep_above: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2150)
 
 draw_encoded_cached_filled_circle encodes one projected filled sector.
 
@@ -1030,7 +1030,7 @@ draw_encoded_cached_filled_circle encodes one projected filled sector.
 draw_encoded_cached_filled_circle_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, circle: ^shapemodel.Shapes_Filled_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2321)
 
 draw_encoded_cached_filled_circle_shadow encodes a projected filled shadow fan.
 
@@ -1042,7 +1042,7 @@ draw_encoded_cached_filled_circle_shadow encodes a projected filled shadow fan.
 draw_encoded_cached_line :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, line: ^shapemodel.Shapes_Line_Draw, keep_above: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1989)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1989)
 
 draw_encoded_cached_line encodes one visible z-clipped cached line fragment.
 
@@ -1054,7 +1054,7 @@ draw_encoded_cached_line encodes one visible z-clipped cached line fragment.
 draw_encoded_cached_line_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, line: ^shapemodel.Shapes_Line_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2222)
 
 draw_encoded_cached_line_shadow encodes one elevated line floor shadow.
 
@@ -1066,7 +1066,7 @@ draw_encoded_cached_line_shadow encodes one elevated line floor shadow.
 draw_encoded_cached_pen :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, pen: ^shapemodel.Shapes_Pen_Draw, compass_caster: ^shapemodel.Shapes_Compass_Draw = nil) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L700)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L700)
 
 draw_encoded_cached_pen restores one cached pen and its active-end indicator.
 
@@ -1078,7 +1078,7 @@ draw_encoded_cached_pen restores one cached pen and its active-end indicator.
 draw_encoded_cached_point :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, point: ^shapemodel.Shapes_Point_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1976)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1976)
 
 draw_encoded_cached_point encodes one projected cached point.
 
@@ -1090,7 +1090,7 @@ draw_encoded_cached_point encodes one projected cached point.
 draw_encoded_cached_point_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, point: ^shapemodel.Shapes_Point_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2207)
 
 draw_encoded_cached_point_shadow encodes one elevated point floor shadow.
 
@@ -1102,7 +1102,7 @@ draw_encoded_cached_point_shadow encodes one elevated point floor shadow.
 draw_encoded_cached_polygon :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, polygon: ^shapemodel.Shapes_Polygon_Draw, keep_above: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2172)
 
 draw_encoded_cached_polygon encodes authoritative cached polygon triangles.
 
@@ -1114,7 +1114,7 @@ draw_encoded_cached_polygon encodes authoritative cached polygon triangles.
 draw_encoded_cached_polygon_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, polygon: ^shapemodel.Shapes_Polygon_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2341)
 
 draw_encoded_cached_polygon_shadow encodes cached triangles at floor projection.
 
@@ -1126,7 +1126,7 @@ draw_encoded_cached_polygon_shadow encodes cached triangles at floor projection.
 draw_encoded_cached_shadow_pass :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L734)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L734)
 
 draw_encoded_cached_shadow_pass encodes ordinary floor shadows in cache order.
 
@@ -1138,7 +1138,7 @@ draw_encoded_cached_shadow_pass encodes ordinary floor shadows in cache order.
 draw_encoded_cached_tool_shadow_pass :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L939)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L939)
 
 draw_encoded_cached_tool_shadow_pass restores tool shadows in cache order.
 
@@ -1150,7 +1150,7 @@ draw_encoded_cached_tool_shadow_pass restores tool shadows in cache order.
 draw_encoded_compass :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, compass: ^shapemodel.Shapes_Compass_Draw, pen_caster: ^shapemodel.Shapes_Pen_Draw = nil) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L490)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L490)
 
 draw_encoded_compass emits active dot, ordered legs, and welded outside arc.
 
@@ -1162,7 +1162,7 @@ draw_encoded_compass emits active dot, ordered legs, and welded outside arc.
 draw_encoded_compass_arc :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, compass: ^shapemodel.Shapes_Compass_Draw, occluders: ^Tool_Brush_Occluder_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L342)
 
 draw_encoded_compass_arc emits the welded outside arc and leg intersections.
 
@@ -1174,7 +1174,7 @@ draw_encoded_compass_arc emits the welded outside arc and leg intersections.
 draw_encoded_compass_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, compass: ^shapemodel.Shapes_Compass_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L754)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L754)
 
 draw_encoded_compass_shadow preserves hinge ordering and outside-arc shadow.
 
@@ -1186,7 +1186,7 @@ draw_encoded_compass_shadow preserves hinge ordering and outside-arc shadow.
 draw_encoded_compass_shadow_arc :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, compass: ^shapemodel.Shapes_Compass_Draw, thickness, height: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L726)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L726)
 
 draw_encoded_compass_shadow_arc emits the sampled outside-arc shadow.
 
@@ -1198,7 +1198,7 @@ draw_encoded_compass_shadow_arc emits the sampled outside-arc shadow.
 draw_encoded_curve_visible_runs :: proc(encoder: ^native.Draw_Encoder, buffers: Curve_Visible_Run_Buffers, result: Curve_Visible_Run_Result, width: f32, draw_color: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2021)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2021)
 
 draw_encoded_curve_visible_runs submits topology-aware projected curve runs.
 
@@ -1210,7 +1210,7 @@ draw_encoded_curve_visible_runs submits topology-aware projected curve runs.
 draw_encoded_cycloid_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Cycloid_Tool_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L816)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L816)
 
 draw_encoded_cycloid_shadow emits rail, ring, and handle shadows.
 
@@ -1222,7 +1222,7 @@ draw_encoded_cycloid_shadow emits rail, ring, and handle shadows.
 draw_encoded_cycloid_tool :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Cycloid_Tool_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L158)
 
 draw_encoded_cycloid_tool emits its rail, rolling ring, and orientation handle.
 
@@ -1234,7 +1234,7 @@ draw_encoded_cycloid_tool emits its rail, rolling ring, and orientation handle.
 draw_encoded_drawing_surface :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L408)
 
 draw_encoded_drawing_surface encodes the projected plane and border triangles.
 
@@ -1246,7 +1246,7 @@ draw_encoded_drawing_surface encodes the projected plane and border triangles.
 draw_encoded_high_instrument :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, item: ^shapemodel.Shapes_Draw_Cache_Item, pen_receives_compass, compass_receives_pen: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L575)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L575)
 
 draw_encoded_high_instrument emits one tool with resolved interaction casters.
 
@@ -1258,7 +1258,7 @@ draw_encoded_high_instrument emits one tool with resolved interaction casters.
 draw_encoded_high_merged_item :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, cache: ^shapemodel.Shapes_Draw_Cache, index: int, ctx: ^High_Merged_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L611)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L611)
 
 draw_encoded_high_merged_item resolves guide deferral and polygon crossing.
 
@@ -1270,7 +1270,7 @@ draw_encoded_high_merged_item resolves guide deferral and polygon crossing.
 draw_encoded_high_regular :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, item: ^shapemodel.Shapes_Draw_Cache_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L568)
 
 draw_encoded_high_regular emits one non-tool item in the elevated layer.
 
@@ -1282,7 +1282,7 @@ draw_encoded_high_regular emits one non-tool item in the elevated layer.
 draw_encoded_hyperbola_pens :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Hyperbola_Tool_Draw, brush: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L247)
 
 Draw upright paired pens with the same flat active contacts as pen and compass.
 
@@ -1294,7 +1294,7 @@ Draw upright paired pens with the same flat active contacts as pen and compass.
 draw_encoded_hyperbola_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Hyperbola_Tool_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L888)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L888)
 
 Cast shadows for the hyperbola's fixed and moving rails and both carriages.
 
@@ -1306,7 +1306,7 @@ Cast shadows for the hyperbola's fixed and moving rails and both carriages.
 draw_encoded_hyperbola_tool :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Hyperbola_Tool_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L273)
 
 Draw three equal-width rails, a straight pivot, reference ticks, and upright pens.
 
@@ -1318,7 +1318,7 @@ Draw three equal-width rails, a straight pivot, reference ticks, and upright pen
 draw_encoded_parabola_guides :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Parabola_Tool_Draw, brush: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L207)
 
 Draw fixed and moving parabola guides separately from the articulated linkage.
 
@@ -1330,7 +1330,7 @@ Draw fixed and moving parabola guides separately from the articulated linkage.
 draw_encoded_parabola_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Parabola_Tool_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L842)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L842)
 
 Cast shadows for every physical member of the parabola instrument.
 
@@ -1342,7 +1342,7 @@ Cast shadows for every physical member of the parabola instrument.
 draw_encoded_parabola_tool :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Parabola_Tool_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L219)
 
 Draw the equal-link diamond with plain shared joints and an upright tracing pen.
 
@@ -1354,7 +1354,7 @@ Draw the equal-link diamond with plain shared joints and an upright tracing pen.
 draw_encoded_pen_crossing :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, crossing: ^Pen_Polygon_Crossing, compass_caster: ^shapemodel.Shapes_Compass_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L510)
 
 draw_encoded_pen_crossing preserves back, polygon, and front painter order.
 
@@ -1366,7 +1366,7 @@ draw_encoded_pen_crossing preserves back, polygon, and front painter order.
 draw_encoded_pen_fragment :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, draw: Pen_Fragment_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L540)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L540)
 
 draw_encoded_pen_fragment emits one crossing fragment with compass casters.
 
@@ -1378,7 +1378,7 @@ draw_encoded_pen_fragment emits one crossing fragment with compass casters.
 draw_encoded_pen_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, pen: ^shapemodel.Shapes_Pen_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L710)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L710)
 
 draw_encoded_pen_shadow emits the pen's ordinary floor shadow.
 
@@ -1390,7 +1390,7 @@ draw_encoded_pen_shadow emits the pen's ordinary floor shadow.
 draw_encoded_ring_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, center: geometry.Vector3, radius, thickness: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L689)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L689)
 
 draw_encoded_ring_shadow emits one segmented projected guide shadow.
 
@@ -1402,7 +1402,7 @@ draw_encoded_ring_shadow emits one segmented projected guide shadow.
 draw_encoded_shapes_high_merged_cached :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L640)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L640)
 
 draw_encoded_shapes_high_merged_cached preserves legacy elevated painter order.
 
@@ -1414,7 +1414,7 @@ draw_encoded_shapes_high_merged_cached preserves legacy elevated painter order.
 draw_encoded_split_triangle :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, triangle: [3]geometry.Vector3, keep_above: bool, draw_color: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split.odin#L44)
 
 Draw a filled triangle's selected half with the established lower-fragment attenuation.
 
@@ -1426,7 +1426,7 @@ Draw a filled triangle's selected half with the established lower-fragment atten
 draw_encoded_split_triangle_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, first, second, third: geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split.odin#L112)
 
 Project only an elevated filled triangle's surface-split shadow fragments.
 
@@ -1438,7 +1438,7 @@ Project only an elevated filled triangle's surface-split shadow fragments.
 draw_encoded_surface_shadow :: proc(encoder: ^native.Draw_Encoder, surface: worldmodel.Euclid_Drawing_Surface, scale: worldmodel.Iso_Scale) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow.odin#L45)
 
 draw_encoded_surface_shadow atomically admits the world-clipped shadow before the board.
 
@@ -1450,7 +1450,7 @@ draw_encoded_surface_shadow atomically admits the world-clipped shadow before th
 draw_encoded_tool_ring :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, draw: Tool_Ring_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L103)
 
 draw_encoded_tool_ring emits one shader-lit closed strip or line fallback.
 
@@ -1462,7 +1462,7 @@ draw_encoded_tool_ring emits one shader-lit closed strip or line fallback.
 draw_encoded_tool_segment :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, draw: Tool_Segment_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L631)
 
 draw_encoded_tool_segment emits one lit capsule or its native 2D fallback.
 
@@ -1474,7 +1474,7 @@ draw_encoded_tool_segment emits one lit capsule or its native 2D fallback.
 draw_encoded_tool_shadow_line :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, draw: Tool_Shadow_Line_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L671)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L671)
 
 draw_encoded_tool_shadow_line emits one projected floor-shadow segment.
 
@@ -1486,7 +1486,7 @@ draw_encoded_tool_shadow_line emits one projected floor-shadow segment.
 draw_encoded_tool_world_segment :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, endpoints: [2]geometry.Vector3, brush: f32, material: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L192)
 
 Project a physical instrument rail through the shared lit segment renderer.
 
@@ -1498,7 +1498,7 @@ Project a physical instrument rail through the shared lit segment renderer.
 draw_encoded_trochoid_shadow :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Trochoid_Tool_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L796)
 
 draw_encoded_trochoid_shadow emits both rings and handle shadows.
 
@@ -1510,7 +1510,7 @@ draw_encoded_trochoid_shadow emits both rings and handle shadows.
 draw_encoded_trochoid_tool :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, tool: ^shapemodel.Shapes_Trochoid_Tool_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L129)
 
 draw_encoded_trochoid_tool emits both rings and the orientation handle.
 
@@ -1522,7 +1522,7 @@ draw_encoded_trochoid_tool emits both rings and the orientation handle.
 draw_sampled_surface_curve :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, vertices: []geometry.Vector3, params: Surface_Curve_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split.odin#L69)
 
 Submit one sampled analytic outline through surface splitting before simplification.
 
@@ -1534,7 +1534,7 @@ Submit one sampled analytic outline through surface splitting before simplificat
 dust_atlas_set_pixel :: proc(pixels: []u8, x, y: int, alpha: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L33)
 
 dust_atlas_set_pixel writes one white RGBA8 coverage sample.
 
@@ -1546,7 +1546,7 @@ dust_atlas_set_pixel writes one white RGBA8 coverage sample.
 encode_formation_lights :: proc(draw: ^particlemodel.Formation_Draw_Order, visible: int, state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L261)
 
 encode_formation_lights appends ground light for white-hot formation leapers.
 
@@ -1558,7 +1558,7 @@ encode_formation_lights appends ground light for white-hot formation leapers.
 encode_formation_particles :: proc(ps: ^particlemodel.Particle_System, state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, texture: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L212)
 
 Encode active settling material back to front as one contiguous atlas submission.
 
@@ -1570,7 +1570,7 @@ Encode active settling material back to front as one contiguous atlas submission
 encode_low_particles :: proc(ps: ^particlemodel.Particle_System, state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, texture: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L174)
 
 encode_low_particles compacts low dust and emits one ordered custom draw.
 
@@ -1582,7 +1582,7 @@ encode_low_particles compacts low dust and emits one ordered custom draw.
 encode_mid_particles :: proc(ps: ^particlemodel.Particle_System, state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, texture: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L284)
 
 encode_mid_particles appends trail pigment, then leapers above it, as atlas quads.
 
@@ -1594,7 +1594,7 @@ encode_mid_particles appends trail pigment, then leapers above it, as atlas quad
 encoded_compass_active_dot :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, compass: ^shapemodel.Shapes_Compass_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L410)
 
 encoded_compass_active_dot emits the selected endpoint indicator.
 
@@ -1606,7 +1606,7 @@ encoded_compass_active_dot emits the selected endpoint indicator.
 encoded_compass_arc_fallback :: proc(encoder: ^native.Draw_Encoder, center: geometry.Vector3, basis: Compass_Top_Circle_Basis, draw: Compass_Arc_Draw, draw_color: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L299)
 
 encoded_compass_arc_fallback draws one butt-ended sampled outside arc.
 
@@ -1618,7 +1618,7 @@ encoded_compass_arc_fallback draws one butt-ended sampled outside arc.
 encoded_compass_arc_submit :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, submission: Compass_Arc_Submission) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L377)
 
 encoded_compass_arc_submit records one complete arc or its atomic fallback.
 
@@ -1630,7 +1630,7 @@ encoded_compass_arc_submit records one complete arc or its atomic fallback.
 encoded_compass_arc_vertices :: proc(samples: ^Compass_Arc_Samples, vertices: []native.Stroke_Vertex) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L324)
 
 encoded_compass_arc_vertices expands fixed arc samples into strip triangles.
 
@@ -1642,7 +1642,7 @@ encoded_compass_arc_vertices expands fixed arc samples into strip triangles.
 encoded_compass_context :: proc(state: ^core.Euclid_General_State, compass: ^shapemodel.Shapes_Compass_Draw, pen_caster: ^shapemodel.Shapes_Pen_Draw) -> Compass_Leg_Draw_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L460)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L460)
 
 encoded_compass_context builds projected legs and the optional pen caster.
 
@@ -1654,7 +1654,7 @@ encoded_compass_context builds projected legs and the optional pen caster.
 encoded_compass_leg :: proc(encoder: ^native.Draw_Encoder, ctx: ^Compass_Leg_Draw_Context, joint1_leg, sibling_occludes: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L432)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L432)
 
 encoded_compass_leg emits one ordered leg with relevant bounded casters.
 
@@ -1666,7 +1666,7 @@ encoded_compass_leg emits one ordered leg with relevant bounded casters.
 encoded_ring_fallback :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, draw: Tool_Ring_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L62)
 
 encoded_ring_fallback draws one projected ring with a closed colored polyline.
 
@@ -1678,7 +1678,7 @@ encoded_ring_fallback draws one projected ring with a closed colored polyline.
 encoded_ring_vertices :: proc(samples: ^Trochoid_Tool_Ring_Samples, vertices: []native.Stroke_Vertex) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L84)
 
 encoded_ring_vertices expands fixed projected samples into triangle vertices.
 
@@ -1690,7 +1690,7 @@ encoded_ring_vertices expands fixed projected samples into triangle vertices.
 encoded_shadow_color :: proc(avg_height: f32) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L666)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L666)
 
 encoded_shadow_color returns legacy height-attenuated black.
 
@@ -1702,7 +1702,7 @@ encoded_shadow_color returns legacy height-attenuated black.
 encoded_strip_color :: proc(uniforms: ^native.Stroke_Fragment_Uniforms, draw_color: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L52)
 
 encoded_strip_color sets the normalized strip material color and alpha.
 
@@ -1714,7 +1714,7 @@ encoded_strip_color sets the normalized strip material color and alpha.
 encoded_stroke_fragment_uniforms :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, p0, p1: geometry.Vector2, thickness: f32) -> native.Stroke_Fragment_Uniforms {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L567)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L567)
 
 encoded_stroke_fragment_uniforms builds one lit capsule's physical parameters.
 
@@ -1726,7 +1726,7 @@ encoded_stroke_fragment_uniforms builds one lit capsule's physical parameters.
 encoded_stroke_pack_occluders :: proc(uniforms: ^native.Stroke_Fragment_Uniforms, encoder: ^native.Draw_Encoder, ctx: ^Tool_Brush_Occluder_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L14)
 
 encoded_stroke_pack_occluders copies bounded physical-pixel caster records.
 
@@ -1738,7 +1738,7 @@ encoded_stroke_pack_occluders copies bounded physical-pixel caster records.
 encoded_stroke_strip_vertex :: proc(position, auxiliary: geometry.Vector2, tangent: geometry.Vector3, side: f32) -> native.Stroke_Vertex {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/tools.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/tools.odin#L40)
 
 encoded_stroke_strip_vertex packs tangent, side, depth, and parameter data.
 
@@ -1750,7 +1750,7 @@ encoded_stroke_strip_vertex packs tangent, side, depth, and parameter data.
 encoded_stroke_vertex :: proc(position: geometry.Vector2, draw_color: color.Color_RGBA8) -> native.Stroke_Vertex {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L593)
 
 encoded_stroke_vertex packs one capsule coverage vertex for stroke3d.vert.
 
@@ -1762,7 +1762,7 @@ encoded_stroke_vertex packs one capsule coverage vertex for stroke3d.vert.
 encoded_stroke_vertex_uniforms :: proc(encoder: ^native.Draw_Encoder) -> native.Stroke_Vertex_Uniforms {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L554)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L554)
 
 encoded_stroke_vertex_uniforms builds the logical-pixel clip transform.
 
@@ -1774,7 +1774,7 @@ encoded_stroke_vertex_uniforms builds the logical-pixel clip transform.
 encoded_tool_segment_emits_native_stroke :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L560)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L560)
 
 Verify one enabled tool segment emits a complete ordered stroke command.
 
@@ -1786,7 +1786,7 @@ Verify one enabled tool segment emits a complete ordered stroke command.
 encoded_tool_segment_vertices :: proc(encoder: ^native.Draw_Encoder, draw: Tool_Segment_Draw) -> [6]native.Stroke_Vertex {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L606)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L606)
 
 encoded_tool_segment_vertices builds the coverage quad for one tool segment.
 
@@ -1798,7 +1798,7 @@ encoded_tool_segment_vertices builds the coverage quad for one tool segment.
 find_cached_compass_item :: proc(cache: ^shapemodel.Shapes_Draw_Cache) -> (: shapemodel.Shapes_Compass_Draw, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1784)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1784)
 
 Find the first cached compass draw item in the merged cache.
 
@@ -1810,7 +1810,7 @@ Find the first cached compass draw item in the merged cache.
 find_cached_pen_item :: proc(cache: ^shapemodel.Shapes_Draw_Cache) -> (: shapemodel.Shapes_Pen_Draw, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1732)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1732)
 
 Find the first cached pen draw item in the merged cache.
 
@@ -1826,7 +1826,7 @@ Returns:
 find_cached_trochoid_tool_item :: proc(cache: ^shapemodel.Shapes_Draw_Cache) -> (: shapemodel.Shapes_Trochoid_Tool_Draw, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1758)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1758)
 
 Find the first cached trochoid-guide draw item in the merged cache.
 
@@ -1838,7 +1838,7 @@ Find the first cached trochoid-guide draw item in the merged cache.
 find_pen_crossing_polygon :: proc(state: ^core.Euclid_General_State, pen: ^shapemodel.Shapes_Pen_Draw, pen_index: int, out_crossing: ^Pen_Polygon_Crossing) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1809)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1809)
 
 Find one elevated polygon that crosses the given pen segment.
 
@@ -1850,7 +1850,7 @@ Find one elevated polygon that crosses the given pen segment.
 find_pen_polygon_crossing :: proc(state: ^core.Euclid_General_State, out_crossing: ^Pen_Polygon_Crossing) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1849)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1849)
 
 Find one pen/polygon crossing pair in current high merged cache items.
 
@@ -1862,7 +1862,7 @@ Find one pen/polygon crossing pair in current high merged cache items.
 formation_cached_label_draw :: proc(world: ^shapemodel.Shape_World, owner_entity: u64) -> (: shapemodel.Shapes_Label_Draw, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/formation_labels.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/formation_labels.odin#L133)
 
 Find the generation-matched cached label draw for one packed owner.
 
@@ -1874,7 +1874,7 @@ Find the generation-matched cached label draw for one packed owner.
 formation_label_draw_opacity :: proc(state: ^core.Euclid_General_State, item: ^shapemodel.Shapes_Label_Draw) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/formation_labels.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/formation_labels.odin#L149)
 
 Return one cached label draw's crisp ink opacity under its active formation.
 
@@ -1886,7 +1886,7 @@ Return one cached label draw's crisp ink opacity under its active formation.
 formation_label_signature :: proc(source: string, font_size: f32, revision: u32) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/formation_labels.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/formation_labels.odin#L121)
 
 Hash the label inputs that change glyph placement; anchors and zoom do not.
 
@@ -1898,7 +1898,7 @@ Hash the label inputs that change glyph placement; anchors and zoom do not.
 formation_label_signature_tracks_effective_font_size :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L38)
 
 Verify forming-label topology uses the same fitted font size as crisp labels.
 
@@ -1910,7 +1910,7 @@ Verify forming-label topology uses the same fitted font size as crisp labels.
 has_any_elevated_shadow_point :: proc(points: []geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L898)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L898)
 
 Return true when any cached point in one slice is above the drawing surface.
 
@@ -1922,7 +1922,7 @@ Return true when any cached point in one slice is above the drawing surface.
 hyperbola_test_pen_bodies :: proc(t: ^testing.T, state: ^core.Euclid_General_State, tool: ^shapemodel.Shapes_Hyperbola_Tool_Draw, draws: []native.Stroke_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L657)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L657)
 
 Check both physical pen segments remain at their carriages regardless of contact.
 
@@ -1934,7 +1934,7 @@ Check both physical pen segments remain at their carriages regardless of contact
 hyperbola_test_selected_contacts :: proc(t: ^testing.T, state: ^core.Euclid_General_State, tool: ^shapemodel.Shapes_Hyperbola_Tool_Draw, storage: native.Draw_Storage, paired_vertices: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L672)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L672)
 
 Compare contact geometry for selected tips while retaining the entire apparatus.
 
@@ -1946,7 +1946,7 @@ Compare contact geometry for selected tips while retaining the entire apparatus.
 hyperbola_tool_uses_straight_rods_and_flat_contacts :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L703)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L703)
 
 Verify the hyperbola uses eight rods and flat contacts instead of ring strokes.
 
@@ -1958,7 +1958,7 @@ Verify the hyperbola uses eight rods and flat contacts instead of ring strokes.
 initialize_native_dust_atlas :: proc(platform: ^native.Sdl_Platform, runtime: ^native.Sdl_Draw_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L125)
 
 initialize_native_dust_atlas publishes the fixed RGBA8 atlas synchronously.
 
@@ -1970,7 +1970,7 @@ initialize_native_dust_atlas publishes the fixed RGBA8 atlas synchronously.
 leaper_light_instance :: proc(source: Leaper_Light_Source, state: ^core.Euclid_General_State) -> native.Dust_Instance {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L245)
 
 leaper_light_instance places one warm light on the ground under a leaper.
 Higher hops spread the light wider and dimmer, roughly conserving its energy.
@@ -1983,7 +1983,7 @@ Higher hops spread the light wider and dimmer, roughly conserving its energy.
 low_dust_opacity :: proc(lifetime_progress: f32, authored_alpha: u8) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L117)
 
 low_dust_opacity combines lifetime fade, visual peak opacity, and authored alpha.
 
@@ -1995,7 +1995,7 @@ low_dust_opacity combines lifetime fade, visual peak opacity, and authored alpha
 make_cached_pen_occluders :: proc(state: ^core.Euclid_General_State, pen: ^shapemodel.Shapes_Pen_Draw, compass_caster: ^shapemodel.Shapes_Compass_Draw) -> Tool_Brush_Occluder_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L676)
 
 make_cached_pen_occluders prepares fitted brush footprints for one pen.
 
@@ -2007,7 +2007,7 @@ make_cached_pen_occluders prepares fitted brush footprints for one pen.
 make_compass_arc_occluders :: proc(leg1, leg2: Tool_Brush_Occluder) -> Tool_Brush_Occluder_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L344)
 
 Build the fixed leg slots consumed by arc attachment blending.
 
@@ -2019,7 +2019,7 @@ Build the fixed leg slots consumed by arc attachment blending.
 make_compass_arc_occluders_preserves_attachment_slots :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L959)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L959)
 
 Verify each physical leg retains its corresponding arc endpoint slot.
 
@@ -2031,7 +2031,7 @@ Verify each physical leg retains its corresponding arc endpoint slot.
 make_tool_brush_occluder :: proc(state: ^core.Euclid_General_State, p0, p1: geometry.Vector3, thickness: f32) -> Tool_Brush_Occluder {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L322)
 
 Build projected and view-space metadata for one world-space tool segment.
 
@@ -2043,7 +2043,7 @@ Build projected and view-space metadata for one world-space tool segment.
 parabola_tool_uses_straight_rods_and_flat_contact :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L605)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L605)
 
 Verify the parabola uses one moving guide, plain diamond joints, and a flat nib.
 
@@ -2055,7 +2055,7 @@ Verify the parabola uses one moving guide, plain diamond joints, and a flat nib.
 particles_test_hypocycloid_atlas_contours :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_test.odin#L20)
 
 Verify every generated atlas contour is normalized and complete.
 
@@ -2067,7 +2067,7 @@ Verify every generated atlas contour is normalized and complete.
 particles_test_low_dust_opacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_test.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_test.odin#L66)
 
 Verify low-dust opacity preserves the lifetime fade and authored alpha contract.
 
@@ -2079,7 +2079,7 @@ Verify low-dust opacity preserves the lifetime fade and authored alpha contract.
 particles_test_native_dust_abi :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_test.odin#L9)
 
 Verify native dust records retain the reflected two-slot ABI.
 
@@ -2091,7 +2091,7 @@ Verify native dust records retain the reflected two-slot ABI.
 particles_test_native_dust_atlas_pixels :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_test.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_test.odin#L33)
 
 Verify atlas generation produces transparent-white masks with fine edge coverage.
 
@@ -2103,7 +2103,7 @@ Verify atlas generation produces transparent-white masks with fine edge coverage
 pen_polygon_apply_bottom_bias :: proc(pen: ^shapemodel.Shapes_Pen_Draw, ctx: ^Pen_Polygon_Clip_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1575)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1575)
 
 Bias the nearer clip endpoint downward to stabilize front/back ordering.
 
@@ -2115,7 +2115,7 @@ Bias the nearer clip endpoint downward to stabilize front/back ordering.
 pen_polygon_clip_context :: proc(state: ^core.Euclid_General_State, pen: ^shapemodel.Shapes_Pen_Draw, polygon: ^shapemodel.Shapes_Polygon_Draw, ctx: ^Pen_Polygon_Clip_Context) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1545)
 
 Build the z=0-clipped segment and oriented polygon plane for one crossing test.
 
@@ -2133,7 +2133,7 @@ Returns:
 pen_polygon_measure_sides :: proc(ctx: ^Pen_Polygon_Clip_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1590)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1590)
 
 Measure signed distances and plane-side classification for both endpoints.
 
@@ -2145,7 +2145,7 @@ Measure signed distances and plane-side classification for both endpoints.
 pen_polygon_resolve_crossing_point :: proc(state: ^core.Euclid_General_State, polygon: ^shapemodel.Shapes_Polygon_Draw, ctx: ^Pen_Polygon_Clip_Context, out: ^geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1642)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1642)
 
 Resolve the unbiased plane-crossing point along the original segment.
 
@@ -2160,7 +2160,7 @@ Returns:
 pen_polygon_same_side_part :: proc(state: ^core.Euclid_General_State, polygon: ^shapemodel.Shapes_Polygon_Draw, ctx: ^Pen_Polygon_Clip_Context, crossing: ^Pen_Polygon_Crossing) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1607)
 
 Record the whole segment as front or back when both ends share one side.
 
@@ -2175,7 +2175,7 @@ Returns:
 pen_polygon_split_part :: proc(state: ^core.Euclid_General_State, polygon: ^shapemodel.Shapes_Polygon_Draw, ctx: ^Pen_Polygon_Clip_Context, crossing: ^Pen_Polygon_Crossing) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1676)
 
 Split the segment at its plane intersection into back and front parts.
 
@@ -2190,7 +2190,7 @@ Returns:
 plane_signed_distance :: proc(point, plane_point, plane_normal: geometry.Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1399)
 
 Compute signed distance from one point to one plane.
 
@@ -2202,7 +2202,7 @@ Compute signed distance from one point to one plane.
 point_in_polygon :: proc(point: geometry.Vector2, polygon: []geometry.Vector2) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles.odin#L18)
 
 point_in_polygon tests one point against a closed polygon by ray casting.
 
@@ -2214,7 +2214,7 @@ point_in_polygon tests one point against a closed polygon by ray casting.
 point_in_triangle :: proc(point, a, b, c: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1427)
 
 Return true when one 3D point lies inside one triangle using barycentric weights.
 
@@ -2226,7 +2226,7 @@ Return true when one 3D point lies inside one triangle using barycentric weights
 point_inside_polygon :: proc(state: ^core.Euclid_General_State, polygon: ^shapemodel.Shapes_Polygon_Draw, point: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1506)
 
 Return true when one point lies inside any cached triangle of one polygon.
 
@@ -2238,7 +2238,7 @@ Return true when one point lies inside any cached triangle of one polygon.
 polygon_plane :: proc(state: ^core.Euclid_General_State, polygon: ^shapemodel.Shapes_Polygon_Draw, plane_point, plane_normal: ^geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1462)
 
 Resolve one stable polygon plane from cached polygon triangles.
 
@@ -2250,7 +2250,7 @@ Resolve one stable polygon plane from cached polygon triangles.
 polygon_triangle_indices_valid :: proc(tri: shapemodel.Shapes_Polygon_Triangle, vertex_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1453)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1453)
 
 Validate that one polygon triangle's local indices are in range.
 
@@ -2262,7 +2262,7 @@ Validate that one polygon triangle's local indices are in range.
 prepare_formation_labels :: proc(ps: ^particlemodel.Particle_System, state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/formation_labels.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/formation_labels.odin#L26)
 
 Prepare label ink targets from the owner-matched label draws and reattach anchors.
 Missing draws or pending glyphs leave targets untouched; authored time never waits.
@@ -2275,7 +2275,7 @@ Missing draws or pending glyphs leave targets untouched; authored time never wai
 prepare_formation_targets :: proc(ps: ^particlemodel.Particle_System, state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L161)
 
 Prepare region, sweep, and label targets from the owner-matched draw cache.
 
@@ -2287,7 +2287,7 @@ Prepare region, sweep, and label targets from the owner-matched draw cache.
 prepare_one_formation_label :: proc(ps: ^particlemodel.Particle_System, state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, reveal_index: int, draw: shapemodel.Shapes_Label_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/formation_labels.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/formation_labels.odin#L52)
 
 Recollect one label's ink only when its source, revision, or font size changed.
 
@@ -2299,7 +2299,7 @@ Recollect one label's ink only when its source, revision, or font size changed.
 project_iso_points_batch_with_components :: proc(state: ^core.Euclid_General_State, params: Iso_Batch_Project_Params) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1939)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1939)
 
 Batch-project world points by first decomposing into x/y/z SoA component slices.
 
@@ -2318,7 +2318,7 @@ Returns:
 project_to_floor_shadow :: proc(p: geometry.Vector3, scale: worldmodel.Iso_Scale, floor_height: f32 = 0) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1877)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1877)
 
 Project along the scene light onto a horizontal receiver, normally z = 0.
 
@@ -2330,7 +2330,7 @@ Project along the scene light onto a horizontal receiver, normally z = 0.
 reduce_encoded_curve_runs :: proc(encoder: ^native.Draw_Encoder, buffers: Curve_Visible_Run_Buffers, result: ^Curve_Visible_Run_Result, width: f32, budget: Curve_Reduction_Budget) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L2047)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L2047)
 
 reduce_encoded_curve_runs compacts projected runs and records successful reduction.
 
@@ -2342,7 +2342,7 @@ reduce_encoded_curve_runs compacts projected runs and records successful reducti
 reduce_projected_curve_visible_runs :: proc(buffers: Curve_Visible_Run_Buffers, visible: Curve_Visible_Run_Result, width: f32, budget: Curve_Reduction_Budget) -> Curve_Reduction_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1343)
 
 reduce_projected_curve_visible_runs compacts every run without allocation.
 
@@ -2354,7 +2354,7 @@ reduce_projected_curve_visible_runs compacts every run without allocation.
 resolve_animation_authored_ink :: proc(state: ^core.Euclid_General_State, original: color.Color_RGBA8) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L303)
 
 resolve_animation_authored_ink reads live preferences without mutating cached colors.
 
@@ -2366,7 +2366,7 @@ resolve_animation_authored_ink reads live preferences without mutating cached co
 sample_dust_hypocycloid_points :: proc(points: []geometry.Vector2, k: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles.odin#L36)
 
 sample_dust_hypocycloid_points writes one normalized closed atlas contour.
 
@@ -2378,7 +2378,7 @@ sample_dust_hypocycloid_points writes one normalized closed atlas contour.
 segment_has_length :: proc(point0, point1: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1381)
 
 Return true when one segment has enough length to render reliably.
 
@@ -2390,7 +2390,7 @@ Return true when one segment has enough length to render reliably.
 segment_plane_intersection :: proc(point0, point1: geometry.Vector3, plane_point, plane_normal: geometry.Vector3, out: ^geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1405)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1405)
 
 Compute one segment/plane intersection point if the denominator is stable.
 
@@ -2402,7 +2402,7 @@ Compute one segment/plane intersection point if the denominator is stable.
 shadow_alpha_from_height :: proc(avg_height: f32) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L886)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L886)
 
 Compute shadow alpha attenuation from average object height.
 
@@ -2414,7 +2414,7 @@ Compute shadow alpha attenuation from average object height.
 shadow_clip_edge :: proc(input: Shadow_Clip_Polygon, edge: Shadow_Clip_Edge, inside, outside: ^Shadow_Clip_Polygon) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L70)
 
 shadow_clip_edge splits convex coverage into bounded interior and exterior pieces.
 
@@ -2426,7 +2426,7 @@ shadow_clip_edge splits convex coverage into bounded interior and exterior piece
 shadow_copy_board_pass :: proc(target, source: ^native.Draw_Encoder, receivers: Shadow_Receiver_Geometry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L181)
 
 shadow_copy_board_pass preserves the existing compact topology for on-board shadows.
 
@@ -2438,7 +2438,7 @@ shadow_copy_board_pass preserves the existing compact topology for on-board shad
 shadow_edge_distance :: proc(point, first, second: geometry.Vector2, winding: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L62)
 
 shadow_edge_distance classifies a screen point against one oriented board edge.
 
@@ -2450,7 +2450,7 @@ shadow_edge_distance classifies a screen point against one oriented board edge.
 shadow_ground_fragment :: proc(receivers: Shadow_Receiver_Geometry, polygon: Shadow_Clip_Polygon, mesh: ^Shadow_Fragment_Mesh) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L125)
 
 shadow_ground_fragment clips a shifted ground polygon against board occlusion.
 
@@ -2462,7 +2462,7 @@ shadow_ground_fragment clips a shifted ground polygon against board occlusion.
 shadow_mesh_append :: proc(mesh: ^Shadow_Fragment_Mesh, polygon: Shadow_Clip_Polygon) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L105)
 
 shadow_mesh_append triangulates one convex fragment into caller-owned storage.
 
@@ -2474,7 +2474,7 @@ shadow_mesh_append triangulates one convex fragment into caller-owned storage.
 shadow_partition_triangle :: proc(receivers: Shadow_Receiver_Geometry, triangle: [3]geometry.Vector2, mesh: ^Shadow_Fragment_Mesh) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L145)
 
 shadow_partition_triangle splits coverage onto the board and visible ground.
 
@@ -2486,7 +2486,7 @@ shadow_partition_triangle splits coverage onto the board and visible ground.
 shadow_point_is_elevated :: proc(point: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L893)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L893)
 
 Return true when one point should cast a floor shadow.
 
@@ -2498,7 +2498,7 @@ Return true when one point should cast a floor shadow.
 shadow_receiver_geometry :: proc(surface: worldmodel.Euclid_Drawing_Surface, scale: worldmodel.Iso_Scale) -> Shadow_Receiver_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L39)
 
 shadow_receiver_geometry resolves the outer board and the ground's light-ray offset.
 
@@ -2510,7 +2510,7 @@ shadow_receiver_geometry resolves the outer board and the ground's light-ray off
 shadow_receivers_capacity_failure_is_atomic :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L229)
 
 Verify insufficient destination storage rejects a split triangle observably.
 
@@ -2522,7 +2522,7 @@ Verify insufficient destination storage rejects a split triangle observably.
 shadow_receivers_clip_encoded_coverage :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L142)
 
 Verify stroke and point coverage split without extending across the receiver gap.
 
@@ -2534,7 +2534,7 @@ Verify stroke and point coverage split without extending across the receiver gap
 shadow_receivers_edges_and_windings :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L91)
 
 Verify partitioning conserves area across both board windings and all edges.
 
@@ -2546,7 +2546,7 @@ Verify partitioning conserves area across both board windings and all edges.
 shadow_receivers_expect_gap :: proc(t: ^testing.T, target: ^native.Draw_Encoder, tint: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L124)
 
 Check encoded coverage remains on the board or beyond the shifted ground gap.
 
@@ -2558,7 +2558,7 @@ Check encoded coverage remains on the board or beyond the shifted ground gap.
 shadow_receivers_ground_is_occluded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L51)
 
 Verify ground coverage hidden by the projected board is excluded after shifting.
 
@@ -2570,7 +2570,7 @@ Verify ground coverage hidden by the projected board is excluded after shifting.
 shadow_receivers_offset_matches_light :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L71)
 
 Verify the ground offset follows the same projection as the board shadow.
 
@@ -2582,7 +2582,7 @@ Verify the ground offset follows the same projection as the board shadow.
 shadow_receivers_partition_conserves_coverage :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L26)
 
 Verify finite-board clipping conserves coverage for triangles crossing every edge.
 
@@ -2594,7 +2594,7 @@ Verify finite-board clipping conserves coverage for triangles crossing every edg
 shadow_receivers_pen_fixture :: proc() -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L269)
 
 Allocate a pen-shadow fixture; its caller frees the returned state.
 
@@ -2606,7 +2606,7 @@ Allocate a pen-shadow fixture; its caller frees the returned state.
 shadow_receivers_pen_pass_crosses_board :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L298)
 
 Verify the actual pen shadow pass reaches both finite receivers.
 
@@ -2618,7 +2618,7 @@ Verify the actual pen shadow pass reaches both finite receivers.
 shadow_receivers_preserve_compact_board_pass :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L191)
 
 Verify all-on-board shadows retain the compact encoded topology and colors.
 
@@ -2630,7 +2630,7 @@ Verify all-on-board shadows retain the compact encoded topology and colors.
 shadow_receivers_preserve_mostly_board_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L357)
 
 Verify one crossing does not expand unrelated indexed circles into separate triangles.
 
@@ -2642,7 +2642,7 @@ Verify one crossing does not expand unrelated indexed circles into separate tria
 shadow_receivers_test_pen_pass :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L305)
 
 Encode the pen shadow and verify it reaches both board and ground receivers.
 
@@ -2654,7 +2654,7 @@ Encode the pen shadow and verify it reaches both board and ground receivers.
 shadow_receivers_test_pen_submit :: proc(t: ^testing.T, state: ^core.Euclid_General_State, source: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L325)
 
 Submit the pen pass to both receiver surfaces and verify board/ground coverage.
 
@@ -2666,7 +2666,7 @@ Submit the pen pass to both receiver surfaces and verify board/ground coverage.
 shadow_share_board_vertices :: proc(target, source: ^native.Draw_Encoder, receivers: Shadow_Receiver_Geometry) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L257)
 
 shadow_share_board_vertices preserves indexed topology for a mostly on-board pass.
 
@@ -2678,7 +2678,7 @@ shadow_share_board_vertices preserves indexed topology for a mostly on-board pas
 shadow_submit_fragment :: proc(target: ^native.Draw_Encoder, mesh: ^Shadow_Fragment_Mesh, tint: native.Draw_Vertex) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L217)
 
 shadow_submit_fragment atomically admits one source triangle's split coverage.
 
@@ -2690,7 +2690,7 @@ shadow_submit_fragment atomically admits one source triangle's split coverage.
 shadow_submit_receivers :: proc(target, source: ^native.Draw_Encoder, receivers: Shadow_Receiver_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L304)
 
 shadow_submit_receivers clips an encoded shadow pass while retaining painter order.
 
@@ -2702,7 +2702,7 @@ shadow_submit_receivers clips an encoded shadow pass while retaining painter ord
 shadow_submit_shared_triangle :: proc(target, source: ^native.Draw_Encoder, index: int, base: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L286)
 
 shadow_submit_shared_triangle appends one board triangle using copied source vertices.
 
@@ -2714,7 +2714,7 @@ shadow_submit_shared_triangle appends one board triangle using copied source ver
 shadow_test_mesh_area :: proc(mesh: ^Shadow_Fragment_Mesh) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers_test.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers_test.odin#L14)
 
 shadow_test_mesh_area sums the area of non-overlapping triangle fragments.
 
@@ -2726,7 +2726,7 @@ shadow_test_mesh_area sums the area of non-overlapping triangle fragments.
 shadow_to_screen :: proc(p: geometry.Vector3, state: ^core.Euclid_General_State) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1894)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1894)
 
 Project a floor-shadow point into 2D screen coordinates.
 
@@ -2738,7 +2738,7 @@ Project a floor-shadow point into 2D screen coordinates.
 shadow_triangle_on_board :: proc(source: ^native.Draw_Encoder, index: int, receivers: Shadow_Receiver_Geometry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L244)
 
 shadow_triangle_on_board classifies all three vertices of one encoded triangle.
 
@@ -2750,7 +2750,7 @@ shadow_triangle_on_board classifies all three vertices of one encoded triangle.
 shadow_vertex_on_board :: proc(receivers: Shadow_Receiver_Geometry, point: geometry.Vector2) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L169)
 
 shadow_vertex_on_board tests the complete projected board including its border.
 
@@ -2762,7 +2762,7 @@ shadow_vertex_on_board tests the complete projected board including its border.
 split_test_area :: proc(vertices: []geometry.Vector3) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split_test.odin#L10)
 
 Measure a clipped polygon's oriented area vector without projection.
 
@@ -2774,7 +2774,7 @@ Measure a clipped polygon's oriented area vector without projection.
 surface_shadow_encoder_is_bounded_and_atomic :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow_test.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow_test.odin#L91)
 
 Verify shadow admission preserves clipping and rejects insufficient space atomically.
 
@@ -2786,7 +2786,7 @@ Verify shadow admission preserves clipping and rejects insufficient space atomic
 surface_shadow_follows_animation_light :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow_test.odin#L22)
 
 Verify the shadow follows scene light below the board without changing ordinary shadows.
 
@@ -2798,7 +2798,7 @@ Verify the shadow follows scene light below the board without changing ordinary 
 surface_shadow_mesh_is_filled_feathered_and_fitted :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow_test.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow_test.odin#L64)
 
 Verify fixed welded rings fade monotonically, fill the center, and scale with the board.
 
@@ -2810,7 +2810,7 @@ Verify fixed welded rings fade monotonically, fill the center, and scale with th
 surface_shadow_test_surface :: proc() -> worldmodel.Euclid_Drawing_Surface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow_test.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow_test.odin#L11)
 
 surface_shadow_test_surface supplies the full bordered board without application state.
 
@@ -2822,7 +2822,7 @@ surface_shadow_test_surface supplies the full bordered board without application
 surface_shadow_vertical_fallback :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow_test.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow_test.odin#L50)
 
 Verify vertical fallback still separates the board and its lower receiving plane.
 
@@ -2834,7 +2834,7 @@ Verify vertical fallback still separates the board and its lower receiving plane
 surface_split_tilted_circle_preserves_both_halves :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split_test.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split_test.odin#L52)
 
 Verify a tilted analytic circle keeps both crossing runs and bounded chord error.
 
@@ -2846,7 +2846,7 @@ Verify a tilted analytic circle keeps both crossing runs and bounded chord error
 surface_split_triangle :: proc(first, second, third: geometry.Vector3, keep_above: bool, output: ^[4]geometry.Vector3) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split.odin#L20)
 
 Split a triangle into a bounded convex polygon in one z=0 halfspace.
 
@@ -2858,7 +2858,7 @@ Split a triangle into a bounded convex polygon in one z=0 halfspace.
 surface_split_triangle_conserves_oriented_area :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split_test.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split_test.odin#L21)
 
 Verify both halves conserve area and winding with bounded, plane-valid vertices.
 
@@ -2870,7 +2870,7 @@ Verify both halves conserve area and winding with bounded, plane-valid vertices.
 tool_brush_interaction_receivers :: proc(pen_draw_index, compass_index: int) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L394)
 
 Resolve which tool receives interaction shadows from cache draw order.
 
@@ -2882,7 +2882,7 @@ Resolve which tool receives interaction shadows from cache draw order.
 tool_brush_interaction_receivers_follow_cache_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L865)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L865)
 
 Verify only the earlier cached tool receives shadows from the later tool.
 
@@ -2894,7 +2894,7 @@ Verify only the earlier cached tool receives shadows from the later tool.
 tool_brush_light_to_view :: proc(light, view_right, view_up, view_forward: geometry.Vector3) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L856)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L856)
 
 Transform one world-space direction into the orthonormal isometric view basis.
 
@@ -2909,7 +2909,7 @@ Returns:
 tool_brush_light_to_view_preserves_basis_and_length :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L891)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L891)
 
 Verify the orthonormal view transform maps its basis and preserves length.
 
@@ -2921,7 +2921,7 @@ Verify the orthonormal view transform maps its basis and preserves length.
 tool_brush_occluder_overlap_accounts_for_caster_thickness :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L798)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L798)
 
 Verify caster thickness expands the interaction reach conservatively.
 
@@ -2933,7 +2933,7 @@ Verify caster thickness expands the interaction reach conservatively.
 tool_brush_occluder_overlap_respects_expanded_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L774)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L774)
 
 Verify nearby and distant tool segments are classified by expanded bounds.
 
@@ -2945,7 +2945,7 @@ Verify nearby and distant tool segments are classified by expanded bounds.
 tool_brush_occluder_overlaps :: proc(receiver, caster: Tool_Brush_Occluder) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L353)
 
 Return true when a caster can affect the receiving segment in screen space.
 
@@ -2957,7 +2957,7 @@ Return true when a caster can affect the receiving segment in screen space.
 tool_brush_view_depth :: proc(point, view_forward: geometry.Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L316)
 
 Return canonical view depth, with larger values closer to the camera.
 
@@ -2969,7 +2969,7 @@ Return canonical view depth, with larger values closer to the camera.
 tool_brush_view_depth_uses_larger_as_closer :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L922)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L922)
 
 Verify canonical depth increases toward the camera and opposes the old sort key.
 
@@ -2981,7 +2981,7 @@ Verify canonical depth increases toward the camera and opposes the old sort key.
 tool_plane_side :: proc(distance: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1388)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1388)
 
 Classify one plane distance with tool-front priority in near-equal cases.
 
@@ -2993,7 +2993,7 @@ Classify one plane distance with tool-front priority in near-equal cases.
 trochoid_tool_always_draws_below_compass :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L881)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L881)
 
 Verify the guide is deferred only when depth sorting placed it above the compass.
 
@@ -3005,7 +3005,7 @@ Verify the guide is deferred only when depth sorting placed it above the compass
 trochoid_tool_defers_to_compass :: proc(guide_index, compass_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L402)
 
 Return whether a depth-sorted guide must move immediately before the compass.
 
@@ -3017,7 +3017,7 @@ Return whether a depth-sorted guide must move immediately before the compass.
 trochoid_tool_ring_point :: proc(center: geometry.Vector3, radius, angle: f32) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L778)
 
 Return one planar world-space point on a guide ring.
 
@@ -3029,7 +3029,7 @@ Return one planar world-space point on a guide ring.
 trochoid_tool_ring_sampling_is_closed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry_test.odin#L759)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry_test.odin#L759)
 
 Verify guide ring sampling closes exactly at one full turn.
 
@@ -3041,7 +3041,7 @@ Verify guide ring sampling closes exactly at one full turn.
 z_split_clip_segment_halfspace :: proc(point0, point1: geometry.Vector3, keep_above: bool, out0, out1: ^geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L943)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L943)
 
 Clip one segment against either z<=0 or z>0 halfspace.
 
@@ -3053,7 +3053,7 @@ Clip one segment against either z<=0 or z>0 halfspace.
 z_split_intersection_with_plane :: proc(point0, point1: geometry.Vector3) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L930)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L930)
 
 Compute one segment intersection point against the z=0 plane.
 
@@ -3065,7 +3065,7 @@ Compute one segment intersection point against the z=0 plane.
 z_split_lower_fragment_color :: proc(draw_color: color.Color_RGBA8) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L1373)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L1373)
 
 Apply 0.25x alpha attenuation for lower z-split fragments.
 
@@ -3077,7 +3077,7 @@ Apply 0.25x alpha attenuation for lower z-split fragments.
 z_split_point_in_halfspace :: proc(point: geometry.Vector3, keep_above: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L920)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L920)
 
 Return true when one point belongs to the selected z-halfspace.
 
@@ -3089,7 +3089,7 @@ Return true when one point belongs to the selected z-halfspace.
 z_split_sign :: proc(z: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L909)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L909)
 
 Classify one z value against the split plane using a symmetric epsilon dead-zone.
 
@@ -3103,7 +3103,7 @@ Classify one z value against the split plane using a symmetric epsilon dead-zone
 Circle_Arc_Geometry :: struct {center: geometry.Vector3, sweep_delta: f32, radius: f32, start_theta: f32, orientation: quaternion128}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L154)
 
 Circle/arc geometry shared by draw and shadow passes.
 
@@ -3115,7 +3115,7 @@ Circle/arc geometry shared by draw and shadow passes.
 Compass_Arc_Draw :: struct {state: ^core.Euclid_General_State, brush_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L254)
 
 Draw inputs for one compass outside-arc segment.
 
@@ -3127,7 +3127,7 @@ Draw inputs for one compass outside-arc segment.
 Compass_Arc_Samples :: struct {tangents_view: [COMPASS_TOPCIRCLE_VECTORS]geometry.Vector3, left: [COMPASS_TOPCIRCLE_VECTORS]geometry.Vector2, right: [COMPASS_TOPCIRCLE_VECTORS]geometry.Vector2, auxiliary: [COMPASS_TOPCIRCLE_VECTORS]geometry.Vector2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L260)
 
 Fixed arc samples shared by strip geometry and intersection metadata.
 
@@ -3139,7 +3139,7 @@ Fixed arc samples shared by strip geometry and intersection metadata.
 Compass_Leg_Draw_Context :: struct {state: ^core.Euclid_General_State, comp: ^shapemodel.Shapes_Compass_Draw, c0, c1, c2: geometry.Vector2, leg1, leg2: Tool_Brush_Occluder, pen_occluder: Tool_Brush_Occluder, has_pen_occluder: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L276)
 
 Cached geometry and optional pen occluder used to draw both compass legs.
 
@@ -3151,7 +3151,7 @@ Cached geometry and optional pen occluder used to draw both compass legs.
 Compass_Top_Circle_Basis :: struct {u: geometry.Vector3, v: geometry.Vector3, radius: f32, theta_out: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L246)
 
 Shared basis for the compass top-circle arc that lies outside the swing angle.
 
@@ -3163,7 +3163,7 @@ Shared basis for the compass top-circle arc that lies outside the swing angle.
 Curve_Reduction_Budget :: struct {center_error: f32, stroke_error: f32, miter_limit: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L191)
 
 Define logical-pixel error limits for deterministic projected reduction.
 
@@ -3175,7 +3175,7 @@ Define logical-pixel error limits for deterministic projected reduction.
 Curve_Reduction_Result :: struct {candidate_count: int, retained_count: int, ok: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L198)
 
 Report bounded candidate and retained counts after projected reduction.
 
@@ -3187,7 +3187,7 @@ Report bounded candidate and retained counts after projected reduction.
 Curve_Visible_Run :: struct {first_point: int, point_count: int, topology: shapemodel.Curve_Topology}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L170)
 
 Locate one contiguous projected curve run in caller-owned bounded storage.
 
@@ -3199,7 +3199,7 @@ Locate one contiguous projected curve run in caller-owned bounded storage.
 Curve_Visible_Run_Buffers :: struct {points: []geometry.Vector2, kinds: []shapemodel.Curve_Point_Kind, runs: []Curve_Visible_Run}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L177)
 
 Group caller-owned outputs used to build clipped projected curve runs.
 
@@ -3211,7 +3211,7 @@ Group caller-owned outputs used to build clipped projected curve runs.
 Curve_Visible_Run_Counts :: struct {point_count: int, run_count: int, unchanged: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L212)
 
 Hold exact visible-run capacity requirements before output mutation.
 
@@ -3223,7 +3223,7 @@ Hold exact visible-run capacity requirements before output mutation.
 Curve_Visible_Run_Input :: struct {scale: worldmodel.Iso_Scale, points: []geometry.Vector3, kinds: []shapemodel.Curve_Point_Kind, topology: shapemodel.Curve_Topology, keep_above: bool, shadow: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L219)
 
 Group source geometry and projection policy for one visible-run build.
 
@@ -3235,7 +3235,7 @@ Group source geometry and projection policy for one visible-run build.
 Curve_Visible_Run_Result :: struct {point_count: int, run_count: int, ok: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L184)
 
 Report the initialized output prefixes from one visible-run build.
 
@@ -3247,7 +3247,7 @@ Report the initialized output prefixes from one visible-run build.
 Curve_Visible_Run_Writer :: struct {input: Curve_Visible_Run_Input, buffers: Curve_Visible_Run_Buffers, point_count: int, run_count: int, run_start: int, active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L236)
 
 Hold bounded write state while contiguous visible runs are assembled.
 
@@ -3259,7 +3259,7 @@ Hold bounded write state while contiguous visible runs are assembled.
 Formation_Label_Preparation :: struct {anchors: [particlemodel.MAX_FORMATION_REVEALS]geometry.Vector3, ready: [particlemodel.MAX_FORMATION_REVEALS]bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/formation_labels.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/formation_labels.odin#L19)
 
 Own one display frame's current label anchors for every active label reveal.
 
@@ -3271,7 +3271,7 @@ Own one display frame's current label anchors for every active label reveal.
 High_Merged_Draw_Context :: struct {crossing: Pen_Polygon_Crossing, has_crossing: bool, defer_guide: bool, guide_index: int, compass_index: int, pen_receives_compass: bool, compass_receives_pen: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L127)
 
 Hold resolved ordering decisions for one merged-layer draw pass.
 
@@ -3283,7 +3283,7 @@ Hold resolved ordering decisions for one merged-layer draw pass.
 Iso_Batch_Project_Params :: struct {world_points: []geometry.Vector3, xs, ys, zs: []f32, out: []geometry.Vector2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L163)
 
 Batch world points plus their SoA scratch and output slices.
 
@@ -3295,7 +3295,7 @@ Batch world points plus their SoA scratch and output slices.
 Leaper_Light_Source :: struct {position: geometry.Vector3, offset: geometry.Vector2, diameter, light, lift: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/particles_encoder.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/particles_encoder.odin#L26)
 
 Leaper_Light_Source describes one leaper's world position, screen offset, sprite
 diameter, light intensity, and hop lift above its ground point.
@@ -3308,7 +3308,7 @@ diameter, light intensity, and hop lift above its ground point.
 Pen_Polygon_Clip_Context :: struct {stage0_start: geometry.Vector3, stage0_end: geometry.Vector3, clip_start: geometry.Vector3, clip_end: geometry.Vector3, plane_point: geometry.Vector3, plane_normal: geometry.Vector3, raw_distance0: f32, raw_distance1: f32, side0: int, side1: int, on_plane0: bool, on_plane1: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L138)
 
 Plane-clipping context for one pen segment against one polygon plane.
 
@@ -3320,7 +3320,7 @@ Plane-clipping context for one pen segment against one polygon plane.
 Shadow_Clip_Edge :: struct {first, second: geometry.Vector2, winding: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L27)
 
 Shadow_Clip_Edge selects the interior halfspace of one projected board edge.
 
@@ -3332,7 +3332,7 @@ Shadow_Clip_Edge selects the interior halfspace of one projected board edge.
 Shadow_Clip_Polygon :: struct {points: [SHADOW_CLIP_VERTEX_CAPACITY]geometry.Vector2, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L21)
 
 Shadow_Clip_Polygon contains one bounded convex coverage fragment.
 
@@ -3344,7 +3344,7 @@ Shadow_Clip_Polygon contains one bounded convex coverage fragment.
 Shadow_Fragment_Mesh :: struct {points: [SHADOW_FRAGMENT_VERTEX_CAPACITY]geometry.Vector2, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L33)
 
 Shadow_Fragment_Mesh stores independent triangles from one source triangle.
 
@@ -3356,7 +3356,7 @@ Shadow_Fragment_Mesh stores independent triangles from one source triangle.
 Shadow_Receiver_Geometry :: struct {board: [4]geometry.Vector2, winding: f32, ground_offset: geometry.Vector2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/shadow_receivers.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/shadow_receivers.odin#L14)
 
 Shadow_Receiver_Geometry describes the projected board and the lower-plane offset.
 
@@ -3368,7 +3368,7 @@ Shadow_Receiver_Geometry describes the projected board and the lower-plane offse
 Surface_Curve_Draw_Params :: struct {topology: shapemodel.Curve_Topology, keep_above: bool, width: f32, color: color.Color_RGBA8, shadow: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_split.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_split.odin#L11)
 
 Describe one sampled outline's topology, depth pass, and ink or shadow treatment.
 
@@ -3380,7 +3380,7 @@ Describe one sampled outline's topology, depth pass, and ink or shadow treatment
 Surface_Shadow_Mesh :: struct {vertices: [native.DRAW_SHADOW_VERTEX_COUNT]native.Draw_Vertex, indices: [SURFACE_SHADOW_INDEX_COUNT]u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/surface_shadow.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/surface_shadow.odin#L12)
 
 Surface_Shadow_Mesh is frame-local fixed storage; no shadow heap or GPU resource is owned.
 
@@ -3392,7 +3392,7 @@ Surface_Shadow_Mesh is frame-local fixed storage; no shadow heap or GPU resource
 Tool_Brush_Occluder :: struct {p0: geometry.Vector2, p1: geometry.Vector2, thickness: f32, depth0: f32, depth1: f32, tangent: geometry.Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L286)
 
 One projected tool segment used as bounded shadow context.
 
@@ -3404,7 +3404,7 @@ One projected tool segment used as bounded shadow context.
 Tool_Brush_Occluder_Context :: struct {occluders: [worldmodel.MAX_TOOL_BRUSH_OCCLUDERS]Tool_Brush_Occluder, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L296)
 
 Allocation-free occluders uploaded for one receiving tool segment.
 
@@ -3416,6 +3416,6 @@ Allocation-free occluders uploaded for one receiving tool segment.
 Trochoid_Tool_Ring_Samples :: struct {tangents_view: [TROCHOID_TOOL_RING_VECTORS]geometry.Vector3, left: [TROCHOID_TOOL_RING_VECTORS]geometry.Vector2, right: [TROCHOID_TOOL_RING_VECTORS]geometry.Vector2, auxiliary: [TROCHOID_TOOL_RING_VECTORS]geometry.Vector2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/world/geometry.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/world/geometry.odin#L268)
 
 Hold one closed guide ring's projected strip samples.

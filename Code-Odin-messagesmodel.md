@@ -2,11 +2,11 @@
 
 # Odin Package `messagesmodel`
 
-Source: [`src/view/messages/model`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/messages/model)
+Source: [`src/view/messages/model`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/messages/model)
 
 ## Source Files
 
-- [`src/view/messages/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/messages/model/model.odin)
+- [`src/view/messages/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/messages/model/model.odin)
 
 ## Structs
 
@@ -18,6 +18,6 @@ Source: [`src/view/messages/model`](https://github.com/derekshoneycutt/Euclid/bl
 Label_Cache :: struct {shell_message_generation: u64, shell_message_bytes: [content.CONTENT_MESSAGE_CAPACITY][128]u8, shell_message_lengths: [content.CONTENT_MESSAGE_CAPACITY]u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/messages/model/model.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/messages/model/model.odin#L6)
 
 Label_Cache owns bounded display-lifetime copies of one content generation's labels.

@@ -2,16 +2,16 @@
 
 # Odin Package `termhiststore`
 
-Source: [`src/persistence/userdata/history`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history)
+Source: [`src/persistence/userdata/history`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history)
 
 ## Source Files
 
-- [`src/persistence/userdata/history/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin)
-- [`src/persistence/userdata/history/search.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin)
-- [`src/persistence/userdata/history/search_callback.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_callback.odin)
-- [`src/persistence/userdata/history/search_lifetime.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_lifetime.odin)
-- [`src/persistence/userdata/history/search_ranges.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_ranges.odin)
-- [`src/persistence/userdata/history/store.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin)
+- [`src/persistence/userdata/history/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin)
+- [`src/persistence/userdata/history/search.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin)
+- [`src/persistence/userdata/history/search_callback.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_callback.odin)
+- [`src/persistence/userdata/history/search_lifetime.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_lifetime.odin)
+- [`src/persistence/userdata/history/search_ranges.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_ranges.odin)
+- [`src/persistence/userdata/history/store.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin)
 
 ## Constants
 
@@ -23,7 +23,7 @@ Source: [`src/persistence/userdata/history`](https://github.com/derekshoneycutt/
 HISTORY_SEARCH_PREFIX_BYTES :: HISTORY_SEARCH_SUMMARY_MAX_BYTES + 4
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L15)
 
 Four lookahead bytes distinguish a cluster boundary at the summary byte limit.
 
@@ -35,7 +35,7 @@ Four lookahead bytes distinguish a cluster boundary at the summary byte limit.
 HISTORY_SEARCH_QUERY_MAX_BYTES :: 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L112)
 
 Search bounds are bytes and matching result rows, not execution-time limits.
 
@@ -49,7 +49,7 @@ Search bounds are bytes and matching result rows, not execution-time limits.
 History_Clear_Outcome :: enum u8 {Failed, Cleared}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L84)
 
 History_Clear_Outcome distinguishes a committed deletion from failure.
 
@@ -61,7 +61,7 @@ History_Clear_Outcome distinguishes a committed deletion from failure.
 History_Read_Outcome :: enum u8 {Failed, Found, Not_Found, Boundary}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L96)
 
 History_Read_Outcome distinguishes a row, an absent identity, and a boundary.
 
@@ -73,7 +73,7 @@ History_Read_Outcome distinguishes a row, an absent identity, and a boundary.
 History_Record_Scope :: enum u8 {Session, Persistent}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L10)
 
 History_Record is the stable metadata stored for one submitted source.
 
@@ -85,7 +85,7 @@ History_Record is the stable metadata stored for one submitted source.
 History_Search_Direction :: enum u8 {Older, Newer}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L117)
 
 An invalid cursor starts Older at the newest end, or Newer at the oldest end.
 
@@ -97,7 +97,7 @@ An invalid cursor starts Older at the newest end, or Newer at the oldest end.
 History_Store_Error_Kind :: enum u8 {None, Invalid_State, Invalid_Argument, Integer_Range, Capacity, Invalid_Data, Conflict, Sqlite, Search, Cancelled}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L44)
 
 History_Store_Error_Kind classifies rejected input and SQLite failures.
 
@@ -109,7 +109,7 @@ History_Store_Error_Kind classifies rejected input and SQLite failures.
 History_Write_Outcome :: enum u8 {Failed, Stored, Updated, Conflict}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L67)
 
 History_Write_Outcome distinguishes a committed mutation from failure or conflict.
 
@@ -123,7 +123,7 @@ History_Write_Outcome distinguishes a committed mutation from failure or conflic
 history_search_native_error :: proc(result: termhistsearch.Search_Result) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_callback.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_callback.odin#L95)
 
 Translate match failures without treating cancellation or resource exhaustion as no-match.
 
@@ -135,7 +135,7 @@ Translate match failures without treating cancellation or resource exhaustion as
 history_search_sql_callback :: proc(call: ^sqlite.Function_Context, count: c.int, values: [^]^sqlite.Value) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_callback.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_callback.odin#L39)
 
 Validate the execution identity before borrowing SQLite source for native matching.
 
@@ -147,7 +147,7 @@ Validate the execution identity before borrowing SQLite source for native matchi
 history_search_sql_destroy :: proc(user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_callback.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_callback.odin#L33)
 
 SQLite calls this exactly once on native failure, replacement, unregister, or close.
 
@@ -159,7 +159,7 @@ SQLite calls this exactly once on native failure, replacement, unregister, or cl
 history_search_sql_fail :: proc(adapter: ^History_Search_Adapter, call: ^sqlite.Function_Context, failure: History_Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_callback.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_callback.odin#L78)
 
 Keep native causes outside SQLite's generic callback error and abort the statement.
 
@@ -171,7 +171,7 @@ Keep native causes outside SQLite's generic callback error and abort the stateme
 history_search_sql_progress :: proc(user_data: rawptr) -> c.int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_callback.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_callback.odin#L105)
 
 Observe the same atomic token as PCRE2 and preserve the prior progress owner's cadence.
 
@@ -183,7 +183,7 @@ Observe the same atomic token as PCRE2 and preserve the prior progress owner's c
 history_store_admit_search :: proc(store: ^History_Store, request: History_Search_Request) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_lifetime.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_lifetime.odin#L10)
 
 Compile only at admission; a retained identity cannot silently change its query.
 Zero identity supports synchronous store clients, keyed by their exact query bytes.
@@ -196,7 +196,7 @@ Zero identity supports synchronous store clients, keyed by their exact query byt
 history_store_begin_search_execution :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_lifetime.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_lifetime.odin#L80)
 
 Bind one exclusive execution and chain the tracked connection progress owner.
 
@@ -208,7 +208,7 @@ Bind one exclusive execution and chain the tracked connection progress owner.
 history_store_begin_statement :: proc(statement: ^sqlite.Statement) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1213)
 
 Reset a statement before binding the next operation's parameters.
 
@@ -220,7 +220,7 @@ Reset a statement before binding the next operation's parameters.
 history_store_bind_persistent_record :: proc(statement: ^sqlite.Statement, record: History_Record, source: string) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L449)
 
 Bind durable row fields with the stable explicit evaluation-mode mapping.
 
@@ -232,7 +232,7 @@ Bind durable row fields with the stable explicit evaluation-mode mapping.
 history_store_bind_record :: proc(statement: ^sqlite.Statement, record: History_Record, source: string) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1190)
 
 Bind one validated record and its exact source bytes.
 
@@ -244,7 +244,7 @@ Bind one validated record and its exact source bytes.
 history_store_bind_search :: proc(store: ^History_Store, statement: ^sqlite.Statement, request: History_Search_Request, row_capacity: int) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L159)
 
 Bind sparse session slots and the complete combined cursor using the same ABI.
 
@@ -256,7 +256,7 @@ Bind sparse session slots and the complete combined cursor using the same ABI.
 history_store_cancel_search :: proc(store: ^History_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_lifetime.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_lifetime.odin#L131)
 
 Cancellation is the only store field a display owner may touch during execution.
 
@@ -268,7 +268,7 @@ Cancellation is the only store field a display owner may touch during execution.
 history_store_clear :: proc(store: ^History_Store) -> History_Clear_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L858)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L858)
 
 Delete all durable and session rows without changing prompt state.
 
@@ -280,7 +280,7 @@ Delete all durable and session rows without changing prompt state.
 history_store_column_error :: proc(failure: sqlite.Error) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1267)
 
 Map column capacity and malformed typed data to explicit store errors.
 
@@ -292,7 +292,7 @@ Map column capacity and malformed typed data to explicit store errors.
 history_store_combined_latest :: proc(store: ^History_Store, destination: []u8) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L797)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L797)
 
 Read the newest row from the ordered union without loading either source list.
 
@@ -304,7 +304,7 @@ Read the newest row from the ordered union without loading either source list.
 history_store_combined_newer :: proc(store: ^History_Store, cursor: History_Browse_Cursor, destination: []u8) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L789)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L789)
 
 Read the closest newer record from the ordered union of session and saved rows.
 
@@ -316,7 +316,7 @@ Read the closest newer record from the ordered union of session and saved rows.
 history_store_combined_older :: proc(store: ^History_Store, cursor: History_Browse_Cursor, destination: []u8) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L781)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L781)
 
 Read the closest older record from the ordered union of session and saved rows.
 
@@ -328,7 +328,7 @@ Read the closest older record from the ordered union of session and saved rows.
 history_store_compile_search :: proc(store: ^History_Store, request: History_Search_Request) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_lifetime.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_lifetime.odin#L40)
 
 Replace a retired search and retain either its compiled resources or admission failure.
 
@@ -340,7 +340,7 @@ Replace a retired search and retain either its compiled resources or admission f
 history_store_complete_update :: proc(statement: ^sqlite.Statement, status: sqlite.Step_Status, failure: History_Store_Error) -> History_Write_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L693)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L693)
 
 Finish one expected-revision update and require exactly one returned identity.
 
@@ -352,7 +352,7 @@ Finish one expected-revision update and require exactly one returned identity.
 history_store_decode_row :: proc(statement: ^sqlite.Statement, destination: []u8) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L985)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L985)
 
 Decode one SQLite row and copy source bytes before the statement is reset.
 
@@ -364,7 +364,7 @@ Decode one SQLite row and copy source bytes before the statement is reset.
 history_store_decode_row_metadata :: proc(statement: ^sqlite.Statement) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1007)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1007)
 
 Decode and validate all non-source columns for one history row.
 
@@ -376,7 +376,7 @@ Decode and validate all non-source columns for one history row.
 history_store_destroy :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L256)
 
 Finalize every prepared statement without closing or clearing the borrowed connection.
 
@@ -388,7 +388,7 @@ Finalize every prepared statement without closing or clearing the borrowed conne
 history_store_durable_table_exists :: proc(connection: ^sqlite.Connection) -> (: bool, : History_Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L209)
 
 Detect the durable user-data table without requiring a writable main database.
 
@@ -400,7 +400,7 @@ Detect the durable user-data table without requiring a writable main database.
 history_store_end_search_execution :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_lifetime.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_lifetime.odin#L119)
 
 Detach after statement reset, before releasing exclusive connection admission.
 
@@ -412,7 +412,7 @@ Detach after statement reset, before releasing exclusive connection admission.
 history_store_error_from_sqlite :: proc(failure: sqlite.Error) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1284)
 
 Translate one SQLite substrate error without discarding its native details.
 
@@ -424,7 +424,7 @@ Translate one SQLite substrate error without discarding its native details.
 history_store_execute_search_page :: proc(store: ^History_Store, request: History_Search_Request, rows: []History_Candidate_Summary, summaries: []u8) -> History_Search_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L78)
 
 Keep the statement reset inside the active callback/progress scope on every path.
 
@@ -436,7 +436,7 @@ Keep the statement reset inside the active callback/progress scope on every path
 history_store_execute_sql :: proc(connection: ^sqlite.Connection, sql: string) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L69)
 
 Prepare and execute one fixed SQL string through typed substrate calls.
 
@@ -448,7 +448,7 @@ Prepare and execute one fixed SQL string through typed substrate calls.
 history_store_execute_statement :: proc(statement: ^sqlite.Statement) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L889)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L889)
 
 Execute one prepared no-parameter mutation and reset it for reuse.
 
@@ -460,7 +460,7 @@ Execute one prepared no-parameter mutation and reset it for reuse.
 history_store_finalize_one :: proc(statement: ^sqlite.Statement, first_failure: ^sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L312)
 
 Finalize one live statement while preserving the first error from cleanup.
 
@@ -472,7 +472,7 @@ Finalize one live statement while preserving the first error from cleanup.
 history_store_finalize_statements :: proc(store: ^History_Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L284)
 
 Finalize each live statement and retain the first cleanup failure.
 
@@ -484,7 +484,7 @@ Finalize each live statement and retain the first cleanup failure.
 history_store_get_by_id :: proc(store: ^History_Store, submission_id: u64, destination: []u8) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L724)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L724)
 
 Read one row by identity, returning a copied source and metadata.
 
@@ -496,7 +496,7 @@ Read one row by identity, returning a copied source and metadata.
 history_store_get_persistent_by_id :: proc(store: ^History_Store, persistent_entry_id: u64, destination: []u8) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L737)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L737)
 
 Read one durable row by stable database identity.
 
@@ -508,7 +508,7 @@ Read one durable row by stable database identity.
 history_store_has_statements :: proc(store: ^History_Store) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L325)
 
 Check whether a failed initialization left any native statements to finalize.
 
@@ -520,7 +520,7 @@ Check whether a failed initialization left any native statements to finalize.
 history_store_init :: proc(store: ^History_Store, connection: ^sqlite.Connection) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L26)
 
 Initialize the connection-local TEMP table and prepare all store-owned statements.
 
@@ -532,7 +532,7 @@ Initialize the connection-local TEMP table and prepare all store-owned statement
 history_store_insert :: proc(store: ^History_Store, record: History_Record, source: string) -> History_Write_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L345)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L345)
 
 Insert one exact source record without taking ownership of its input bytes.
 
@@ -544,7 +544,7 @@ Insert one exact source record without taking ownership of its input bytes.
 history_store_insert_linked_session_row :: proc(store: ^History_Store, record: History_Record, persistent_id: u64, source: string) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L506)
 
 Insert the TEMP representation with its durable duplicate-suppression identity.
 
@@ -556,7 +556,7 @@ Insert the TEMP representation with its durable duplicate-suppression identity.
 history_store_insert_persistent :: proc(store: ^History_Store, record: History_Record, source: string) -> History_Write_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L392)
 
 Insert a durable record and its linked session row as one connection transaction.
 
@@ -568,7 +568,7 @@ Insert a durable record and its linked session row as one connection transaction
 history_store_insert_persistent_row :: proc(store: ^History_Store, record: History_Record, source: string) -> (: u64, : History_Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L434)
 
 Insert one durable source and copy its stable database identity before reset.
 
@@ -580,7 +580,7 @@ Insert one durable source and copy its stable database identity before reset.
 history_store_match_ranges :: proc(store: ^History_Store, identity: u64, source: string) -> History_Match_Ranges {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_ranges.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_ranges.odin#L6)
 
 Evaluate presentation ranges only against the retained query, never recompile or filter.
 
@@ -592,7 +592,7 @@ Evaluate presentation ranges only against the retained query, never recompile or
 history_store_mode_from_i64 :: proc(value: i64) -> (: protocol.Evaluation_Mode, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1174)
 
 Decode an SQLite mode integer without accepting unknown enum values.
 
@@ -604,7 +604,7 @@ Decode an SQLite mode integer without accepting unknown enum values.
 history_store_mode_to_i64 :: proc(mode: protocol.Evaluation_Mode) -> i64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1159)
 
 Encode the stable database contract independently from enum declaration order.
 
@@ -616,7 +616,7 @@ Encode the stable database contract independently from enum declaration order.
 history_store_mode_valid :: proc(mode: protocol.Evaluation_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1150)
 
 Accept only protocol modes with defined Terminal history semantics.
 
@@ -628,7 +628,7 @@ Accept only protocol modes with defined Terminal history semantics.
 history_store_newer :: proc(store: ^History_Store, submission_id: u64, destination: []u8) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L768)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L768)
 
 Read the closest newer record using the submission sequence as order.
 
@@ -640,7 +640,7 @@ Read the closest newer record using the submission sequence as order.
 history_store_older :: proc(store: ^History_Store, submission_id: u64, destination: []u8) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L755)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L755)
 
 Read the closest older record using the submission sequence as order.
 
@@ -652,7 +652,7 @@ Read the closest older record using the submission sequence as order.
 history_store_prepare :: proc(store: ^History_Store, statement: ^sqlite.Statement, sql: string) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L245)
 
 Prepare one static SQL file through the shared typed SQLite substrate.
 
@@ -664,7 +664,7 @@ Prepare one static SQL file through the shared typed SQLite substrate.
 history_store_prepare_all :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L92)
 
 Prepare each fixed query, stopping at the first failure for ordered cleanup.
 
@@ -676,7 +676,7 @@ Prepare each fixed query, stopping at the first failure for ordered cleanup.
 history_store_prepare_combined_browse_statements :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L180)
 
 Prepare cross-scope browsing statements, which require both schemas.
 
@@ -688,7 +688,7 @@ Prepare cross-scope browsing statements, which require both schemas.
 history_store_prepare_delete_statements :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L197)
 
 Prepare transactional clear statements for both database scopes.
 
@@ -700,7 +700,7 @@ Prepare transactional clear statements for both database scopes.
 history_store_prepare_persistent_row_statements :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L158)
 
 Prepare durable insert, continuation, and identity-read statements.
 
@@ -712,7 +712,7 @@ Prepare durable insert, continuation, and identity-read statements.
 history_store_prepare_persistent_statements :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L132)
 
 Prepare durable operations only when the admitted main database owns the table.
 
@@ -724,7 +724,7 @@ Prepare durable operations only when the admitted main database owns the table.
 history_store_prepare_search_combined :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L30)
 
 Prepare combined search only after durable-table admission.
 
@@ -736,7 +736,7 @@ Prepare combined search only after durable-table admission.
 history_store_prepare_search_session :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L18)
 
 Prepare session search without referencing the optional durable schema.
 
@@ -748,7 +748,7 @@ Prepare session search without referencing the optional durable schema.
 history_store_prepare_session_statements :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L105)
 
 Prepare session-only statements before probing for the optional durable schema.
 
@@ -760,7 +760,7 @@ Prepare session-only statements before probing for the optional durable schema.
 history_store_read_combined :: proc(store: ^History_Store, statement: ^sqlite.Statement, cursor: History_Browse_Cursor, destination: []u8) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L819)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L819)
 
 Bind one tuple cursor and decode the next unique combined record.
 
@@ -772,7 +772,7 @@ Bind one tuple cursor and decode the next unique combined record.
 history_store_read_failure :: proc(failure: History_Store_Error) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1331)
 
 Wrap a failed read without returning success-shaped metadata.
 
@@ -784,7 +784,7 @@ Wrap a failed read without returning success-shaped metadata.
 history_store_read_one :: proc(store: ^History_Store, statement: ^sqlite.Statement, submission_id: u64, destination: []u8, empty_outcome: History_Read_Outcome) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L917)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L917)
 
 Bind an identity, copy a single row, and reset its prepared query.
 
@@ -796,7 +796,7 @@ Bind an identity, copy a single row, and reset its prepared query.
 history_store_read_statement_row :: proc(statement: ^sqlite.Statement, destination: []u8, empty_outcome: History_Read_Outcome) -> History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L951)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L951)
 
 Decode an optional single row and require the query to finish after that row.
 
@@ -808,7 +808,7 @@ Decode an optional single row and require the query to finish after that row.
 history_store_ready :: proc(store: ^History_Store) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1312)
 
 Verify a store is initialized and still borrows a live connection.
 
@@ -820,7 +820,7 @@ Verify a store is initialized and still borrows a live connection.
 history_store_record_from_values :: proc(values: [9]i64, mode: protocol.Evaluation_Mode, scope: History_Record_Scope) -> History_Record {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1044)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1044)
 
 Convert the nine validated SQL integer columns into a typed record.
 
@@ -832,7 +832,7 @@ Convert the nine validated SQL integer columns into a typed record.
 history_store_register_search :: proc(store: ^History_Store) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_callback.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_callback.odin#L10)
 
 Register the stable store child; SQLite owns the destructor notification, not its memory.
 
@@ -844,7 +844,7 @@ Register the stable store child; SQLite owns the destructor notification, not it
 history_store_reset_after :: proc(statement: ^sqlite.Statement, failure: History_Store_Error) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1223)
 
 Reset an operation statement while preserving its primary failure.
 
@@ -856,7 +856,7 @@ Reset an operation statement while preserving its primary failure.
 history_store_reset_search_cancel :: proc(store: ^History_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_lifetime.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_lifetime.odin#L136)
 
 Reset cancellation only at the joined boundary before submitting a new execution.
 
@@ -868,7 +868,7 @@ Reset cancellation only at the joined boundary before submitting a new execution
 history_store_retire_search :: proc(store: ^History_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_lifetime.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_lifetime.odin#L71)
 
 Retire native handles only after the statement and any worker borrows have joined.
 
@@ -880,7 +880,7 @@ Retire native handles only after the statement and any worker borrows have joine
 history_store_rollback :: proc(store: ^History_Store, failure: History_Store_Error) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L905)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L905)
 
 Roll back an active mutation while preserving its original failure.
 
@@ -892,7 +892,7 @@ Roll back an active mutation while preserving its original failure.
 history_store_scope_from_i64 :: proc(value: i64) -> (: History_Record_Scope, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1071)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1071)
 
 Decode only the two scopes represented by the combined store query.
 
@@ -904,7 +904,7 @@ Decode only the two scopes represented by the combined store query.
 history_store_scope_to_i64 :: proc(scope: History_Record_Scope) -> i64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1060)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1060)
 
 Encode the fixed scope tie-break order used by combined browsing.
 
@@ -916,7 +916,7 @@ Encode the fixed scope tie-break order used by combined browsing.
 history_store_search :: proc(store: ^History_Store, request: History_Search_Request, rows: []History_Candidate_Summary, summaries: []u8) -> History_Search_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L44)
 
 Execute one SQL-filtered page on the exclusively borrowed SQLite connection.
 SQLite may allocate; native output is written only into caller-owned slices.
@@ -930,7 +930,7 @@ Reset releases the statement before return. Failed output must not be published.
 history_store_search_consume :: proc(statement: ^sqlite.Statement, rows: []History_Candidate_Summary, summaries: []u8, result: ^History_Search_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L222)
 
 Validate matching row metadata and advance only after its summary has been copied.
 
@@ -942,7 +942,7 @@ Validate matching row metadata and advance only after its summary has been copie
 history_store_search_copy_summary :: proc(statement: ^sqlite.Statement, row: History_Read_Result, rows: []History_Candidate_Summary, summaries: []u8, result: ^History_Search_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L247)
 
 Copy only a bounded prefix, clipping complete graphemes without modifying source.
 
@@ -954,7 +954,7 @@ Copy only a bounded prefix, clipping complete graphemes without modifying source
 history_store_search_page :: proc(statement: ^sqlite.Statement, request: History_Search_Request, rows: []History_Candidate_Summary, summaries: []u8) -> History_Search_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L191)
 
 Read one extra matching row for truthful exhaustion, without consuming that row.
 
@@ -966,7 +966,7 @@ Read one extra matching row for truthful exhaustion, without consuming that row.
 history_store_search_statement :: proc(store: ^History_Store, request: History_Search_Request) -> ^sqlite.Statement {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L149)
 
 Select fixed SQL by direction and visibility; no query text becomes SQL.
 
@@ -978,7 +978,7 @@ Select fixed SQL by direction and visibility; no query text becomes SQL.
 history_store_sqlite_error_is_clear :: proc(failure: sqlite.Error) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1307)
 
 Return whether one substrate error represents success.
 
@@ -990,7 +990,7 @@ Return whether one substrate error represents success.
 history_store_step :: proc(statement: ^sqlite.Statement) -> (: sqlite.Step_Status, : History_Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1238)
 
 Advance a statement and translate substrate outcomes into store errors.
 
@@ -1002,7 +1002,7 @@ Advance a statement and translate substrate outcomes into store errors.
 history_store_step_returned_identity :: proc(statement: ^sqlite.Statement) -> (: u64, : History_Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L469)
 
 Copy one RETURNING identity before advancing and resetting its statement.
 
@@ -1014,7 +1014,7 @@ Copy one RETURNING identity before advancing and resetting its statement.
 history_store_unregister_search :: proc(store: ^History_Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search_lifetime.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search_lifetime.odin#L141)
 
 Unregister before the stable store child can die; never manually invoke its destructor.
 
@@ -1026,7 +1026,7 @@ Unregister before the stable store child can die; never manually invoke its dest
 history_store_update_expected :: proc(store: ^History_Store, request: History_Update_Request) -> History_Write_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L543)
 
 Update source and mode only when the stored revision matches the caller's expectation.
 
@@ -1038,7 +1038,7 @@ Update source and mode only when the stored revision matches the caller's expect
 history_store_update_persistent_pair :: proc(store: ^History_Store, request: History_Update_Request) -> History_Write_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L600)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L600)
 
 Commit a linked continuation only after both expected-revision writes succeed.
 
@@ -1050,7 +1050,7 @@ Commit a linked continuation only after both expected-revision writes succeed.
 history_store_update_persistent_row :: proc(store: ^History_Store, request: History_Update_Request) -> History_Write_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L639)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L639)
 
 Update the durable continuation only when its expected revision still matches.
 
@@ -1062,7 +1062,7 @@ Update the durable continuation only when its expected revision still matches.
 history_store_update_result_failure :: proc(result: History_Write_Result) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L625)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L625)
 
 Convert a conditional update outcome to the transaction's error contract.
 
@@ -1074,7 +1074,7 @@ Convert a conditional update outcome to the transaction's error contract.
 history_store_update_row :: proc(store: ^History_Store, request: History_Update_Request) -> History_Write_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L666)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L666)
 
 Execute the conditional update and distinguish a revision conflict from SQLite failure.
 
@@ -1086,7 +1086,7 @@ Execute the conditional update and distinguish a revision conflict from SQLite f
 history_store_validate_generation :: proc(value: u64) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1120)
 
 Reject zero or out-of-range terminal generations.
 
@@ -1098,7 +1098,7 @@ Reject zero or out-of-range terminal generations.
 history_store_validate_identity :: proc(value: u64) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1105)
 
 Reject zero or out-of-range launch-local identifiers.
 
@@ -1110,7 +1110,7 @@ Reject zero or out-of-range launch-local identifiers.
 history_store_validate_record :: proc(record: History_Record) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1083)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1083)
 
 Validate an insert record before narrowing its unsigned fields to SQLite integers.
 
@@ -1122,7 +1122,7 @@ Validate an insert record before narrowing its unsigned fields to SQLite integer
 history_store_validate_revision :: proc(value: u64) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1135)
 
 Reject zero or out-of-range source revisions.
 
@@ -1134,7 +1134,7 @@ Reject zero or out-of-range source revisions.
 history_store_validate_search :: proc(store: ^History_Store, request: History_Search_Request, row_capacity: int) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L104)
 
 Validate admission, cursor narrowing, and explicit per-operation work bounds.
 
@@ -1146,7 +1146,7 @@ Validate admission, cursor narrowing, and explicit per-operation work bounds.
 history_store_validate_search_cursor :: proc(request: History_Search_Request) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/search.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/search.odin#L132)
 
 Reject invalid or cross-policy cursor positions rather than restarting silently.
 
@@ -1158,7 +1158,7 @@ Reject invalid or cross-policy cursor positions rather than restarting silently.
 history_store_validate_update_request :: proc(request: History_Update_Request) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L571)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L571)
 
 Validate the stable session and durable identities plus the revision transition.
 
@@ -1170,7 +1170,7 @@ Validate the stable session and durable identities plus the revision transition.
 history_store_write_failure :: proc(failure: History_Store_Error) -> History_Write_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1318)
 
 Wrap a failed write in its typed outcome.
 
@@ -1182,7 +1182,7 @@ Wrap a failed write in its typed outcome.
 sqlite_bind_i64 :: proc(statement: ^sqlite.Statement, index: int, value: i64) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1253)
 
 Convert a statement binding error into the store's typed error contract.
 
@@ -1194,7 +1194,7 @@ Convert a statement binding error into the store's typed error contract.
 sqlite_bind_text :: proc(statement: ^sqlite.Statement, index: int, value: string) -> History_Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/store.odin#L1260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/store.odin#L1260)
 
 Bind exact UTF-8 source bytes and translate any substrate failure.
 
@@ -1208,7 +1208,7 @@ Bind exact UTF-8 source bytes and translate any substrate failure.
 History_Admitted_Search :: struct {identity: u64, admitted: bool, failure: History_Store_Error, query: [HISTORY_SEARCH_QUERY_MAX_BYTES]u8, query_length: int, plan: termhistsearch.Search_Plan, workspace: termhistsearch.Search_Workspace, compile_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L206)
 
 One worker-admitted search retains compiled resources across pages and range requests.
 
@@ -1220,7 +1220,7 @@ One worker-admitted search retains compiled resources across pages and range req
 History_Browse_Cursor :: struct {submitted_at_unix_ms: i64, scope: History_Record_Scope, source_id: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L27)
 
 History_Browse_Cursor is the deterministic cross-scope ordering position.
 
@@ -1232,7 +1232,7 @@ History_Browse_Cursor is the deterministic cross-scope ordering position.
 History_Candidate_Summary :: struct {record: History_Record, source_length: int, summary_offset: int, summary_length: int, summary_clipped: bool, matches: History_Row_Matches}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L135)
 
 Summary offsets borrow the caller's byte destination, never SQLite column storage.
 Source is an unflattened, uninterpreted grapheme-safe prefix, not recall text.
@@ -1245,7 +1245,7 @@ Source is an unflattened, uninterpreted grapheme-safe prefix, not recall text.
 History_Clear_Result :: struct {outcome: History_Clear_Outcome, failure: History_Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L90)
 
 History_Clear_Result reports whether both scopes were cleared transactionally.
 
@@ -1257,7 +1257,7 @@ History_Clear_Result reports whether both scopes were cleared transactionally.
 History_Match_Ranges :: struct {ranges: [termhistsearch.HISTORY_SEARCH_RANGE_MAX]termhistsearch.Search_Range, count: int, failure: History_Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L152)
 
 Bounded presentation output; a failure publishes no authoritative partial emphasis.
 
@@ -1269,7 +1269,7 @@ Bounded presentation output; a failure publishes no authoritative partial emphas
 History_Read_Result :: struct {outcome: History_Read_Outcome, record: History_Record, source_length: int, failure: History_Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L104)
 
 History_Read_Result returns copied source length and metadata without owning text.
 
@@ -1281,7 +1281,7 @@ History_Read_Result returns copied source length and metadata without owning tex
 History_Row_Matches :: struct {offset: int, count: int, failure: History_Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L145)
 
 Row decoration borrows the joined page's packed bounded range storage.
 
@@ -1293,7 +1293,7 @@ Row decoration borrows the joined page's packed bounded range storage.
 History_Search_Adapter :: struct {saved_context: runtime.Context, registered: bool, active: ^History_Admitted_Search, cancel: ^pcre2.Cancel_Token, failure: History_Store_Error, previous_progress: sqlite.Progress_Handler, progress_interval: int, progress_ticks: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L219)
 
 Registration borrows this stable store child until SQLite invokes its destructor.
 Execution, progress, and callback source borrows end before connection release.
@@ -1306,7 +1306,7 @@ Execution, progress, and callback source borrows end before connection release.
 History_Search_Request :: struct {query: string, search_identity: u64, direction: History_Search_Direction, cursor: History_Browse_Cursor, cursor_valid: bool, include_persistent: bool, result_limit: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L123)
 
 Search reuses the browse tuple; session-only order uses only its session source_id.
 
@@ -1318,7 +1318,7 @@ Search reuses the browse tuple; session-only order uses only its session source_
 History_Search_Result :: struct {outcome: History_Search_Outcome, row_count: int, summary_bytes: int, cursor: History_Browse_Cursor, cursor_valid: bool, exhausted: bool, output_full: bool, failure: History_Store_Error, skipped_regex_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L165)
 
 Only row_count and summary_bytes are published on success. SQL lookahead reports
 exhaustion. Byte pressure leaves the unconsumed matching row beyond the cursor.
@@ -1331,7 +1331,7 @@ exhaustion. Byte pressure leaves the unconsumed matching row beyond the cursor.
 History_Store :: struct {connection: ^sqlite.Connection, insert: sqlite.Statement, insert_persistent: sqlite.Statement, insert_linked_session: sqlite.Statement, update: sqlite.Statement, update_persistent: sqlite.Statement, get_by_id: sqlite.Statement, get_persistent_by_id: sqlite.Statement, older: sqlite.Statement, newer: sqlite.Statement, combined_older: sqlite.Statement, combined_newer: sqlite.Statement, combined_latest: sqlite.Statement, search_older: sqlite.Statement, search_newer: sqlite.Statement, search_combined_older: sqlite.Statement, search_combined_newer: sqlite.Statement, delete_persistent: sqlite.Statement, delete_session: sqlite.Statement, durable_available: bool, initialized: bool, search: History_Admitted_Search, search_adapter: History_Search_Adapter, search_cancel: pcre2.Cancel_Token}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L178)
 
 History_Store owns prepared statements while borrowing the caller's connection.
 
@@ -1343,7 +1343,7 @@ History_Store owns prepared statements while borrowing the caller's connection.
 History_Store_Error :: struct {kind: History_Store_Error_Kind, sqlite_error: sqlite.Error, cleanup_error: sqlite.Error, search_error: termhistsearch.Search_Error, engine_error: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L58)
 
 History_Store_Error retains SQLite detail and any cleanup failure.
 
@@ -1355,7 +1355,7 @@ History_Store_Error retains SQLite detail and any cleanup failure.
 History_Update_Request :: struct {submission_id: u64, persistent_entry_id: u64, expected_revision: u64, new_revision: u64, mode: protocol.Evaluation_Mode, source: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L34)
 
 History_Update_Request groups one expected-revision continuation mutation.
 
@@ -1367,6 +1367,6 @@ History_Update_Request groups one expected-revision continuation mutation.
 History_Write_Result :: struct {outcome: History_Write_Outcome, persistent_entry_id: u64, failure: History_Store_Error, persistence_failed: bool, persistence_failure: History_Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/model.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/model.odin#L75)
 
 History_Write_Result reports one insert or expected-revision update.

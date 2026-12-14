@@ -259,8 +259,8 @@ it.
 | Actor runtime and policy types | `src/julia/policy.jl`, `src/julia/policy/` |
 | Evaluation adapter and streaming output | `src/julia/eval.jl`, `src/julia/eval/` |
 | Completion | `src/julia/eval/completion.jl` |
-| Julia syntax and face resolution | [`eval/highlighting.jl`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/eval/highlighting.jl) |
-| Session highlighting actor | [`policy/highlighting_service.jl`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/policy/highlighting_service.jl) |
+| Julia syntax and face resolution | [`eval/highlighting.jl`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/eval/highlighting.jl) |
+| Session highlighting actor | [`policy/highlighting_service.jl`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/policy/highlighting_service.jl) |
 | Shell interpolation | `src/julia/interpolation.jl` |
 | Public terminal capabilities and process API | `src/julia/terminal.jl` |
 | Euclid drawing helpers | `src/julia/euclidrepl.jl` |
@@ -273,8 +273,8 @@ it.
 | --- | --- |
 | Display orchestration and Julia publication | `src/view/terminal/service/terminal_service.odin` |
 | Terminal state, editing, selection, and rendering | `src/view/terminal/` |
-| Source highlighting requests and history cache | [`highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/highlighting.odin), [`highlighting_history.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/highlighting_history.odin) |
-| Native source-style rendering | [`highlighting_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/highlighting_render.odin) |
+| Source highlighting requests and history cache | [`highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/highlighting.odin), [`highlighting_history.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/highlighting_history.odin) |
+| Native source-style rendering | [`highlighting_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/highlighting_render.odin) |
 | Input polling and physical-key encoding | `src/view/input/` |
 | VT interpreter and response generation | `src/terminal/emulator/` |
 | Primary, alternate, and scrollback grids | `src/terminal/grid/` |
@@ -497,26 +497,26 @@ Persistence is opt-in, and disabling it retains saved rows without exposing them
 
 Start here:
 
-- [History runtime](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/history_runtime.odin):
+- [History runtime](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/history_runtime.odin):
   scheduling, persistence visibility, recall, and shutdown.
-- [History store](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/):
+- [History store](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/):
   TEMP/durable SQLite records, native condition search adapters, keyset pages,
   and store tests. SQL and native translation live together; the user-store root
   remains responsible for creating and migrating the durable history schema.
-- [History explorer](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/history_explorer.odin) and
-  [async transport](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/history_explorer_runtime.odin):
+- [History explorer](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/history_explorer.odin) and
+  [async transport](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/history_explorer_runtime.odin):
   isolated query editing, preview, cancellation, and recall without evaluation.
-- [Explorer UI](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/terminal/history_explorer.odin):
+- [Explorer UI](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/terminal/history_explorer.odin):
   layout, rendering, pointer input, and accessibility.
-- [Draft editor](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/termhist.odin) and
-  [undo](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/undo.odin): unsent source and edit history.
-- [Interaction acceptance](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/terminal-history-explorer-acceptance.jsonl)
-  and [layout coverage](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/explorer-layouts.jsonl):
+- [Draft editor](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/termhist.odin) and
+  [undo](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/undo.odin): unsent source and edit history.
+- [Interaction acceptance](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/terminal-history-explorer-acceptance.jsonl)
+  and [layout coverage](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/explorer-layouts.jsonl):
   executable end-to-end examples.
 
-The native [PCRE2 owner](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/pcre2/) and
-[8-bit binding](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/libs/pcre2/) provide Julia-compatible history matching.
-The [history query compiler](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/) keeps its bounded
+The native [PCRE2 owner](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/pcre2/) and
+[8-bit binding](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/libs/pcre2/) provide Julia-compatible history matching.
+The [history query compiler](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/) keeps its bounded
 query bytes inline in the search plan, without borrowing an Odin allocator. Its
 workspace owns the PCRE2 resources; range collection borrows caller-provided
 destination storage only for the duration of the request.
@@ -566,7 +566,7 @@ than silently skipping terms or returning a successful no-match.
 
 - Collect emphasis from complete source using the retained search plan, not clipped
   summaries. Query identities and record revisions reject stale publication.
-- [Display mapping](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/terminal/history_explorer_text.odin) expands
+- [Display mapping](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/terminal/history_explorer_text.odin) expands
   match ranges to whole displayed fragments. Overlines supplement syntax styling.
   Emphasis failure reports a nonblocking status without removing source or recall.
 - `?` and `??` open localized help while preserving the prior query and explorer
@@ -580,15 +580,15 @@ than silently skipping terms or returning a successful no-match.
   and backslash defaults plus cancellation callouts.
 - Retain PCRE2's native memory management and pair each handle with its release API.
   Serialize workspace use and join borrowers before replacement or destruction.
-- The [substrate test](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/pcre2_substrate_test.odin) includes native owner
+- The [substrate test](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/pcre2_substrate_test.odin) includes native owner
   tests in the Odin suite, covering acquisition failure, cancellation, and joined
   teardown. Exact capacities and test-hook mechanics remain in the implementation.
 
-The isolated [explorer acceptance](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/terminal-history-explorer-acceptance.jsonl)
+The isolated [explorer acceptance](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/terminal-history-explorer-acceptance.jsonl)
 preserves draft/mode/recall, duplicates, persistence, clear, and allocation checks.
-Its [search phase](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/explorer-search.jsonl)
+Its [search phase](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/explorer-search.jsonl)
 exercises every query form, skipped patterns, help and stale-search revalidation;
-its [layout phase](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/explorer-layouts.jsonl)
+its [layout phase](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/explorer-layouts.jsonl)
 captures wrapped match emphasis and compact help at multiple text sizes.
 
 Some Julia operations request terminal input while evaluation is active. The evaluator
@@ -632,16 +632,16 @@ evaluation or the underlying VT grid.
 - Main-editor Backspace aligns leading spaces to four-column stops and adjusts
   remaining indentation in one undoable edit. Query-editor deletion remains
   single-grapheme; selected ranges and ordinary line joining retain precedence.
-- [Julia classification and faces](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/eval/highlighting.jl).
-- [Native scheduling and result validation](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/highlighting.odin).
-- [Live-edit style retention](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/highlighting_presentation.odin)
-  and [tests](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/highlighting_presentation_test.odin).
-- [History source retrieval](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/highlighting_history.odin).
-- [Rendering](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/highlighting_render.odin) and
-  [tests](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/highlighting_render_test.odin).
-- [Explorer syntax, contrast, persisted-source, and session-reset acceptance](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/terminal-history-explorer-acceptance.jsonl),
-  [general highlighting/session-reset acceptance](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/terminal-highlighting-acceptance.jsonl),
-  and [explorer layout coverage](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/explorer-layouts.jsonl).
+- [Julia classification and faces](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/eval/highlighting.jl).
+- [Native scheduling and result validation](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/highlighting.odin).
+- [Live-edit style retention](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/highlighting_presentation.odin)
+  and [tests](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/highlighting_presentation_test.odin).
+- [History source retrieval](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/highlighting_history.odin).
+- [Rendering](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/highlighting_render.odin) and
+  [tests](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/highlighting_render_test.odin).
+- [Explorer syntax, contrast, persisted-source, and session-reset acceptance](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/terminal-history-explorer-acceptance.jsonl),
+  [general highlighting/session-reset acceptance](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/terminal-highlighting-acceptance.jsonl),
+  and [explorer layout coverage](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/explorer-layouts.jsonl).
 
 ## Output, Emulation, And Rendering
 
@@ -868,8 +868,8 @@ the viewport to the Terminal pane rather than adding another input system.
   on completion, interruption, or session retirement; stale queued input must not leak
   into a later prompt.
 
-The [menu acceptance](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/exercises/exercise-menu-acceptance.jsonl)
-and [lifecycle acceptance](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/exercises/exercise-menu-lifecycle-acceptance.jsonl)
+The [menu acceptance](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/exercises/exercise-menu-acceptance.jsonl)
+and [lifecycle acceptance](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/exercises/exercise-menu-lifecycle-acceptance.jsonl)
 cover loading, resize, cancellation, and return to the REPL.
 
 ### Programmatic Exercise Queries
@@ -918,7 +918,7 @@ buffer record during polling. Admission copies source bytes before returning;
 polling copies completed rows and text into Julia-owned destinations. Julia roots
 each backing value for the native call and returns an internal `ExerciseQueryReply`
 containing metadata, rows, and owned text. Neither side retains borrowed pointers.
-The native boundary operations live in [`bridge/exercise/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/exercise/);
+The native boundary operations live in [`bridge/exercise/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/exercise/);
 display admission and persistence remain with their respective owners.
 
 The display correlates replies with request, content-index, animation, and header
@@ -926,7 +926,7 @@ intent identities. Hide, newer show/load, navigation/reset, and content replacem
 prevent stale instruction publication. Accepted loads call the existing header
 show operation. They do not navigate, reset the Terminal, clear output, discard
 variables, or alter the drawing. The
-[`exercise-repl-acceptance` scenario](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/exercises/exercise-repl-acceptance.jsonl)
+[`exercise-repl-acceptance` scenario](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/exercises/exercise-repl-acceptance.jsonl)
 loads through actual Terminal input and checks preserved attempt state.
 
 ### User-Authored Exercises
@@ -1078,13 +1078,13 @@ reflect2d_points!(ids, line_start, line_end; duration)
 ### Acceptance Coverage
 
 Real-Terminal scenarios cover
-[base constructors](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/geometry/terminal-shapes-basic-acceptance.jsonl),
-[roulette inventory](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/geometry/terminal-shapes-roulette-acceptance.jsonl),
-[defining-point and analytic motion](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/geometry/terminal-shapes-motion-acceptance.jsonl),
-and [conics and branch selection](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/geometry/terminal-shapes-conics-acceptance.jsonl).
-The [line](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/terminal-line-acceptance.jsonl),
-[queue](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/terminal-queue-acceptance.jsonl), and
-[lifecycle](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/terminal-queue-lifecycle-acceptance.jsonl)
+[base constructors](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/geometry/terminal-shapes-basic-acceptance.jsonl),
+[roulette inventory](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/geometry/terminal-shapes-roulette-acceptance.jsonl),
+[defining-point and analytic motion](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/geometry/terminal-shapes-motion-acceptance.jsonl),
+and [conics and branch selection](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/geometry/terminal-shapes-conics-acceptance.jsonl).
+The [line](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/terminal-line-acceptance.jsonl),
+[queue](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/terminal-queue-acceptance.jsonl), and
+[lifecycle](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/terminal-queue-lifecycle-acceptance.jsonl)
 scenarios cover pause, ordered operations, capacity rejection, and teardown.
 Geometry checks require committed native evidence, not queue completion alone.
 
@@ -1157,9 +1157,9 @@ Use the narrowest registered suite for the owner being changed:
 | --- | --- |
 | Julia actors, evaluation, completion, or lifecycle | Julia runtime tests |
 | Terminal editing, selection, rendering, and geometry | Terminal view and UI tests |
-| History persistence, clear, and cross-launch behavior | History store/runtime/UI tests; [isolated database acceptance](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/terminal-history-persistence-acceptance.jsonl) |
-| Live and historical Julia highlighting | Adapter, cache, and renderer tests; [highlighting acceptance scenario](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/terminal-highlighting-acceptance.jsonl) |
-| Evaluation error recovery and idle bridge reclamation | Full-return-queue bridge regression; [error acceptance scenario](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/terminal-error-acceptance.jsonl) |
+| History persistence, clear, and cross-launch behavior | History store/runtime/UI tests; [isolated database acceptance](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/terminal-history-persistence-acceptance.jsonl) |
+| Live and historical Julia highlighting | Adapter, cache, and renderer tests; [highlighting acceptance scenario](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/terminal-highlighting-acceptance.jsonl) |
+| Evaluation error recovery and idle bridge reclamation | Full-return-queue bridge regression; [error acceptance scenario](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/terminal-error-acceptance.jsonl) |
 | VT/DEC parsing, modes, OSC, DCS, APC, and queries | Emulator and input-encoding tests |
 | Grid, scrollback, and reflow | Termgrid tests |
 | PTY/ConPTY and shell behavior | Terminal session and shell tests |

@@ -2,13 +2,13 @@
 
 # Odin Package `termhistsearch`
 
-Source: [`src/terminal/history/search`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search)
+Source: [`src/terminal/history/search`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search)
 
 ## Source Files
 
-- [`src/terminal/history/search/matching.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin)
-- [`src/terminal/history/search/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/model.odin)
-- [`src/terminal/history/search/search.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin)
+- [`src/terminal/history/search/matching.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin)
+- [`src/terminal/history/search/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/model.odin)
+- [`src/terminal/history/search/search.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/terminal/history/search`](https://github.com/derekshoneycutt/Eucli
 history_search_add_fuzzy :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, value: []u8) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L73)
 
 Generate Julia's per-word fuzzy regexes with segment-wide smart case.
 
@@ -32,7 +32,7 @@ Generate Julia's per-word fuzzy regexes with segment-wide smart case.
 history_search_add_fuzzy_word :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, word: []u8, case_sensitive: bool) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L107)
 
 Compile one generated fuzzy word without allocating a growing pattern string.
 
@@ -44,7 +44,7 @@ Compile one generated fuzzy word without allocating a growing pattern string.
 history_search_add_initialism :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, value: []u8) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L43)
 
 Generate Julia's initialism alternatives and compile the bounded expression.
 
@@ -56,7 +56,7 @@ Generate Julia's initialism alternatives and compile the bounded expression.
 history_search_add_literal :: proc(plan: ^Search_Plan, kind: Condition_Kind, value: []u8) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L357)
 
 Store a bounded literal condition in plan-owned query bytes.
 
@@ -68,7 +68,7 @@ Store a bounded literal condition in plan-owned query bytes.
 history_search_add_mode :: proc(plan: ^Search_Plan, mode: protocol.Evaluation_Mode, known: bool, name: []u8) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L377)
 
 Add an OR-composed mode condition while retaining unknown Julia mode names.
 
@@ -80,7 +80,7 @@ Add an OR-composed mode condition while retaining unknown Julia mode names.
 history_search_add_pattern :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, pattern: []u8, options: u32, explicit: bool) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L401)
 
 Compile one generated or explicit PCRE2 expression into the reusable workspace.
 
@@ -92,7 +92,7 @@ Compile one generated or explicit PCRE2 expression into the reusable workspace.
 history_search_add_prefixed :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, segment: []u8) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L228)
 
 Apply Julia's exact operator-specific trimming and malformed-regex exception.
 
@@ -104,7 +104,7 @@ Apply Julia's exact operator-specific trimming and malformed-regex exception.
 history_search_add_regex :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, pattern: []u8, explicit: bool) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L36)
 
 Compile an explicit Julia history regex; only malformed syntax is skipped.
 
@@ -116,7 +116,7 @@ Compile an explicit Julia history regex; only malformed syntax is skipped.
 history_search_add_segment :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, raw_segment: []u8) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L207)
 
 Trim and dispatch one parser segment according to Julia's prefix precedence.
 
@@ -128,7 +128,7 @@ Trim and dispatch one parser segment according to Julia's prefix precedence.
 history_search_add_skipped_regex :: proc(plan: ^Search_Plan, pattern: []u8, result: pcre2.Compile_Result) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L442)
 
 Retain the exact malformed explicit term and its typed PCRE2 diagnostic.
 
@@ -140,7 +140,7 @@ Retain the exact malformed explicit term and its typed PCRE2 diagnostic.
 history_search_add_word :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, word: []u8, case_sensitive: bool) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L339)
 
 Add one case-sensitive literal or smart-case regex word.
 
@@ -152,7 +152,7 @@ Add one case-sensitive literal or smart-case regex word.
 history_search_add_word_segment :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, words: []u8) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L305)
 
 Split an ordinary segment on Unicode whitespace and apply segment-wide smart case.
 
@@ -164,7 +164,7 @@ Split an ordinary segment on Unicode whitespace and apply segment-wide smart cas
 history_search_add_words_and_mode :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, segment: []u8) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L256)
 
 Recognize a mode prefix only when `>` ends the first whitespace-delimited word.
 
@@ -176,7 +176,7 @@ Recognize a mode prefix only when `>` ends the first whitespace-delimited word.
 history_search_all_space :: proc(value: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L506)
 
 Determine whether a value contains only Unicode whitespace.
 
@@ -188,7 +188,7 @@ Determine whether a value contains only Unicode whitespace.
 history_search_append :: proc(buffer: ^[HISTORY_SEARCH_PATTERN_MAX_BYTES]u8, length: ^int, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L533)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L533)
 
 Append text to one fixed pattern buffer without implicit growth.
 
@@ -200,7 +200,7 @@ Append text to one fixed pattern buffer without implicit growth.
 history_search_append_bytes :: proc(buffer: ^[HISTORY_SEARCH_PATTERN_MAX_BYTES]u8, length: ^int, value: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L540)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L540)
 
 Append bytes to one fixed pattern buffer without exceeding its explicit bound.
 
@@ -212,7 +212,7 @@ Append bytes to one fixed pattern buffer without exceeding its explicit bound.
 history_search_append_quoted :: proc(buffer: ^[HISTORY_SEARCH_PATTERN_MAX_BYTES]u8, length: ^int, value: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L134)
 
 Quote a literal code point using PCRE2's \Q...\E syntax.
 
@@ -224,7 +224,7 @@ Quote a literal code point using PCRE2's \Q...\E syntax.
 history_search_append_quoted_rune :: proc(buffer: ^[HISTORY_SEARCH_PATTERN_MAX_BYTES]u8, length: ^int, value: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L143)
 
 Append one quoted Unicode scalar using its canonical UTF-8 encoding.
 
@@ -236,7 +236,7 @@ Append one quoted Unicode scalar using its canonical UTF-8 encoding.
 history_search_append_range :: proc(ranges: []Search_Range, count: ^int, start, end: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L271)
 
 Append one range only within both public and caller-provided capacity.
 
@@ -248,7 +248,7 @@ Append one range only within both public and caller-provided capacity.
 history_search_collect_literal :: proc(plan: ^Search_Plan, condition: Search_Condition, source: string, ranges: []Search_Range, count: ^int) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L171)
 
 Add every non-overlapping exact occurrence or fail without publishing ranges.
 
@@ -260,7 +260,7 @@ Add every non-overlapping exact occurrence or fail without publishing ranges.
 history_search_collect_regex :: proc(compiled: ^pcre2.Compiled, source: string, output: ^Range_Output, cancel: ^pcre2.Cancel_Token) -> (: Search_Error, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L192)
 
 Iterate PCRE2 global matches, including the anchored retry after zero-width hits.
 
@@ -272,7 +272,7 @@ Iterate PCRE2 global matches, including the anchored retry after zero-width hits
 history_search_compile :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, query: string) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L10)
 
 Fill plan-owned query storage and acquire reusable PCRE2 resources.
 
@@ -284,7 +284,7 @@ Fill plan-owned query storage and acquire reusable PCRE2 resources.
 history_search_condition_matches :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, condition: Search_Condition, source: string, cancel: ^pcre2.Cancel_Token) -> Search_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L115)
 
 Evaluate one literal, exclusion, regex, or mode condition without swallowing errors.
 
@@ -296,7 +296,7 @@ Evaluate one literal, exclusion, regex, or mode condition without swallowing err
 history_search_condition_text :: proc(plan: ^Search_Plan, condition: Search_Condition) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L148)
 
 Return the source-backed literal for one exact or negative condition.
 
@@ -308,7 +308,7 @@ Return the source-backed literal for one exact or negative condition.
 history_search_contains :: proc(source, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L155)
 
 Search for a byte-exact UTF-8 substring, as Julia's exact filters do.
 
@@ -320,7 +320,7 @@ Search for a byte-exact UTF-8 substring, as Julia's exact filters do.
 history_search_destroy :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/model.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/model.odin#L115)
 
 Search plans and workspaces are released only after all matching borrowers join.
 
@@ -332,7 +332,7 @@ Search plans and workspaces are released only after all matching borrowers join.
 history_search_has_condition_room :: proc(plan: ^Search_Plan) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L463)
 
 Check the common fixed condition bound before adding any condition.
 
@@ -344,7 +344,7 @@ Check the common fixed condition bound before adding any condition.
 history_search_lower_ascii_mode :: proc(value: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L521)
 
 Lowercase mode labels without locale-dependent or Julia-runtime calls.
 
@@ -356,7 +356,7 @@ Lowercase mode labels without locale-dependent or Julia-runtime calls.
 history_search_match_error :: proc(status: pcre2.Match_Status) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L322)
 
 Preserve native cancellation, allocation, and execution failures.
 
@@ -368,7 +368,7 @@ Preserve native cancellation, allocation, and execution failures.
 history_search_match_ranges :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, source: string, ranges: []Search_Range, cancel: ^pcre2.Cancel_Token = nil) -> Range_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L46)
 
 Collect all positive exact and regex ranges into a bounded caller-owned slice.
 
@@ -380,7 +380,7 @@ Collect all positive exact and regex ranges into a bounded caller-owned slice.
 history_search_matches :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, source: string, mode: protocol.Evaluation_Mode, cancel: ^pcre2.Cancel_Token = nil) -> Search_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L9)
 
 Match one source using only the admitted plan and its exclusive workspace.
 
@@ -392,7 +392,7 @@ Match one source using only the admitted plan and its exclusive workspace.
 history_search_mode_matches :: proc(plan: ^Search_Plan, mode: protocol.Evaluation_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L104)
 
 Match one mode condition, treating multiple admitted modes as alternatives.
 
@@ -404,7 +404,7 @@ Match one mode condition, treating multiple admitted modes as alternatives.
 history_search_mode_separator :: proc(segment: []u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L284)
 
 Return the byte index of the first qualifying `>` or -1.
 
@@ -416,7 +416,7 @@ Return the byte index of the first qualifying `>` or -1.
 history_search_parse :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, query: string) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L171)
 
 Split escaped semicolons and preserve every non-separator backslash.
 
@@ -428,7 +428,7 @@ Split escaped semicolons and preserve every non-separator backslash.
 history_search_previous_rune :: proc(value: []u8) -> struct {rune: rune, start: int} {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L493)
 
 Find one preceding UTF-8 rune at a known valid string boundary.
 
@@ -440,7 +440,7 @@ Find one preceding UTF-8 rune at a known valid string boundary.
 history_search_ready :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L96)
 
 Validate the initialized plan/workspace pair and its compiled-pattern count.
 
@@ -452,7 +452,7 @@ Validate the initialized plan/workspace pair and its compiled-pattern count.
 history_search_retry_after_empty :: proc(compiled: ^pcre2.Compiled, source: string, offset: int, output: ^Range_Output, cancel: ^pcre2.Cancel_Token) -> Regex_Progress_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L227)
 
 Retry a non-empty alternative at the zero-width match position before advancing.
 
@@ -464,7 +464,7 @@ Retry a non-empty alternative at the zero-width match position before advancing.
 history_search_sort_and_merge :: proc(source: string, ranges: []Search_Range) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L285)
 
 Sort ranges by start, then longest-first, and merge single-space neighbors.
 
@@ -476,7 +476,7 @@ Sort ranges by start, then longest-first, and merge single-space neighbors.
 history_search_trim :: proc(value: []u8, trim_start, trim_end: bool) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/search.odin#L468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/search.odin#L468)
 
 Return trimmed byte bounds using Unicode whitespace rather than ASCII-only tests.
 
@@ -488,7 +488,7 @@ Return trimmed byte bounds using Unicode whitespace rather than ASCII-only tests
 history_search_validate_source :: proc(plan: ^Search_Plan, workspace: ^Search_Workspace, source: string) -> Search_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/matching.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/matching.odin#L83)
 
 Reject invalid owner state or malformed source before either matching API runs.
 
@@ -500,7 +500,7 @@ Reject invalid owner state or malformed source before either matching API runs.
 search_mode_from_name :: proc(name: string) -> (: protocol.Evaluation_Mode, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/model.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/model.odin#L98)
 
 Julia history mode names map to the four modes admitted by Euclid.
 
@@ -514,7 +514,7 @@ Julia history mode names map to the four modes admitted by Euclid.
 Range_Output :: struct {ranges: []Search_Range, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/model.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/model.odin#L85)
 
 Range_Output borrows bounded destination storage for one range collection.
 
@@ -526,7 +526,7 @@ Range_Output borrows bounded destination storage for one range collection.
 Range_Result :: struct {count: int, error: Search_Error, engine_error: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/model.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/model.odin#L78)
 
 Range_Result publishes ranges only when the complete bounded result fits.
 
@@ -538,7 +538,7 @@ Range_Result publishes ranges only when the complete bounded result fits.
 Regex_Progress_Result :: struct {next_offset: int, error: Search_Error, engine_error: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/model.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/model.odin#L91)
 
 Progress and native failure details for a regex range scan.
 
@@ -550,7 +550,7 @@ Progress and native failure details for a regex range scan.
 Search_Plan :: struct {storage: [HISTORY_SEARCH_QUERY_MAX_BYTES]u8, storage_length: int, conditions: [HISTORY_SEARCH_CONDITION_MAX]Search_Condition, condition_count: int, parsed_condition_count: int, effective_condition_count: int, mode_count: int, skipped_regex_count: int, pattern_count: int, generated_pattern_bytes: int, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/model.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/model.odin#L49)
 
 Search_Plan owns immutable conditions and their bounded UTF-8 query storage.
 
@@ -562,7 +562,7 @@ Search_Plan owns immutable conditions and their bounded UTF-8 query storage.
 Search_Result :: struct {matched: bool, error: Search_Error, engine_error: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/model.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/model.odin#L71)
 
 Search_Result distinguishes a match from resource and cancellation failures.
 
@@ -574,6 +574,6 @@ Search_Result distinguishes a match from resource and cancellation failures.
 Search_Workspace :: struct {patterns: [HISTORY_SEARCH_CONDITION_MAX]pcre2.Compiled, pattern_count: int, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/history/search/model.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/history/search/model.odin#L64)
 
 Search_Workspace owns reusable PCRE2 match storage for one plan.

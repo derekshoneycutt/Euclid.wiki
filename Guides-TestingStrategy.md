@@ -12,6 +12,9 @@ will continue to improve it in future development.
   `julia tools/make.jl unit odin` or `julia tools/make.jl unit julia`.
 - **Repository gate:** Run
   `cmake --build --preset default --target check`.
+- **Analysis-engine maintenance:** Run
+  `julia tools/make.jl test --with-analysis` to add analyzer regression tests and
+  analyzer self-analysis to the ordinary repository gate.
 - **Runtime ordering, bridge work, display frames, or shutdown:** Run a relevant
   application scenario in a debug build.
 - **Deterministic headless runtime path:** Run the optional CMake `harness` target.
@@ -20,10 +23,12 @@ will continue to improve it in future development.
 
 Tests live beside the behavior they exercise: Odin package tests are `*_test.odin`
 files under `src/`, and Julia tests live under `src/julia/test/`. Add focused coverage
-for changed behavior, then use the complete gate before delivery.
+for changed behavior, then use the repository gate before
+delivery. Use the opt-in analyzer-maintenance gate when changing the analysis
+submodule or its configuration.
 
 VS Code's Odin Test Explorer uses the workspace
-[argument provider](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/odin-test-arguments.jl) for native linkage and
+[argument provider](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/odin-test-arguments.jl) for native linkage and
 runtime environment. The provider also generates the selected Julia runtime's
 history-search oracle under `.build/test/` and exports its path through
 `EUCLID_HISTORY_SEARCH_ORACLE`. The command-line test runner generates a temporary
@@ -51,7 +56,7 @@ The final tables and estimates are unchanged.
 
 ## Runtime Scenarios
 
-Scenarios are bounded JSONL programs in [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/).
+Scenarios are bounded JSONL programs in [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/).
 Their directories follow the behavior under test, not the mechanism used to drive it:
 shape API scenarios belong to `geometry`, even when they submit Terminal commands.
 Acceptance entry points and their seed, restore, recovery, and failure phases live
@@ -75,13 +80,13 @@ shutdown and allocation evidence matters.
 | `ui/`, `settings/` | Shared interaction/accessibility and durable preferences |
 | `capture/`, `rendering/`, `particles/` | Capture, native/font rendering and loose-dust physics |
 
-[`catalog.toml`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/catalog.toml) is the authoritative public
+[`catalog.toml`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/catalog.toml) is the authoritative public
 inventory. It maps stable public CLI names to source paths and categories. Moving a
 scenario source does not rename its command.
 
 Only catalog entries are public scenarios. Unlisted JSONL files are supporting
 workflow phases, not independently runnable acceptance tests. The
-[runner](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenario_runner.jl) provides public scenario dispatch,
+[runner](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenario_runner.jl) provides public scenario dispatch,
 orchestration, isolated databases, fault injection, and evidence validation. Do not
 recursively discover JSONL files.
 
@@ -234,7 +239,37 @@ those checks as unperformed unless actually observed; a Linux headed scenario is
 evidence of native candidate selection or cross-platform certification.
 
 Large-store, save/reopen, and warmed-reuse coverage starts at the
-[Favorites runner](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/favorites_scenarios.jl) and owner-local storage tests.
+[Favorites runner](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/favorites_scenarios.jl) and owner-local storage tests.
+
+## Debug MCP Testing
+
+`julia tools/make.jl unit odin` includes the [adapter tests](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/debug_mcp/adapter_test.odin)
+against a local IPC stub. To verify the real adapter and application together, run
+the [headed integration fixture](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/test/debug_mcp_tests.jl) from a
+graphical session:
+
+```sh
+julia tools/make.jl build --debug
+julia --project=tools/analysis tools/test/debug_mcp_tests.jl
+```
+
+The fixture launches a live Euclid window with `--no-user-db` and checks tool
+round trips, Builder previews across requests, committed scene coordinates,
+gesture cancellation and disconnect, correlated dust counts and reload, memory
+reads, PNG capture, and orderly shutdown. It is not run by `check`. JSONL
+scenarios test application behavior (including injected reload rollback) but
+bypass the MCP adapter and transport.
+
+For manual testing, start Euclid with:
+
+```sh
+julia tools/make.jl run --debug -- --debug-mcp --no-user-db
+```
+
+Attach an MCP client over stdio to the generated adapter (`.build/debug/euclid_mcp`,
+or `euclid_mcp.exe` in the same directory on Windows). The adapter discovers a single
+live debug endpoint automatically. If multiple instances are open, pass
+`--endpoint=PATH` to the adapter using the path logged by the intended instance.
 
 ## Harness And Semantic Traces
 

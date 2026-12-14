@@ -2,11 +2,11 @@
 
 # Odin Package `exercise_link`
 
-Source: [`src/view/exercise_link`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link)
+Source: [`src/view/exercise_link`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link)
 
 ## Source Files
 
-- [`src/view/exercise_link/service.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin)
+- [`src/view/exercise_link/service.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/exercise_link`](https://github.com/derekshoneycutt/Euclid/blo
 exercise_link_activate :: proc(state: ^core.Euclid_General_State, uri: string, destination := exerciseheader.Link_Destination.Terminal, dynview_origin := false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L20)
 
 Resolve an internal link through its owning database before changing the attempt.
 
@@ -30,7 +30,7 @@ Resolve an internal link through its owning database before changing the attempt
 exercise_link_cancel :: proc(state: ^core.Euclid_General_State, message: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L523)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L523)
 
 Abandon one link operation and invalidate any late header publication.
 
@@ -42,7 +42,7 @@ Abandon one link operation and invalidate any late header publication.
 exercise_link_service :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L130)
 
 Advance resolution and fresh-session loading without borrowing destination storage.
 
@@ -54,7 +54,7 @@ Advance resolution and fresh-session loading without borrowing destination stora
 exercise_link_source_is_current :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L66)
 
 Require a live runtime whose loaded animation matches the current selection.
 
@@ -66,7 +66,7 @@ Require a live runtime whose loaded animation matches the current selection.
 terminal_exercise_link_cancel_superseded_return :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L264)
 
 Cancel a link whose pending return now belongs to another action.
 
@@ -78,7 +78,7 @@ Cancel a link whose pending return now belongs to another action.
 terminal_exercise_link_destination_is_selected :: proc(selected: ^bridgemodel.Euclid_Julia_Animation_Interface, link: ^exerciseheader.Link_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L275)
 
 Compare the selected animation with the link's copied destination identity.
 
@@ -90,7 +90,7 @@ Compare the selected animation with the link's copied destination identity.
 terminal_exercise_link_find_destination :: proc(state: ^core.Euclid_General_State, destination: exerciseheader.Link_Destination) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L307)
 
 Find a registered destination using its internal identity.
 
@@ -102,7 +102,7 @@ Find a registered destination using its internal identity.
 terminal_exercise_link_inspection_source_is_current :: proc(state: ^core.Euclid_General_State, link: ^exerciseheader.Link_State, service: ^bridgemodel.Julia_Runtime_Service, selected: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L283)
 
 Revalidate the source animation generation while a link awaits return.
 
@@ -114,7 +114,7 @@ Revalidate the source animation generation while a link awaits return.
 terminal_exercise_link_intent_is_current :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L160)
 
 Reject pending link work after navigation or a newer header request.
 
@@ -126,7 +126,7 @@ Reject pending link work after navigation or a newer header request.
 terminal_exercise_link_observe_builder :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L342)
 
 Wait for Builder's committed native generation before loading its instructions.
 
@@ -138,7 +138,7 @@ Wait for Builder's committed native generation before loading its instructions.
 terminal_exercise_link_observe_inspection_return :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L226)
 
 Continue a link only when its copied destination was the selection that returned.
 
@@ -150,7 +150,7 @@ Continue a link only when its copied destination was the selection that returned
 terminal_exercise_link_observe_ready :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L356)
 
 Start the second identity read after the destination is ready.
 
@@ -162,7 +162,7 @@ Start the second identity read after the destination is ready.
 terminal_exercise_link_observe_reset :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L326)
 
 Observe the committed generation change before waiting for a ready session.
 
@@ -174,7 +174,7 @@ Observe the committed generation change before waiting for a ready session.
 terminal_exercise_link_queue_read :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L378)
 
 Queue the post-reset UUID read through the established content or user-store path.
 
@@ -186,7 +186,7 @@ Queue the post-reset UUID read through the established content or user-store pat
 terminal_exercise_link_queue_resolution :: proc(state: ^core.Euclid_General_State, target: termhyperlink.Exercise_Link_Target, generation: u64) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L77)
 
 Queue one alias or UUID resolution using the selected namespace's existing owner.
 
@@ -198,7 +198,7 @@ Queue one alias or UUID resolution using the selected namespace's existing owner
 terminal_exercise_link_queue_user :: proc(state: ^core.Euclid_General_State, target: termhyperlink.Exercise_Link_Target, reference_operation: userdata.User_Exercise_Operation, identity_operation: userdata.User_Exercise_Operation, generation: u64) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L103)
 
 Queue one bounded user-store identity or reference read.
 
@@ -210,7 +210,7 @@ Queue one bounded user-store identity or reference read.
 terminal_exercise_link_queue_user_read :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L406)
 
 Queue a post-reset user-store identity read through its joined worker lane.
 
@@ -222,7 +222,7 @@ Queue a post-reset user-store identity read through its joined worker lane.
 terminal_exercise_link_report :: proc(state: ^core.Euclid_General_State, message: string, dynview_origin: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L550)
 
 Report rejected link operations both visibly and in diagnostics.
 
@@ -234,7 +234,7 @@ Report rejected link operations both visibly and in diagnostics.
 terminal_exercise_link_return_continuation_matches :: proc(state: ^core.Euclid_General_State, link: ^exerciseheader.Link_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L298)
 
 Keep waiting only while the link owns the latest deferred destination.
 
@@ -246,7 +246,7 @@ Keep waiting only while the link owns the latest deferred destination.
 terminal_exercise_link_service_read :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L433)
 
 Consume the final read completion after its owner has attempted header publication.
 
@@ -258,7 +258,7 @@ Consume the final read completion after its owner has attempted header publicati
 terminal_exercise_link_service_resolution :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L192)
 
 Consume the completed namespace resolution and request the chosen destination.
 
@@ -270,7 +270,7 @@ Consume the completed namespace resolution and request the chosen destination.
 terminal_exercise_link_take_read :: proc(state: ^core.Euclid_General_State) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L490)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L490)
 
 Consume a final completion without exposing partial data or retaining its slot.
 
@@ -282,7 +282,7 @@ Consume a final completion without exposing partial data or retaining its slot.
 terminal_exercise_link_take_resolution :: proc(state: ^core.Euclid_General_State) -> (: [36]u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L448)
 
 Copy and release a resolved record identity from its owning operation slot.
 
@@ -294,7 +294,7 @@ Copy and release a resolved record identity from its owning operation slot.
 terminal_exercise_link_take_user_read :: proc(state: ^core.Euclid_General_State) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L508)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L508)
 
 Consume a final user-store completion only after joined work has returned.
 
@@ -306,6 +306,6 @@ Consume a final user-store completion only after joined work has returned.
 terminal_exercise_link_take_user_resolution :: proc(state: ^core.Euclid_General_State) -> (: [36]u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/exercise_link/service.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/exercise_link/service.odin#L469)
 
 Copy and release a resolved user identity from its joined operation result.

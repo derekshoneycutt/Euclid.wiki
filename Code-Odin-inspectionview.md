@@ -2,11 +2,11 @@
 
 # Odin Package `inspectionview`
 
-Source: [`src/view/inspection`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection)
+Source: [`src/view/inspection`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection)
 
 ## Source Files
 
-- [`src/view/inspection/inspection_view.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin)
+- [`src/view/inspection/inspection_view.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/inspection`](https://github.com/derekshoneycutt/Euclid/blob/3
 inspection_view_advance_transition :: proc(state: ^core.Euclid_General_State, frame_delta: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L120)
 
 Advance one active transition, retaining the current pose for invalid frame deltas.
 
@@ -30,7 +30,7 @@ Advance one active transition, retaining the current pose for invalid frame delt
 inspection_view_consume_control_request :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L97)
 
 Consume one still-eligible manual request before advancing the view owner.
 
@@ -42,7 +42,7 @@ Consume one still-eligible manual request before advancing the view owner.
 inspection_view_execute_selection :: proc(state: ^core.Euclid_General_State, continuation: viewmodel.Ui_Inspection_View_Continuation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L185)
 
 Resolve copied destination identities after the old scene has returned to isometric.
 
@@ -54,7 +54,7 @@ Resolve copied destination identities after the old scene has returned to isomet
 inspection_view_finish_return :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L162)
 
 Release the automatic-return lock and consume its single typed continuation.
 
@@ -66,9 +66,21 @@ Release the automatic-return lock and consume its single typed continuation.
 inspection_view_request :: proc(state: ^core.Euclid_General_State, top: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L19)
 
 Admit manual pose changes only for the committed, paused completed figure.
+
+<a id="symbol-odin-odin-src-view-inspection-procedure-inspection-view-request-admissible"></a>
+
+### `inspection_view_request_admissible`
+
+```odin
+inspection_view_request_admissible :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L32)
+
+Return whether a manual pose request would be admitted, without queueing it.
 
 <a id="symbol-odin-odin-src-view-inspection-procedure-inspection-view-request-owner-return"></a>
 
@@ -78,7 +90,7 @@ Admit manual pose changes only for the committed, paused completed figure.
 inspection_view_request_owner_return :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L148)
 
 Preserve reload and capture intent in their existing owner-held state.
 
@@ -90,7 +102,7 @@ Preserve reload and capture intent in their existing owner-held state.
 inspection_view_settled_pose :: proc(scale: ^worldmodel.Iso_Scale, target: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L207)
 
 Snap one reduced-motion request and keep its current and target pose aligned.
 
@@ -102,7 +114,7 @@ Snap one reduced-motion request and keep its current and target pose aligned.
 inspection_view_transition_to :: proc(state: ^core.Euclid_General_State, target: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L45)
 
 Begin the common pose transition, snapping when reduced motion is effective.
 
@@ -114,6 +126,6 @@ Begin the common pose transition, snapping when reduced motion is effective.
 inspection_view_update :: proc(state: ^core.Euclid_General_State, frame_delta: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/inspection/inspection_view.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/inspection/inspection_view.odin#L64)
 
 Advance view motion and execute retained owner intent only at the return endpoint.

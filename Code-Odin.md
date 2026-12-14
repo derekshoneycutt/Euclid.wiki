@@ -56,6 +56,12 @@
 
 - [`curve`](Code-Odin-curve) - No package summary.
 
+- [`debugmcpendpoint`](Code-Odin-debugmcpendpoint) - No package summary.
+
+- [`debugmcpliveevents`](Code-Odin-debugmcpliveevents) - No package summary.
+
+- [`debugmcpprotocol`](Code-Odin-debugmcpprotocol) - No package summary.
+
 - [`diagnostics`](Code-Odin-diagnostics) - No package summary.
 
 - [`dynview`](Code-Odin-dynview) - No package summary.
@@ -265,6 +271,8 @@
 - [`view`](Code-Odin-view) - No package summary.
 
 - [`viewcapture`](Code-Odin-viewcapture) - No package summary.
+
+- [`viewdebugmcp`](Code-Odin-viewdebugmcp) - No package summary.
 
 - [`viewevidence`](Code-Odin-viewevidence) - No package summary.
 

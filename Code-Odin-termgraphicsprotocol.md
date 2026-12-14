@@ -2,11 +2,11 @@
 
 # Odin Package `termgraphicsprotocol`
 
-Source: [`src/terminal/graphics/protocol`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol)
+Source: [`src/terminal/graphics/protocol`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol)
 
 ## Source Files
 
-- [`src/terminal/graphics/protocol/protocol.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin)
+- [`src/terminal/graphics/protocol/protocol.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin)
 
 ## Constants
 
@@ -18,7 +18,7 @@ Source: [`src/terminal/graphics/protocol`](https://github.com/derekshoneycutt/Eu
 GRAPHICS_HEADER_BYTE_CAPACITY :: 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L8)
 
 Fixed framing limits independent of encoded attachment payload quotas.
 
@@ -32,7 +32,7 @@ Fixed framing limits independent of encoded attachment payload quotas.
 Graphics_Decode_Kind :: enum u8 {Kitty_Png, Kitty_Zlib_Rgb, Kitty_Zlib_Rgba, Sixel, Iterm2_Image, Iterm2_Gif_Preflight, Iterm2_Animated_Gif}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L88)
 
 Encoded or indexed preparation category consumed by Phase 5 workers.
 
@@ -44,7 +44,7 @@ Encoded or indexed preparation category consumed by Phase 5 workers.
 Graphics_Frame_Kind :: enum u8 {Kitty, Sixel, Iterm2_File, Iterm2_Multipart_File, Iterm2_File_Part, Iterm2_File_End}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L66)
 
 Completed wire transaction awaiting Phase 4 protocol semantics.
 
@@ -56,7 +56,7 @@ Completed wire transaction awaiting Phase 4 protocol semantics.
 Kitty_Animation_Command_Kind :: enum u8 {Refresh, Control}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L140)
 
 Display-owned effect retained after one ordered Kitty timeline mutation.
 
@@ -68,7 +68,7 @@ Display-owned effect retained after one ordered Kitty timeline mutation.
 Kitty_Graphics_Action :: enum u8 {Transmit, Transmit_And_Place, Place, Delete, Query, Frame, Animate, Compose}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L18)
 
 Kitty image, placement, and animation actions implemented by terminal semantics.
 
@@ -80,7 +80,7 @@ Kitty image, placement, and animation actions implemented by terminal semantics.
 Kitty_Graphics_Response_Status :: enum u8 {Ok, Invalid, Not_Found, Unsupported, Capacity_Exceeded}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L131)
 
 Stable Kitty acknowledgement classification retained without arbitrary text.
 
@@ -92,7 +92,7 @@ Stable Kitty acknowledgement classification retained without arbitrary text.
 Kitty_Mutation_Kind :: enum u8 {Frame, Compose, Control, Delete}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L154)
 
 Store mutation category serialized per terminal stream before display effects.
 
@@ -106,7 +106,7 @@ Store mutation category serialized per terminal stream before display effects.
 graphics_base64_value :: proc(byte: u8) -> (: u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L548)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L548)
 
 Decode one standard Base64 alphabet byte into its six-bit value.
 
@@ -118,7 +118,7 @@ Decode one standard Base64 alphabet byte into its six-bit value.
 graphics_decode_base64_quantum :: proc(quantum: [4]u8) -> (: Graphics_Base64_Quantum, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L568)
 
 Decode one complete canonical Base64 quantum without mutating parser state.
 
@@ -130,7 +130,7 @@ Decode one complete canonical Base64 quantum without mutating parser state.
 graphics_discard_attachment :: proc(state: ^Graphics_Parser_State, attachment_id: termattachment.Attachment_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L477)
 
 Remove one attachment and every protocol identity or placement retaining it.
 
@@ -142,7 +142,7 @@ Remove one attachment and every protocol identity or placement retaining it.
 graphics_discard_pending_attachment :: proc(state: ^Graphics_Parser_State, attachment_id: termattachment.Attachment_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L498)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L498)
 
 Release preparation ownership and discard its attachment generation.
 
@@ -154,7 +154,7 @@ Release preparation ownership and discard its attachment generation.
 graphics_parser_abort :: proc(state: ^Graphics_Parser_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L419)
 
 Abort the active wire transaction and release any partial transfer.
 
@@ -172,7 +172,7 @@ Side effects:
 graphics_parser_animation_command_has_capacity :: proc(state: ^Graphics_Parser_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L361)
 
 Report whether one more ordered Kitty animation effect can be retained.
 
@@ -184,7 +184,7 @@ Report whether one more ordered Kitty animation effect can be retained.
 graphics_parser_append_header :: proc(state: ^Graphics_Parser_State, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L534)
 
 Append one protocol-control byte to the bounded current header.
 
@@ -199,7 +199,7 @@ Returns:
 graphics_parser_begin_transfer :: proc(state: ^Graphics_Parser_State, origin: termattachment.Protocol_Origin) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L511)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L511)
 
 Begin one bounded attachment transfer for an identified graphics payload.
 
@@ -217,7 +217,7 @@ Side effects:
 graphics_parser_cancel_all_mutation_requests :: proc(state: ^Graphics_Parser_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L352)
 
 Cancel every retained mutation in FIFO order during owner teardown.
 
@@ -229,7 +229,7 @@ Cancel every retained mutation in FIFO order during owner teardown.
 graphics_parser_cancel_mutation_request :: proc(state: ^Graphics_Parser_State, sequence: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L322)
 
 Cancel one retained mutation and release its direct or temporary input ownership.
 
@@ -241,7 +241,7 @@ Cancel one retained mutation and release its direct or temporary input ownership
 graphics_parser_decode_request_has_capacity :: proc(state: ^Graphics_Parser_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L756)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L756)
 
 Report whether one decode request can be admitted without mutation.
 
@@ -253,7 +253,7 @@ Report whether one decode request can be admitted without mutation.
 graphics_parser_destroy :: proc(state: ^Graphics_Parser_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L442)
 
 Release active and queued transfer ownership before retained storage disappears.
 
@@ -271,7 +271,7 @@ Side effects:
 graphics_parser_finish_frame :: proc(state: ^Graphics_Parser_State, kind: Graphics_Frame_Kind, producer: termmodel.Terminal_Producer, base64_payload: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L704)
 
 Commit one completely framed transaction into the bounded result queue.
 
@@ -290,7 +290,7 @@ Side effects:
 graphics_parser_flush_base64_quantum :: proc(state: ^Graphics_Parser_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L607)
 
 Decode and append one complete canonical Base64 quantum.
 
@@ -306,7 +306,7 @@ Returns:
 graphics_parser_header_equals :: proc(state: ^Graphics_Parser_State, expected: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L690)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L690)
 
 Report whether the current header exactly equals one ASCII value.
 
@@ -318,7 +318,7 @@ Report whether the current header exactly equals one ASCII value.
 graphics_parser_header_has_prefix :: proc(state: ^Graphics_Parser_State, prefix: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L676)
 
 Report whether the current header begins with one exact ASCII prefix.
 
@@ -330,7 +330,7 @@ Report whether the current header begins with one exact ASCII prefix.
 graphics_parser_ingest_base64 :: proc(state: ^Graphics_Parser_State, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L630)
 
 Consume one Base64 payload byte across arbitrary stream boundaries.
 
@@ -346,7 +346,7 @@ Returns:
 graphics_parser_ingest_raw :: proc(state: ^Graphics_Parser_State, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L661)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L661)
 
 Append one raw protocol payload byte without growing the active transfer.
 
@@ -361,7 +361,7 @@ Returns:
 graphics_parser_init :: proc(state: ^Graphics_Parser_State, store: ^termattachment.Store) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L403)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L403)
 
 Initialize retained graphics framing over one attachment store.
 
@@ -380,7 +380,7 @@ Returns:
 graphics_parser_mark_mutation_ready :: proc(state: ^Graphics_Parser_State, sequence: u64, temporary_attachment_id: termattachment.Attachment_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L288)
 
 Mark one retained encoded mutation ready after exact temporary-target preparation.
 
@@ -392,7 +392,7 @@ Mark one retained encoded mutation ready after exact temporary-target preparatio
 graphics_parser_mutation_request_has_capacity :: proc(state: ^Graphics_Parser_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L264)
 
 Report whether one more ordered Kitty store mutation can be retained.
 
@@ -404,7 +404,7 @@ Report whether one more ordered Kitty store mutation can be retained.
 graphics_parser_peek_kitty_response :: proc(state: ^Graphics_Parser_State) -> (: Kitty_Graphics_Response, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L825)
 
 Read the oldest Kitty graphics response without removing it.
 
@@ -416,7 +416,7 @@ Read the oldest Kitty graphics response without removing it.
 graphics_parser_pop_kitty_response :: proc(state: ^Graphics_Parser_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L834)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L834)
 
 Remove the oldest Kitty graphics response after delivery or stale rejection.
 
@@ -428,7 +428,7 @@ Remove the oldest Kitty graphics response after delivery or stale rejection.
 graphics_parser_queue_animation_command :: proc(state: ^Graphics_Parser_State, command: Kitty_Animation_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L368)
 
 Retain one exact-generation Kitty animation effect in terminal stream order.
 
@@ -440,7 +440,7 @@ Retain one exact-generation Kitty animation effect in terminal stream order.
 graphics_parser_queue_decode_request :: proc(state: ^Graphics_Parser_State, request: Graphics_Decode_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L763)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L763)
 
 Queue one validated decode request while transferring payload ownership.
 
@@ -452,7 +452,7 @@ Queue one validated decode request while transferring payload ownership.
 graphics_parser_queue_kitty_response :: proc(state: ^Graphics_Parser_State, response: Kitty_Graphics_Response) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L796)
 
 Queue one bounded producer-correlated Kitty response value.
 
@@ -467,7 +467,7 @@ Returns:
 graphics_parser_queue_mutation_request :: proc(state: ^Graphics_Parser_State, request: Kitty_Mutation_Request) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L271)
 
 Retain one Kitty store mutation and assign its nonzero stream sequence.
 
@@ -479,7 +479,7 @@ Retain one Kitty store mutation and assign its nonzero stream sequence.
 graphics_parser_take_animation_command :: proc(state: ^Graphics_Parser_State) -> (: Kitty_Animation_Command, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L380)
 
 Remove and return the oldest retained Kitty animation effect.
 
@@ -491,7 +491,7 @@ Remove and return the oldest retained Kitty animation effect.
 graphics_parser_take_decode_request :: proc(state: ^Graphics_Parser_State) -> (: Graphics_Decode_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L778)
 
 Remove and return the oldest decode request with transfer ownership.
 
@@ -503,7 +503,7 @@ Remove and return the oldest decode request with transfer ownership.
 graphics_parser_take_frame :: proc(state: ^Graphics_Parser_State) -> (: Graphics_Frame, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L741)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L741)
 
 Remove and return the oldest completed frame.
 
@@ -521,7 +521,7 @@ Notes:
 graphics_parser_take_kitty_response :: proc(state: ^Graphics_Parser_State) -> (: Kitty_Graphics_Response, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L810)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L810)
 
 Remove and return the oldest bounded Kitty response value.
 
@@ -533,7 +533,7 @@ Remove and return the oldest bounded Kitty response value.
 graphics_parser_take_mutation_request :: proc(state: ^Graphics_Parser_State) -> (: Kitty_Mutation_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L305)
 
 Take only the ready head mutation, preserving terminal stream order.
 
@@ -547,7 +547,7 @@ Take only the ready head mutation, preserving terminal stream order.
 Graphics_Base64_Quantum :: struct {bytes: [3]u8, byte_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L173)
 
 Decoded bytes and initialized length for one canonical Base64 quantum.
 
@@ -559,7 +559,7 @@ Decoded bytes and initialized length for one canonical Base64 quantum.
 Graphics_Decode_Request :: struct {kind: Graphics_Decode_Kind, producer: termmodel.Terminal_Producer, transfer_id: termattachment.Transfer_Id, attachment_id: termattachment.Attachment_Id, mutation_sequence: u64, width: int, height: int, declared_byte_count: int, place: bool, geometry: termattachment.Placement_Geometry, preserve_aspect_ratio: bool, width_percent: int, height_percent: int, palette: [256]u32, palette_count: int, transparent_background: bool, image_id: u32, image_number: u32, placement_id: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L99)
 
 Bounded immutable decode input with synchronous placement intent.
 
@@ -571,7 +571,7 @@ Bounded immutable decode input with synchronous placement intent.
 Graphics_Frame :: struct {kind: Graphics_Frame_Kind, producer: termmodel.Terminal_Producer, transfer_id: termattachment.Transfer_Id, header: [GRAPHICS_HEADER_BYTE_CAPACITY]u8, header_byte_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L76)
 
 Bounded immutable framing result with transfer ownership passed to its consumer.
 
@@ -583,7 +583,7 @@ Bounded immutable framing result with transfer ownership passed to its consumer.
 Graphics_Parser_State :: struct {store: ^termattachment.Store, transfer_id: termattachment.Transfer_Id, semantics_enabled: bool, header: [GRAPHICS_HEADER_BYTE_CAPACITY]u8, header_byte_count: int, base64_quantum: [4]u8, base64_quantum_count: int, base64_finished: bool, invalid: bool, frames: [GRAPHICS_FRAME_CAPACITY]Graphics_Frame, frame_count: int, decode_requests: [GRAPHICS_DECODE_REQUEST_CAPACITY]Graphics_Decode_Request, decode_request_count: int, iterm_multipart_transfer_id: termattachment.Transfer_Id, iterm_multipart_producer: termmodel.Terminal_Producer, iterm_multipart_request: Graphics_Decode_Request, iterm_multipart_active: bool, kitty_responses: [KITTY_GRAPHICS_RESPONSE_CAPACITY]Kitty_Graphics_Response, kitty_response_count: int, kitty_animation_commands: [KITTY_ANIMATION_COMMAND_CAPACITY]Kitty_Animation_Command, kitty_animation_command_count: int, kitty_mutation_requests: [KITTY_MUTATION_REQUEST_CAPACITY]Kitty_Mutation_Request, kitty_mutation_request_count: int, kitty_mutation_sequence: u64, kitty_images: [KITTY_IMAGE_IDENTITY_CAPACITY]Kitty_Image_Identity, kitty_placements: [KITTY_PLACEMENT_IDENTITY_CAPACITY]Kitty_Placement_Identity, kitty_chunk_frame: Graphics_Frame, kitty_chunk_controls: Kitty_Controls, kitty_chunk_producer: termmodel.Terminal_Producer, kitty_chunk_active: bool, frame_rejection_count: u64, gif_preflight_acceptance_count: u64, gif_preflight_rejection_count: u64, kitty_response_rejection_count: u64, kitty_response_stale_discard_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L204)
 
 Retained incremental graphics parser and completed transaction queues.
 
@@ -595,7 +595,7 @@ Retained incremental graphics parser and completed transaction queues.
 Kitty_Animation_Command :: struct {attachment_id: termattachment.Attachment_Id, kind: Kitty_Animation_Command_Kind, current_frame: int, animation_state: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L146)
 
 Exact-generation command consumed by display playback in terminal stream order.
 
@@ -607,7 +607,7 @@ Exact-generation command consumed by display playback in terminal stream order.
 Kitty_Controls :: struct {action: Kitty_Graphics_Action, format: int, width: int, height: int, columns: int, rows: int, source_x: int, source_y: int, source_width: int, source_height: int, offset_x: int, offset_y: int, z_index: i32, gap_ms: i32, base_frame: int, edit_frame: int, current_frame: int, animation_state: int, loop_count: u32, background_rgba: u32, composition_mode: int, gap_specified: bool, background_specified: bool, preserve_cursor: bool, image_id: u32, image_number: u32, placement_id: u32, quiet: int, delete_selector: u8, zlib_compressed: bool, more: bool, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L30)
 
 Parsed, bounded controls for one supported Kitty command.
 
@@ -619,7 +619,7 @@ Parsed, bounded controls for one supported Kitty command.
 Kitty_Graphics_Response :: struct {producer: termmodel.Terminal_Producer, image_id: u32, image_number: u32, placement_id: u32, status: Kitty_Graphics_Response_Status}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L179)
 
 Producer-correlated values sufficient to encode one bounded Kitty response.
 
@@ -631,7 +631,7 @@ Producer-correlated values sufficient to encode one bounded Kitty response.
 Kitty_Image_Identity :: struct {image_id: u32, image_number: u32, attachment_id: termattachment.Attachment_Id, active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L188)
 
 Protocol image identity mapped to one current internal generation.
 
@@ -643,7 +643,7 @@ Protocol image identity mapped to one current internal generation.
 Kitty_Mutation_Request :: struct {sequence: u64, attachment_id: termattachment.Attachment_Id, temporary_attachment_id: termattachment.Attachment_Id, transfer_id: termattachment.Transfer_Id, controls: Kitty_Controls, kind: Kitty_Mutation_Kind, ready: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L162)
 
 Exact-generation Kitty mutation retained until prior preparation has completed.
 
@@ -655,6 +655,6 @@ Exact-generation Kitty mutation retained until prior preparation has completed.
 Kitty_Placement_Identity :: struct {placement_id: u32, image_id: u32, internal_id: termattachment.Placement_Id, active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/graphics/protocol/protocol.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/terminal/graphics/protocol/protocol.odin#L196)
 
 Protocol placement identity mapped to one current internal generation.

@@ -2,11 +2,11 @@
 
 # Odin Package `magnifier`
 
-Source: [`src/view/magnifier`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier)
+Source: [`src/view/magnifier`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier)
 
 ## Source Files
 
-- [`src/view/magnifier/magnifier.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier/magnifier.odin)
+- [`src/view/magnifier/magnifier.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier/magnifier.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/magnifier`](https://github.com/derekshoneycutt/Euclid/blob/31
 magnifier_desired_rect :: proc(pointer: geometry.Vector2, width, height: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier/magnifier.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier/magnifier.odin#L128)
 
 Place above the pointer, flip below when necessary, then clamp inside the window.
 
@@ -30,7 +30,7 @@ Place above the pointer, flip below when necessary, then clamp inside the window
 magnifier_input_desired_rect :: proc(source: geometry.Vector2, width, height: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier/magnifier.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier/magnifier.odin#L155)
 
 Place the caret lens on the side with room, then clamp it to the window.
 
@@ -42,7 +42,7 @@ Place the caret lens on the side with room, then clamp it to the window.
 magnifier_intersection :: proc(first, second: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier/magnifier.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier/magnifier.odin#L113)
 
 Return the positive-area intersection of two prepared rectangles.
 
@@ -54,7 +54,7 @@ Return the positive-area intersection of two prepared rectangles.
 magnifier_prepare :: proc(state: ^viewmodel.Ui_Magnifier_State, frame: Magnifier_Frame_Input) -> viewmodel.Ui_Magnifier_Presentation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier/magnifier.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier/magnifier.odin#L36)
 
 Prepare the selected pointer- or caret-anchored lens in logical display coordinates.
 
@@ -66,7 +66,7 @@ Prepare the selected pointer- or caret-anchored lens in logical display coordina
 magnifier_resolve_anchor :: proc(frame: Magnifier_Frame_Input) -> Magnifier_Anchor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier/magnifier.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier/magnifier.odin#L69)
 
 Resolve either the pointer or a visible caret without cross-mode fallback.
 
@@ -78,7 +78,7 @@ Resolve either the pointer or a visible caret without cross-mode fallback.
 magnifier_visible_caret :: proc(frame: Magnifier_Frame_Input) -> (: geometry.Rectangle, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier/magnifier.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier/magnifier.odin#L100)
 
 Restrict an input caret to its prepared clip and the visible window.
 
@@ -92,7 +92,7 @@ Restrict an input caret to its prepared clip and the visible window.
 Magnifier_Anchor :: struct {valid: bool, source: geometry.Vector2, lens_rect: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier/magnifier.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier/magnifier.odin#L29)
 
 Magnifier_Anchor contains one validated source point and its requested lens bounds.
 
@@ -104,6 +104,6 @@ Magnifier_Anchor contains one validated source point and its requested lens boun
 Magnifier_Frame_Input :: struct {enabled: bool, input_lock: bool, caret_anchor: geometry.Rectangle, caret_clip: geometry.Rectangle, caret_valid: bool, window_focused: bool, reduce_motion: bool, pointer: geometry.Vector2, width: f32, height: f32, delta_seconds: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/magnifier/magnifier.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/magnifier/magnifier.odin#L14)
 
 Magnifier_Frame_Input groups the bounded observations for one display frame.

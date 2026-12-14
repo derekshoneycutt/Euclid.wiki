@@ -2,13 +2,13 @@
 
 # Odin Package `profile`
 
-Source: [`src/evidence/profile`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile)
+Source: [`src/evidence/profile`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile)
 
 Package profile provides optional timing evidence that never defines correctness.
 
 ## Source Files
 
-- [`src/evidence/profile/profile.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin)
+- [`src/evidence/profile/profile.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin)
 
 ## Enums
 
@@ -20,7 +20,7 @@ Package profile provides optional timing evidence that never defines correctness
 Backend :: enum u8 {None, Spall}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L10)
 
 Timing implementation selected for one producer-owned profiler state.
 
@@ -34,7 +34,7 @@ Timing implementation selected for one producer-owned profiler state.
 counter :: proc(^State, string, i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L189)
 
 Accept a scalar counter without affecting runtime behavior.
 
@@ -54,7 +54,7 @@ Notes:
 destroy :: proc(state: ^State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L91)
 
 Flush and close the selected backend; no-op state needs no cleanup.
 
@@ -75,7 +75,7 @@ Notes:
 frame :: proc(state: ^State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L162)
 
 Mark one frame as a zero-duration static-name occurrence.
 
@@ -93,7 +93,7 @@ Side effects:
 init_none :: proc(state: ^State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L45)
 
 Reset profiling to the disabled no-op backend.
 
@@ -114,7 +114,7 @@ Notes:
 init_spall :: proc(state: ^State, path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L64)
 
 Open a Spall stream using caller-owned per-thread buffer storage.
 
@@ -140,7 +140,7 @@ Notes:
 message :: proc(state: ^State, name: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L175)
 
 Record a static diagnostic marker when the backend supports timing events.
 
@@ -159,7 +159,7 @@ Side effects:
 thread_name :: proc(state: ^State, name: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L148)
 
 Name the current producer thread in the active Spall stream.
 
@@ -178,7 +178,7 @@ Side effects:
 zone_begin :: proc(state: ^State, name: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L114)
 
 Begin one static-name timing zone when profiling is enabled.
 
@@ -197,7 +197,7 @@ Side effects:
 zone_end :: proc(state: ^State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L132)
 
 End the innermost timing zone when profiling is enabled.
 
@@ -220,7 +220,7 @@ Notes:
 State :: struct {backend: Backend, spall_context: spall.Context, spall_buffer: spall.Buffer, buffer_storage: [PROFILE_BUFFER_BYTES]byte, zone_depth: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/profile/profile.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/profile/profile.odin#L20)
 
 Per-thread timing state with fixed inline Spall buffering.
 

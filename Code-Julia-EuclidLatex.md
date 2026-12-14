@@ -25,8 +25,8 @@ Dynview owns tokenization, parsing, normalization, semantic compilation, and ren
 
 ## Source Files
 
-- [`src/julia/latex.jl`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/latex.jl)
-- [`src/julia/latex/facade.jl`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/latex/facade.jl)
+- [`src/julia/latex.jl`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/latex.jl)
+- [`src/julia/latex/facade.jl`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/latex/facade.jl)
 
 ## Functions
 
@@ -38,7 +38,7 @@ Dynview owns tokenization, parsing, normalization, semantic compilation, and ren
 TeXDocument(source::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/latex/facade.jl#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/latex/facade.jl#L7)
 
 Construct an unwrapped TeX document from any string-like source.
 
@@ -50,7 +50,7 @@ Construct an unwrapped TeX document from any string-like source.
 prime_latex!(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/latex/facade.jl#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/latex/facade.jl#L26)
 
 Prime canonical TeX serialization without publishing transient content.
 
@@ -62,7 +62,7 @@ Prime canonical TeX serialization without publishing transient content.
 Base.show(io::IO, ::MIME"text/latex", document::TeXDocument)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/latex/facade.jl#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/latex/facade.jl#L10)
 
 Write exact document source for Julia's canonical LaTeX MIME.
 
@@ -76,7 +76,7 @@ Write exact document source for Julia's canonical LaTeX MIME.
 @tex_str(source)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/latex/facade.jl#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/latex/facade.jl#L15)
 
 Create a raw, non-interpolating `TeXDocument` literal.
 
@@ -90,6 +90,6 @@ Create a raw, non-interpolating `TeXDocument` literal.
 struct TeXDocument
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/latex/facade.jl#L2)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/latex/facade.jl#L2)
 
 An unwrapped TeX document whose source is preserved exactly.

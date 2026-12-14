@@ -254,6 +254,9 @@
 - `native_accessibility.accesskit_tree_update` (`procedure`)
   [Reference](Code-Odin-native-accessibility#symbol-odin-odin-src-view-native-accessibility-procedure-accesskit-tree-update)
 
+- `uiaccordion.accordion_body_height` (`procedure`)
+  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-body-height)
+
 - `uiaccordion.accordion_content_clip` (`procedure`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-content-clip)
 
@@ -269,11 +272,8 @@
 - `ui.Accordion_Draw_Preparation` (`struct`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-struct-Accordion-Draw-Preparation)
 
-- `uiaccordion.accordion_error_indicator_geometry` (`procedure`)
-  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-error-indicator-geometry)
-
-- `uiaccordion.accordion_header_params` (`procedure`)
-  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-header-params)
+- `uiaccordion.accordion_header_height` (`procedure`)
+  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-header-height)
 
 - `uiaccordion.accordion_landscape_sections` (`procedure`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-landscape-sections)
@@ -284,6 +284,9 @@
 - `uiaccordion.accordion_layout` (`procedure`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-layout)
 
+- `uiaccordion.accordion_layout_tabs_and_sections` (`procedure`)
+  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-layout-tabs-and-sections)
+
 - `uiaccordion.accordion_panel_semantic_id` (`procedure`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-panel-semantic-id)
 
@@ -292,6 +295,9 @@
 
 - `uiaccordion.Accordion_Preparation` (`struct`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-struct-Accordion-Preparation)
+
+- `uiaccordion.accordion_section_clip` (`procedure`)
+  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-section-clip)
 
 - `uiaccordion.Accordion_Section_Descriptor` (`struct`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-struct-Accordion-Section-Descriptor)
@@ -310,6 +316,15 @@
 
 - `uiaccordion.accordion_semantic_id` (`procedure`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-semantic-id)
+
+- `uiaccordion.accordion_tab_badge_geometry` (`procedure`)
+  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-tab-badge-geometry)
+
+- `uiaccordion.accordion_tab_icon` (`procedure`)
+  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-tab-icon)
+
+- `ui.accordion_tooltip_offers_publish` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-accordion-tooltip-offers-publish)
 
 - `uiaccordion.accordion_transition_layout` (`procedure`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-transition-layout)
@@ -1169,6 +1184,9 @@
 - `bridge_animation.animation_append_to_registry` (`procedure`)
   [Reference](Code-Odin-bridge-animation#symbol-odin-odin-src-bridge-animation-procedure-animation-append-to-registry)
 
+- `viewdebugmcp.animation_apply_selection` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-animation-apply-selection)
+
 - `world.animation_authored_ink_reads_live_preferences` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-animation-authored-ink-reads-live-preferences)
 
@@ -1294,6 +1312,9 @@
 
 - `uianimation.animation_favorite_entry` (`procedure`)
   [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-favorite-entry)
+
+- `uianimation.animation_favorite_icon` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-favorite-icon)
 
 - `uianimation.animation_favorite_make_mutation` (`procedure`)
   [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-favorite-make-mutation)
@@ -2081,8 +2102,17 @@
 - `OdinJuliaBridge.animation_schema_id` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-animation-schema-id)
 
+- `julia_host.animation_selection_commit` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-selection-commit)
+
+- `julia_host.animation_selection_is_registered` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-selection-is-registered)
+
 - `scenario.animation_speed_double` (`procedure`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-animation-speed-double)
+
+- `uianimation.animation_speed_icon` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-speed-icon)
 
 - `scenario.animation_speed_normal` (`procedure`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-animation-speed-normal)
@@ -2155,6 +2185,9 @@
 
 - `termattachment.Animation_Timeline` (`struct`)
   [Reference](Code-Odin-termattachment#symbol-odin-odin-src-terminal-attachment-struct-Animation-Timeline)
+
+- `uianimation.animation_transport_toggle_icon` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-transport-toggle-icon)
 
 - `julia_host.Animation_Value_Abi_Identity` (`struct`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-struct-Animation-Value-Abi-Identity)
@@ -2324,6 +2357,9 @@
 - `termattachment.animation_view` (`procedure`)
   [Reference](Code-Odin-termattachment#symbol-odin-odin-src-terminal-attachment-procedure-animation-view)
 
+- `uianimation.animation_visibility_icon` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-visibility-icon)
+
 - `OdinJuliaBridge.AnimationContentInvocationABI` (`struct`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-struct-AnimationContentInvocationABI)
 
@@ -2428,6 +2464,9 @@
 
 - `modifier.append_trail` (`procedure`)
   [Reference](Code-Odin-modifier#symbol-odin-odin-src-animation-procedure-append-trail)
+
+- `debugmcpendpoint.append_u32_decimal` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-append-u32-decimal)
 
 - `julia_host.append_view_snapshot_record_payloads` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-append-view-snapshot-record-payloads)
@@ -2575,6 +2614,9 @@
 
 - `uilibrary.apply_pending_tree_reveal` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-apply-pending-tree-reveal)
+
+- `viewdebugmcp.apply_pending_viewport` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-apply-pending-viewport)
 
 - `collections.apply_remove_favorite_mutation` (`procedure`)
   [Reference](Code-Odin-collections#symbol-odin-odin-src-collections-procedure-apply-remove-favorite-mutation)
@@ -3794,6 +3836,21 @@
 - `builderui.builder_apply_tool_button_activation` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-apply-tool-button-activation)
 
+- `builderui.builder_apply_typed_arm_tool` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-apply-typed-arm-tool)
+
+- `builderui.builder_apply_typed_brush_size` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-apply-typed-brush-size)
+
+- `builderui.builder_apply_typed_palette` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-apply-typed-palette)
+
+- `builderui.builder_apply_typed_select_mode` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-apply-typed-select-mode)
+
+- `builderui.builder_apply_typed_visibility` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-apply-typed-visibility)
+
 - `julia_host.builder_begin` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-begin)
 
@@ -3950,6 +4007,9 @@
 - `builderui.builder_circle_radius_drag_uses_radial_displacement` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-circle-radius-drag-uses-radial-displacement)
 
+- `viewdebugmcp.builder_circle_state_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-circle-state-name)
+
 - `builderui.builder_circle_status_message` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-circle-status-message)
 
@@ -4025,6 +4085,9 @@
 - `builderui.builder_continue_pointer_gesture` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-continue-pointer-gesture)
 
+- `debugmcpprotocol.BUILDER_CONTROL_ACTION_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-BUILDER-CONTROL-ACTION-NAMES)
+
 - `builderui.builder_control_press_id` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-control-press-id)
 
@@ -4057,9 +4120,6 @@
 
 - `builderui.builder_draw_contextual_controls` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-draw-contextual-controls)
-
-- `builderui.builder_draw_cursor_icon` (`procedure`)
-  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-draw-cursor-icon)
 
 - `builderui.builder_draw_endpoint_handle` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-draw-endpoint-handle)
@@ -4126,6 +4186,9 @@
 
 - `builderui.builder_empty_workspace_hides_contextual_options` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-empty-workspace-hides-contextual-options)
+
+- `viewdebugmcp.builder_endpoint_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-endpoint-name)
 
 - `julia_host.builder_enqueue_circle` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-enqueue-circle)
@@ -4319,6 +4382,9 @@
 - `julia_host.builder_job_is_line_edit` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-job-is-line-edit)
 
+- `viewdebugmcp.builder_job_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-job-name)
+
 - `julia_host.builder_job_request_id` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-job-request-id)
 
@@ -4427,6 +4493,9 @@
 - `julia_host.builder_line_retries_native_operation_slot_pressure` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-line-retries-native-operation-slot-pressure)
 
+- `viewdebugmcp.builder_line_state_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-line-state-name)
+
 - `builderui.builder_line_status_message` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-line-status-message)
 
@@ -4459,6 +4528,21 @@
 
 - `julia_host.builder_mark_runtime_point_entities` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-mark-runtime-point-entities)
+
+- `builderui.builder_mcp_board_pointer_projection` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-mcp-board-pointer-projection)
+
+- `view.builder_mcp_pointer_action` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-builder-mcp-pointer-action)
+
+- `builderui.builder_mcp_pointer_apply_phase` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-mcp-pointer-apply-phase)
+
+- `builderui.builder_mcp_pointer_frame` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-mcp-pointer-frame)
+
+- `debugmcpprotocol.BUILDER_MODE_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-BUILDER-MODE-NAMES)
 
 - `builderui.builder_move_command_result` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-move-command-result)
@@ -4526,6 +4610,9 @@
 - `builderui.builder_pending_visibility_waits_for_style_admission` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-pending-visibility-waits-for-style-admission)
 
+- `viewdebugmcp.builder_phase_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-phase-name)
+
 - `builderui.builder_placement_kind` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-placement-kind)
 
@@ -4541,6 +4628,9 @@
 - `julia_host.builder_point_enqueue_status` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-point-enqueue-status)
 
+- `viewdebugmcp.builder_point_state_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-point-state-name)
+
 - `builderui.builder_point_status_message` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-point-status-message)
 
@@ -4552,6 +4642,24 @@
 
 - `julia_host.builder_point_world_capacity_available` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-point-world-capacity-available)
+
+- `debugmcpprotocol.BUILDER_POINTER_ACTION_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-BUILDER-POINTER-ACTION-NAMES)
+
+- `viewdebugmcp.builder_pointer_click_sample` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-pointer-click-sample)
+
+- `viewdebugmcp.builder_pointer_drag_sample` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-pointer-drag-sample)
+
+- `viewdebugmcp.builder_pointer_invalid_detail` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-pointer-invalid-detail)
+
+- `viewdebugmcp.builder_pointer_request_valid` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-pointer-request-valid)
+
+- `viewdebugmcp.builder_pointer_visible_sample` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-pointer-visible-sample)
 
 - `julia_host.builder_pop_head` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-pop-head)
@@ -4573,6 +4681,9 @@
 
 - `builderui.builder_prepare_line_tool_button` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-prepare-line-tool-button)
+
+- `builderui.builder_prepare_mcp_or_board_gesture` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-prepare-mcp-or-board-gesture)
 
 - `builderui.builder_prepare_palette_buttons` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-prepare-palette-buttons)
@@ -4751,6 +4862,9 @@
 - `builderui.builder_scroll_layout` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-scroll-layout)
 
+- `debugmcpprotocol.BUILDER_SECTION_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-BUILDER-SECTION-NAMES)
+
 - `builderui.builder_select_button_returns_to_neutral_mode` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-select-button-returns-to-neutral-mode)
 
@@ -4787,6 +4901,15 @@
 - `builderui.builder_selection_breathing_scales_radius_and_respects_reduced_motion` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-selection-breathing-scales-radius-and-respects-reduced-motion)
 
+- `viewdebugmcp.builder_selection_generation` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-selection-generation)
+
+- `viewdebugmcp.builder_selection_id` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-selection-id)
+
+- `viewdebugmcp.builder_selection_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-selection-name)
+
 - `builderui.builder_set_pending_visibility_command` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-set-pending-visibility-command)
 
@@ -4807,6 +4930,9 @@
 
 - `builderui.builder_status_message` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-status-message)
+
+- `viewdebugmcp.builder_status_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-status-name)
 
 - `builderui.builder_status_override` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-status-override)
@@ -4852,6 +4978,9 @@
 
 - `builderui.builder_surface_overlay_active` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-surface-overlay-active)
+
+- `builderui.builder_surface_selection_ready` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-surface-selection-ready)
 
 - `builderui.builder_surface_test_cancel_circle` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-surface-test-cancel-circle)
@@ -4934,6 +5063,9 @@
 - `julia_host.builder_test_state_destroy` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-builder-test-state-destroy)
 
+- `viewdebugmcp.builder_tool_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-builder-tool-name)
+
 - `builderui.builder_tool_semantic_value` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-tool-semantic-value)
 
@@ -4951,6 +5083,9 @@
 
 - `builderui.builder_try_begin_line_endpoint_drag` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-try-begin-line-endpoint-drag)
+
+- `builderui.builder_typed_controls_admissible` (`procedure`)
+  [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-typed-controls-admissible)
 
 - `builderui.builder_unowned_release_does_not_place` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-builder-unowned-release-does-not-place)
@@ -5468,8 +5603,26 @@
 - `bridge_scene.capture_active_operation_submission` (`procedure`)
   [Reference](Code-Odin-bridge-scene#symbol-odin-odin-src-bridge-scene-procedure-capture-active-operation-submission)
 
+- `viewdebugmcp.capture_after_present` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-after-present)
+
 - `bridge_scene.capture_animation_query_snapshot` (`procedure`)
   [Reference](Code-Odin-bridge-scene#symbol-odin-odin-src-bridge-scene-procedure-capture-animation-query-snapshot)
+
+- `viewdebugmcp.capture_arm_world` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-arm-world)
+
+- `viewdebugmcp.capture_complete` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-complete)
+
+- `viewdebugmcp.capture_complete_failure` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-complete-failure)
+
+- `debugmcpendpoint.capture_discard` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-capture-discard)
+
+- `viewdebugmcp.capture_discard_retained` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-discard-retained)
 
 - `viewevidence.capture_evidence_checkpoint` (`procedure`)
   [Reference](Code-Odin-viewevidence#symbol-odin-odin-src-view-evidence-procedure-capture-evidence-checkpoint)
@@ -5477,11 +5630,20 @@
 - `viewevidence.capture_evidence_point` (`procedure`)
   [Reference](Code-Odin-viewevidence#symbol-odin-odin-src-view-evidence-procedure-capture-evidence-point)
 
+- `viewdebugmcp.capture_export_private` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-export-private)
+
 - `julia_host.capture_native_plane_test_request` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-capture-native-plane-test-request)
 
+- `debugmcpendpoint.capture_open` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-capture-open)
+
 - `bridge_scene.capture_particle_command` (`procedure`)
   [Reference](Code-Odin-bridge-scene#symbol-odin-odin-src-bridge-scene-procedure-capture-particle-command)
+
+- `debugmcpendpoint.capture_path` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-capture-path)
 
 - `capture.capture_path_safe` (`procedure`)
   [Reference](Code-Odin-capture#symbol-odin-odin-src-evidence-capture-procedure-capture-path-safe)
@@ -5489,8 +5651,38 @@
 - `capture.Capture_Proc` (`procedure`)
   [Reference](Code-Odin-capture#symbol-odin-odin-src-evidence-capture-procedure-Capture-Proc)
 
+- `viewdebugmcp.capture_publish_reply` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-publish-reply)
+
+- `viewdebugmcp.capture_publish_success` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-publish-success)
+
+- `debugmcpendpoint.capture_read_owned` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-capture-read-owned)
+
+- `debugmcpendpoint.capture_request_digits` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-capture-request-digits)
+
+- `debugmcpendpoint.capture_reserve` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-capture-reserve)
+
+- `viewdebugmcp.capture_resize_acquired` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-resize-acquired)
+
+- `viewdebugmcp.capture_resize_dimensions` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-resize-dimensions)
+
+- `viewdebugmcp.capture_retire_stale` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-capture-retire-stale)
+
 - `bridge_scene.capture_shape_command` (`procedure`)
   [Reference](Code-Odin-bridge-scene#symbol-odin-odin-src-bridge-scene-procedure-capture-shape-command)
+
+- `debugmcpendpoint.capture_size` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-capture-size)
+
+- `debugmcpprotocol.CAPTURE_TARGET_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-CAPTURE-TARGET-NAMES)
 
 - `EuclidRepl.cardioid!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-cardioid)
@@ -5848,6 +6040,12 @@
 
 - `julia_host.clear_stale_published_view` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-clear-stale-published-view)
+
+- `debugmcpendpoint.client_close` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-client-close)
+
+- `debugmcpendpoint.client_connect` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-client-connect)
 
 - `termclipboard.Clipboard_Action` (`struct`)
   [Reference](Code-Odin-termclipboard#symbol-odin-odin-src-terminal-clipboard-struct-Clipboard-Action)
@@ -7568,6 +7766,9 @@
 - `evidence_trace.Correlation_Kind` (`enum`)
   [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-enum-Correlation-Kind)
 
+- `evidence_trace.CORRELATION_KIND_NAMES` (`constant`)
+  [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-constant-CORRELATION-KIND-NAMES)
+
 - `operations.count_claim_diagnostics` (`procedure`)
   [Reference](Code-Odin-operations#symbol-odin-odin-src-animation-operations-procedure-count-claim-diagnostics)
 
@@ -8114,6 +8315,9 @@
 - `scenario.deadline_from` (`procedure`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-deadline-from)
 
+- `core.DEBUG_MCP_ENABLED` (`constant`)
+  [Reference](Code-Odin-core#symbol-odin-odin-src-core-constant-DEBUG-MCP-ENABLED)
+
 - `termgrid.Dec_Saved_State` (`struct`)
   [Reference](Code-Odin-termgrid#symbol-odin-odin-src-terminal-grid-struct-Dec-Saved-State)
 
@@ -8126,8 +8330,23 @@
 - `termgraphicsnative.decode_animated_gif` (`procedure`)
   [Reference](Code-Odin-termgraphicsnative#symbol-odin-odin-src-terminal-graphics-native-procedure-decode-animated-gif)
 
+- `debugmcpprotocol.decode_builder_expansion` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-builder-expansion)
+
+- `debugmcpprotocol.decode_correlation` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-correlation)
+
+- `debugmcpprotocol.decode_cursor` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-cursor)
+
+- `debugmcpprotocol.decode_dust_expansion` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-dust-expansion)
+
 - `termgraphicsprepare.decode_gif_animation` (`procedure`)
   [Reference](Code-Odin-termgraphicsprepare#symbol-odin-odin-src-terminal-graphics-prepare-procedure-decode-gif-animation)
+
+- `debugmcpprotocol.decode_header` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-header)
 
 - `julia_host.decode_highlight_identity` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-decode-highlight-identity)
@@ -8144,8 +8363,35 @@
 - `julia_host.decode_julia_control` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-decode-julia-control)
 
+- `debugmcpprotocol.decode_kind_list` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-kind-list)
+
+- `debugmcpprotocol.decode_pointer_expansion` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-pointer-expansion)
+
 - `termgraphicsprepare.decode_preflighted_gif_animation` (`procedure`)
   [Reference](Code-Odin-termgraphicsprepare#symbol-odin-odin-src-terminal-graphics-prepare-procedure-decode-preflighted-gif-animation)
+
+- `debugmcpprotocol.decode_reply` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-reply)
+
+- `debugmcpprotocol.decode_reply_metadata` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-reply-metadata)
+
+- `debugmcpprotocol.decode_request` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-request)
+
+- `debugmcpprotocol.decode_request_actions` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-request-actions)
+
+- `debugmcpprotocol.decode_request_expansion` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-request-expansion)
+
+- `debugmcpprotocol.decode_request_payload` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-request-payload)
+
+- `debugmcpprotocol.decode_request_tail` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-decode-request-tail)
 
 - `termgraphicsnative.decode_static_image` (`procedure`)
   [Reference](Code-Odin-termgraphicsnative#symbol-odin-odin-src-terminal-graphics-native-procedure-decode-static-image)
@@ -8309,8 +8555,26 @@
 - `diagnostics.Diagnostic_Level` (`constant`)
   [Reference](Code-Odin-diagnostics#symbol-odin-odin-src-diagnostics-constant-Diagnostic-Level)
 
+- `debugmcpprotocol.DIAGNOSTIC_LEVEL_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-DIAGNOSTIC-LEVEL-NAMES)
+
 - `julia_host.diagnostic_occurrence_should_log` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-diagnostic-occurrence-should-log)
+
+- `diagnostics.diagnostics_copy_records` (`procedure`)
+  [Reference](Code-Odin-diagnostics#symbol-odin-odin-src-diagnostics-procedure-diagnostics-copy-records)
+
+- `diagnostics.diagnostics_copy_since` (`procedure`)
+  [Reference](Code-Odin-diagnostics#symbol-odin-odin-src-diagnostics-procedure-diagnostics-copy-since)
+
+- `diagnostics.diagnostics_copy_utf8` (`procedure`)
+  [Reference](Code-Odin-diagnostics#symbol-odin-odin-src-diagnostics-procedure-diagnostics-copy-utf8)
+
+- `diagnostics.diagnostics_dropped_count` (`procedure`)
+  [Reference](Code-Odin-diagnostics#symbol-odin-odin-src-diagnostics-procedure-diagnostics-dropped-count)
+
+- `diagnostics.diagnostics_record_append` (`procedure`)
+  [Reference](Code-Odin-diagnostics#symbol-odin-odin-src-diagnostics-procedure-diagnostics-record-append)
 
 - `EuclidRepl.dimpled_limacon!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-dimpled-limacon)
@@ -8326,6 +8590,33 @@
 
 - `EuclidRepl.discard_stale_active_operation_outcomes!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-discard-stale-active-operation-outcomes)
+
+- `debugmcpendpoint.discover_directory_entry` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-discover-directory-entry)
+
+- `debugmcpendpoint.discover_entry_pid` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-discover-entry-pid)
+
+- `debugmcpendpoint.discover_explicit` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-discover-explicit)
+
+- `debugmcpendpoint.discover_finish_kind` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-discover-finish-kind)
+
+- `debugmcpendpoint.discover_in` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-discover-in)
+
+- `debugmcpendpoint.discover_prune_stale` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-discover-prune-stale)
+
+- `debugmcpendpoint.discover_retain_entry` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-discover-retain-entry)
+
+- `debugmcpendpoint.discover_single` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-discover-single)
+
+- `debugmcpendpoint.discovery_is_owned_socket` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-discovery-is-owned-socket)
 
 - `EuclidAnimations.displacement_from_vector_and_length` (`function`)
   [Reference](Code-Julia-EuclidAnimations#symbol-julia-EuclidAnimations-function-displacement-from-vector-and-length)
@@ -9335,8 +9626,29 @@
 - `ui.draw_encoded_accordion_geometry` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-geometry)
 
+- `ui.draw_encoded_accordion_header` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-header)
+
+- `ui.draw_encoded_accordion_header_surface` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-header-surface)
+
 - `ui.draw_encoded_accordion_headers` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-headers)
+
+- `ui.draw_encoded_accordion_section` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-section)
+
+- `ui.draw_encoded_accordion_section_text` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-section-text)
+
+- `ui.draw_encoded_accordion_tab_badge` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-tab-badge)
+
+- `ui.draw_encoded_accordion_tab_bar_outline` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-tab-bar-outline)
+
+- `ui.draw_encoded_accordion_tabs` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-tabs)
 
 - `uianimation.draw_encoded_animation_control_backing` (`procedure`)
   [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-draw-encoded-animation-control-backing)
@@ -9461,9 +9773,6 @@
 - `uioverlay.draw_encoded_context_menu` (`procedure`)
   [Reference](Code-Odin-uioverlay#symbol-odin-odin-src-view-ui-overlay-procedure-draw-encoded-context-menu)
 
-- `uianimation.draw_encoded_control_glyph` (`procedure`)
-  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-draw-encoded-control-glyph)
-
 - `world.draw_encoded_curve_visible_runs` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-draw-encoded-curve-visible-runs)
 
@@ -9493,9 +9802,6 @@
 
 - `uianimation.draw_encoded_exercise_header_row` (`procedure`)
   [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-draw-encoded-exercise-header-row)
-
-- `uianimation.draw_encoded_favorite_star` (`procedure`)
-  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-draw-encoded-favorite-star)
 
 - `ui.draw_encoded_focus_outline` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-encoded-focus-outline)
@@ -9622,9 +9928,6 @@
 
 - `uipresentation.draw_encoded_presentation_text` (`procedure`)
   [Reference](Code-Odin-uipresentation#symbol-odin-odin-src-view-ui-presentation-procedure-draw-encoded-presentation-text)
-
-- `uianimation.draw_encoded_refresh_glyph` (`procedure`)
-  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-draw-encoded-refresh-glyph)
 
 - `world.draw_encoded_ring_shadow` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-draw-encoded-ring-shadow)
@@ -9868,6 +10171,9 @@
 
 - `native.draw_encoder_triangle_ink_count` (`procedure`)
   [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-draw-encoder-triangle-ink-count)
+
+- `native.draw_encoder_ui_icon` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-draw-encoder-ui-icon)
 
 - `view.draw_exercise_link_notice` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-draw-exercise-link-notice)
@@ -10268,6 +10574,9 @@
 - `viewtext.draw_wrapped_text_row` (`procedure`)
   [Reference](Code-Odin-viewtext#symbol-odin-odin-src-view-ui-text-procedure-draw-wrapped-text-row)
 
+- `debugmcpprotocol.DUST_ACTION_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-DUST-ACTION-NAMES)
+
 - `world.dust_atlas_set_pixel` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-dust-atlas-set-pixel)
 
@@ -10291,6 +10600,9 @@
 
 - `scenario.Dust_Distribution` (`enum`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-enum-Dust-Distribution)
+
+- `debugmcpprotocol.DUST_DISTRIBUTION_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-DUST-DISTRIBUTION-NAMES)
 
 - `native.Dust_Draw` (`struct`)
   [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-struct-Dust-Draw)
@@ -11369,11 +11681,20 @@
 - `ui_dynview.encode_circle` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-encode-circle)
 
+- `debugmcpprotocol.encode_correlation` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-correlation)
+
+- `debugmcpprotocol.encode_cursor` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-cursor)
+
 - `world.encode_formation_lights` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-encode-formation-lights)
 
 - `world.encode_formation_particles` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-encode-formation-particles)
+
+- `debugmcpprotocol.encode_header` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-header)
 
 - `ui_dynview.encode_inline_item` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-encode-inline-item)
@@ -11386,6 +11707,9 @@
 
 - `ui_dynview.encode_inline_shape` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-encode-inline-shape)
+
+- `debugmcpprotocol.encode_kind_list` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-kind-list)
 
 - `world.encode_low_particles` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-encode-low-particles)
@@ -11411,6 +11735,30 @@
 - `ui_dynview.encode_polygon` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-encode-polygon)
 
+- `debugmcpprotocol.encode_reply` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-reply)
+
+- `debugmcpprotocol.encode_reply_metadata` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-reply-metadata)
+
+- `debugmcpprotocol.encode_request` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-request)
+
+- `debugmcpprotocol.encode_request_expansion` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-request-expansion)
+
+- `debugmcpprotocol.encode_request_identity` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-request-identity)
+
+- `debugmcpprotocol.encode_request_inline` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-request-inline)
+
+- `debugmcpprotocol.encode_request_payload` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-request-payload)
+
+- `debugmcpprotocol.encode_request_tail` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-encode-request-tail)
+
 - `ui_dynview.encode_rule` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-encode-rule)
 
@@ -11419,6 +11767,9 @@
 
 - `view.encode_sdl_ui_geometry` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-encode-sdl-ui-geometry)
+
+- `view.encode_sdl_ui_panel_geometry` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-encode-sdl-ui-panel-geometry)
 
 - `view.encode_sdl_world_geometry` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-encode-sdl-world-geometry)
@@ -11504,6 +11855,9 @@
 - `startup.end_startup_phase` (`procedure`)
   [Reference](Code-Odin-startup#symbol-odin-odin-src-view-startup-procedure-end-startup-phase)
 
+- `debugmcpendpoint.endpoint_directory` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-endpoint-directory)
+
 - `bridge_exercise.enqueue_exercise_query` (`procedure`)
   [Reference](Code-Odin-bridge-exercise#symbol-odin-odin-src-bridge-exercise-procedure-enqueue-exercise-query)
 
@@ -11581,6 +11935,9 @@
 
 - `sqlite.Error` (`struct`)
   [Reference](Code-Odin-sqlite#symbol-odin-odin-src-sqlite-struct-Error)
+
+- `debugmcpprotocol.Error_Detail` (`enum`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-enum-Error-Detail)
 
 - `worldmodel.Euclid_Drawing_Surface` (`struct`)
   [Reference](Code-Odin-worldmodel#symbol-odin-odin-src-view-world-model-struct-Euclid-Drawing-Surface)
@@ -11780,14 +12137,17 @@
 - `scenario.Event_Kind_Entry` (`struct`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-struct-Event-Kind-Entry)
 
-- `evidence_export.event_kind_name` (`procedure`)
-  [Reference](Code-Odin-evidence-export#symbol-odin-odin-src-evidence-export-procedure-event-kind-name)
+- `scenario.event_kind_from_name` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-event-kind-from-name)
 
-- `evidence_export.EVENT_KIND_NAMES` (`constant`)
-  [Reference](Code-Odin-evidence-export#symbol-odin-odin-src-evidence-export-constant-EVENT-KIND-NAMES)
+- `evidence_trace.EVENT_KIND_NAMES` (`constant`)
+  [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-constant-EVENT-KIND-NAMES)
 
 - `scenario.EVENT_KINDS` (`constant`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-constant-EVENT-KINDS)
+
+- `debugmcpliveevents.Event_Match` (`struct`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-struct-Event-Match)
 
 - `evidence_trace.Event_Payload` (`struct`)
   [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-struct-Event-Payload)
@@ -12656,6 +13016,9 @@
 - `view.finish_sdl_frame_observations` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-finish-sdl-frame-observations)
 
+- `view.finish_sdl_mcp_builder_pointer` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-finish-sdl-mcp-builder-pointer)
+
 - `uilibrary.finish_tree_interaction` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-finish-tree-interaction)
 
@@ -12671,6 +13034,9 @@
 - `view.finish_window_frame` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-finish-window-frame)
 
+- `debugmcpprotocol.finite_f32` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-finite-f32)
+
 - `projection.fit_iso_scale_to_viewport` (`procedure`)
   [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-fit-iso-scale-to-viewport)
 
@@ -12685,6 +13051,9 @@
 
 - `EuclidRepl.five_point_hypotrochoid!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-five-point-hypotrochoid)
+
+- `debugmcpendpoint.fixed_cstring` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-fixed-cstring)
 
 - `evidence_trace.Flag` (`enum`)
   [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-enum-Flag)
@@ -13121,6 +13490,9 @@
 - `julia_host.format_julia_exception_message` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-format-julia-exception-message)
 
+- `debugmcpendpoint.format_server_path` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-format-server-path)
+
 - `particles.formation_accept_native_interval` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-formation-accept-native-interval)
 
@@ -13525,6 +13897,12 @@
 
 - `treeview.frame_issue` (`procedure`)
   [Reference](Code-Odin-treeview#symbol-odin-odin-src-view-ui-widgets-treeview-procedure-frame-issue)
+
+- `view.frame_service_mcp_capture` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-frame-service-mcp-capture)
+
+- `view.frame_world_capture_extent` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-frame-world-capture-extent)
 
 - `viewcapture.framebuffer_acquire_with_operations` (`procedure`)
   [Reference](Code-Odin-viewcapture#symbol-odin-odin-src-view-capture-procedure-framebuffer-acquire-with-operations)
@@ -14648,6 +15026,48 @@
 - `evidence_text.Handle` (`struct`)
   [Reference](Code-Odin-evidence-text#symbol-odin-odin-src-evidence-text-struct-Handle)
 
+- `viewdebugmcp.handle_builder_arm_tool` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-builder-arm-tool)
+
+- `viewdebugmcp.handle_builder_brush` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-builder-brush)
+
+- `viewdebugmcp.handle_builder_palette` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-builder-palette)
+
+- `viewdebugmcp.handle_builder_pointer` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-builder-pointer)
+
+- `viewdebugmcp.handle_builder_select_mode` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-builder-select-mode)
+
+- `viewdebugmcp.handle_builder_visibility` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-builder-visibility)
+
+- `viewdebugmcp.handle_capture_screenshot` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-capture-screenshot)
+
+- `viewdebugmcp.handle_control_builder` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-control-builder)
+
+- `viewdebugmcp.handle_control_dust` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-control-dust)
+
+- `viewdebugmcp.handle_control_playback` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-control-playback)
+
+- `viewdebugmcp.handle_dust_contact` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-dust-contact)
+
+- `viewdebugmcp.handle_dust_emit` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-dust-emit)
+
+- `viewdebugmcp.handle_dust_kick` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-dust-kick)
+
+- `viewdebugmcp.handle_inspect_request` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-inspect-request)
+
 - `termattachment.Handle_Outcome` (`enum`)
   [Reference](Code-Odin-termattachment#symbol-odin-odin-src-terminal-attachment-enum-Handle-Outcome)
 
@@ -14656,6 +15076,33 @@
 
 - `evidence_trace.Handle_Payload` (`struct`)
   [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-struct-Handle-Payload)
+
+- `viewdebugmcp.handle_reload_runtime` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-reload-runtime)
+
+- `viewdebugmcp.handle_resolve_animation` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-resolve-animation)
+
+- `viewdebugmcp.handle_search_library` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-search-library)
+
+- `viewdebugmcp.handle_select_animation` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-select-animation)
+
+- `viewdebugmcp.handle_set_view_content` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-set-view-content)
+
+- `viewdebugmcp.handle_set_viewport` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-set-viewport)
+
+- `viewdebugmcp.handle_wait_event` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-wait-event)
+
+- `viewdebugmcp.handle_wait_request` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-wait-request)
+
+- `viewdebugmcp.handle_wait_state` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-handle-wait-state)
 
 - `font.harfbuzz_copy_result` (`procedure`)
   [Reference](Code-Odin-font#symbol-odin-odin-src-view-font-procedure-harfbuzz-copy-result)
@@ -14731,6 +15178,9 @@
 
 - `collections.has_parent_cycle` (`procedure`)
   [Reference](Code-Odin-collections#symbol-odin-odin-src-collections-procedure-has-parent-cycle)
+
+- `debugmcpprotocol.header_payload_valid` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-header-payload-valid)
 
 - `view.headless_runtime_session_starts_steps_and_shuts_down_without_window` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-headless-runtime-session-starts-steps-and-shuts-down-without-window)
@@ -16982,11 +17432,284 @@
 - `input.Input_Text_Target_Kind` (`enum`)
   [Reference](Code-Odin-input#symbol-odin-odin-src-view-input-enum-Input-Text-Target-Kind)
 
+- `viewdebugmcp.inspect_animation_candidate_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-animation-candidate-name)
+
+- `viewdebugmcp.inspect_animation_matches` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-animation-matches)
+
+- `viewdebugmcp.inspect_append_animation` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-append-animation)
+
+- `viewdebugmcp.inspect_append_diagnostic` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-append-diagnostic)
+
+- `viewdebugmcp.inspect_append_event` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-append-event)
+
+- `viewdebugmcp.inspect_ascii_lower` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-ascii-lower)
+
+- `viewdebugmcp.inspect_bool_append` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-bool-append)
+
+- `viewdebugmcp.inspect_builder` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder)
+
+- `viewdebugmcp.inspect_builder_circle` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-circle)
+
+- `viewdebugmcp.inspect_builder_circles` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-circles)
+
+- `viewdebugmcp.inspect_builder_color` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-color)
+
+- `viewdebugmcp.inspect_builder_f32` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-f32)
+
+- `viewdebugmcp.inspect_builder_fifo` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-fifo)
+
+- `viewdebugmcp.inspect_builder_identity` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-identity)
+
+- `viewdebugmcp.inspect_builder_job` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-job)
+
+- `viewdebugmcp.inspect_builder_lines` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-lines)
+
+- `viewdebugmcp.inspect_builder_points` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-points)
+
+- `viewdebugmcp.inspect_builder_sections` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-sections)
+
+- `viewdebugmcp.inspect_builder_selection` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-selection)
+
+- `viewdebugmcp.inspect_builder_style` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-style)
+
+- `viewdebugmcp.inspect_builder_summary` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-summary)
+
+- `viewdebugmcp.inspect_builder_vector` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-builder-vector)
+
+- `viewdebugmcp.inspect_bytes_append` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-bytes-append)
+
+- `viewdebugmcp.inspect_copy_animation_page` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-copy-animation-page)
+
+- `viewdebugmcp.inspect_copy_kinds` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-copy-kinds)
+
+- `viewdebugmcp.inspect_copy_limited` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-copy-limited)
+
+- `viewdebugmcp.inspect_field` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-field)
+
+- `viewdebugmcp.inspect_get_state` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-get-state)
+
 - `termgraphicsprepare.inspect_gif_animation` (`procedure`)
   [Reference](Code-Odin-termgraphicsprepare#symbol-odin-odin-src-terminal-graphics-prepare-procedure-inspect-gif-animation)
 
+- `viewdebugmcp.inspect_i64_append` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-i64-append)
+
 - `termgraphicsprepare.inspect_image` (`procedure`)
   [Reference](Code-Odin-termgraphicsprepare#symbol-odin-odin-src-terminal-graphics-prepare-procedure-inspect-image)
+
+- `viewdebugmcp.inspect_int_append` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-int-append)
+
+- `viewdebugmcp.inspect_lane_set` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-lane-set)
+
+- `viewdebugmcp.inspect_level_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-level-name)
+
+- `viewdebugmcp.inspect_list_animations` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-list-animations)
+
+- `viewdebugmcp.inspect_min_level` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-min-level)
+
+- `viewdebugmcp.inspect_page_limit` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-page-limit)
+
+- `viewdebugmcp.inspect_read_diagnostics` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-read-diagnostics)
+
+- `viewdebugmcp.inspect_read_events` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-read-events)
+
+- `viewdebugmcp.inspect_record_candidate` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-record-candidate)
+
+- `viewdebugmcp.inspect_scene` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene)
+
+- `viewdebugmcp.inspect_scene_angle_payload` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-angle-payload)
+
+- `viewdebugmcp.inspect_scene_arc_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-arc-geometry)
+
+- `viewdebugmcp.inspect_scene_center_payload` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-center-payload)
+
+- `viewdebugmcp.inspect_scene_circle_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-circle-geometry)
+
+- `viewdebugmcp.inspect_scene_color` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-color)
+
+- `viewdebugmcp.inspect_scene_conic_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-conic-geometry)
+
+- `viewdebugmcp.inspect_scene_constraint` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-constraint)
+
+- `viewdebugmcp.inspect_scene_constraint_kind_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-constraint-kind-name)
+
+- `viewdebugmcp.inspect_scene_constraint_payload` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-constraint-payload)
+
+- `viewdebugmcp.inspect_scene_constraints` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-constraints)
+
+- `viewdebugmcp.inspect_scene_cycloid_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-cycloid-geometry)
+
+- `viewdebugmcp.inspect_scene_distance_payload` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-distance-payload)
+
+- `viewdebugmcp.inspect_scene_entities` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-entities)
+
+- `viewdebugmcp.inspect_scene_entity` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-entity)
+
+- `viewdebugmcp.inspect_scene_entity_ref` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-entity-ref)
+
+- `viewdebugmcp.inspect_scene_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-geometry)
+
+- `viewdebugmcp.inspect_scene_geometry_kind_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-geometry-kind-name)
+
+- `viewdebugmcp.inspect_scene_hyperbola_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-hyperbola-geometry)
+
+- `viewdebugmcp.inspect_scene_hyperbola_tool_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-hyperbola-tool-geometry)
+
+- `viewdebugmcp.inspect_scene_label` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-label)
+
+- `viewdebugmcp.inspect_scene_labels` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-labels)
+
+- `viewdebugmcp.inspect_scene_line_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-line-geometry)
+
+- `viewdebugmcp.inspect_scene_link_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-link-geometry)
+
+- `viewdebugmcp.inspect_scene_movement_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-movement-name)
+
+- `viewdebugmcp.inspect_scene_orientation` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-orientation)
+
+- `viewdebugmcp.inspect_scene_parabola` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-parabola)
+
+- `viewdebugmcp.inspect_scene_parabola_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-parabola-geometry)
+
+- `viewdebugmcp.inspect_scene_parabola_tool_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-parabola-tool-geometry)
+
+- `viewdebugmcp.inspect_scene_polygon_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-polygon-geometry)
+
+- `viewdebugmcp.inspect_scene_position` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-position)
+
+- `viewdebugmcp.inspect_scene_resolve_label` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-resolve-label)
+
+- `viewdebugmcp.inspect_scene_source` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-source)
+
+- `viewdebugmcp.inspect_scene_style` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-style)
+
+- `viewdebugmcp.inspect_scene_summary` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-summary)
+
+- `viewdebugmcp.inspect_scene_trochoid` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-trochoid)
+
+- `viewdebugmcp.inspect_scene_trochoid_geometry` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-trochoid-geometry)
+
+- `viewdebugmcp.inspect_scene_trochoid_tool` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-trochoid-tool)
+
+- `viewdebugmcp.inspect_scene_vector` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-scene-vector)
+
+- `viewdebugmcp.inspect_section_begin` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-section-begin)
+
+- `viewdebugmcp.inspect_state_animation` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-state-animation)
+
+- `viewdebugmcp.inspect_state_arena` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-state-arena)
+
+- `viewdebugmcp.inspect_state_memory` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-state-memory)
+
+- `viewdebugmcp.inspect_state_particles` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-state-particles)
+
+- `viewdebugmcp.inspect_state_presentation` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-state-presentation)
+
+- `viewdebugmcp.inspect_state_runtime` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-state-runtime)
+
+- `viewdebugmcp.inspect_state_summary` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-state-summary)
+
+- `viewdebugmcp.inspect_state_ui` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-state-ui)
+
+- `viewdebugmcp.inspect_state_ui_tlsf` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-state-ui-tlsf)
+
+- `viewdebugmcp.inspect_text_append` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-text-append)
+
+- `viewdebugmcp.inspect_text_find` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-text-find)
+
+- `viewdebugmcp.inspect_u64_append` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-u64-append)
+
+- `viewdebugmcp.inspect_write_candidates` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-inspect-write-candidates)
 
 - `viewmodel.inspection_view_admit_action` (`procedure`)
   [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-procedure-inspection-view-admit-action)
@@ -17021,8 +17744,14 @@
 - `inspectionview.inspection_view_finish_return` (`procedure`)
   [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-finish-return)
 
+- `debugmcpprotocol.INSPECTION_VIEW_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-INSPECTION-VIEW-NAMES)
+
 - `inspectionview.inspection_view_request` (`procedure`)
   [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-request)
+
+- `inspectionview.inspection_view_request_admissible` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-request-admissible)
 
 - `inspectionview.inspection_view_request_owner_return` (`procedure`)
   [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-request-owner-return)
@@ -17624,6 +18353,9 @@
 - `builderui.is_builder_selected` (`procedure`)
   [Reference](Code-Odin-builderui#symbol-odin-odin-src-view-ui-builder-procedure-is-builder-selected)
 
+- `scenario.is_known_state_name` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-is-known-state-name)
+
 - `files.is_lower_sha256` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-is-lower-sha256)
 
@@ -18167,6 +18899,15 @@
 - `evidence_trace.Kind` (`enum`)
   [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-enum-Kind)
 
+- `evidence_trace.kind_from_name` (`procedure`)
+  [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-procedure-kind-from-name)
+
+- `debugmcpliveevents.kind_is_retained` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-kind-is-retained)
+
+- `evidence_trace.kind_name` (`procedure`)
+  [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-procedure-kind-name)
+
 - `termattachment.kitty_animation_allocate` (`procedure`)
   [Reference](Code-Odin-termattachment#symbol-odin-odin-src-terminal-attachment-procedure-kitty-animation-allocate)
 
@@ -18317,6 +19058,15 @@
 - `evidence_trace.Lane` (`enum`)
   [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-enum-Lane)
 
+- `evidence_trace.lane_from_name` (`procedure`)
+  [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-procedure-lane-from-name)
+
+- `evidence_trace.lane_name` (`procedure`)
+  [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-procedure-lane-name)
+
+- `evidence_trace.LANE_NAMES` (`constant`)
+  [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-constant-LANE-NAMES)
+
 - `session.lane_selection_token` (`procedure`)
   [Reference](Code-Odin-session#symbol-odin-odin-src-evidence-session-procedure-lane-selection-token)
 
@@ -18391,6 +19141,9 @@
 
 - `app.launch_commit_overrides` (`procedure`)
   [Reference](Code-Odin-app#symbol-odin-odin-src-app-procedure-launch-commit-overrides)
+
+- `app.launch_enable_mcp_diagnostics` (`procedure`)
+  [Reference](Code-Odin-app#symbol-odin-odin-src-app-procedure-launch-enable-mcp-diagnostics)
 
 - `app.launch_has_overrides` (`procedure`)
   [Reference](Code-Odin-app#symbol-odin-odin-src-app-procedure-launch-has-overrides)
@@ -19010,6 +19763,12 @@
 - `uiwidgets.list_item_run_press` (`procedure`)
   [Reference](Code-Odin-uiwidgets#symbol-odin-odin-src-view-ui-widgets-procedure-list-item-run-press)
 
+- `debugmcpliveevents.live_event_matches` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-live-event-matches)
+
+- `debugmcpliveevents.live_kind_matches` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-live-kind-matches)
+
 - `EuclidRepl.load_exercise!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-load-exercise)
 
@@ -19060,6 +19819,9 @@
 
 - `julia_host.log_julia_mailbox_diagnostics` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-log-julia-mailbox-diagnostics)
+
+- `diagnostics.logging_enable_ring_only` (`procedure`)
+  [Reference](Code-Odin-diagnostics#symbol-odin-odin-src-diagnostics-procedure-logging-enable-ring-only)
 
 - `diagnostics.logging_start` (`procedure`)
   [Reference](Code-Odin-diagnostics#symbol-odin-odin-src-diagnostics-procedure-logging-start)
@@ -20888,6 +21650,9 @@
 - `EuclidRepl.numoptions` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-numoptions)
 
+- `viewevidence.observe_builder_state` (`procedure`)
+  [Reference](Code-Odin-viewevidence#symbol-odin-odin-src-view-evidence-procedure-observe-builder-state)
+
 - `viewevidence.observe_collection_delete_state` (`procedure`)
   [Reference](Code-Odin-viewevidence#symbol-odin-odin-src-view-evidence-procedure-observe-collection-delete-state)
 
@@ -21083,6 +21848,177 @@
 - `julia_host.owned_view_content_store` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-owned-view-content-store)
 
+- `viewdebugmcp.owner_add_arena_diagnostics` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-add-arena-diagnostics)
+
+- `viewdebugmcp.owner_admit_builder_pointer` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-admit-builder-pointer)
+
+- `viewdebugmcp.owner_admit_request` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-admit-request)
+
+- `viewdebugmcp.owner_animation_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-animation-name)
+
+- `viewdebugmcp.owner_arena_animation_snapshot` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-arena-animation-snapshot)
+
+- `viewdebugmcp.owner_arena_display_cache_snapshot` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-arena-display-cache-snapshot)
+
+- `viewdebugmcp.owner_arena_sharing_exchange_snapshot` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-arena-sharing-exchange-snapshot)
+
+- `viewdebugmcp.owner_arena_snapshot_slots_snapshot` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-arena-snapshot-slots-snapshot)
+
+- `viewdebugmcp.owner_attach_state` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-attach-state)
+
+- `viewdebugmcp.owner_cancel_request` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-cancel-request)
+
+- `viewdebugmcp.owner_complete_event_match` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-complete-event-match)
+
+- `viewdebugmcp.owner_complete_wait` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-complete-wait)
+
+- `viewdebugmcp.owner_create` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-create)
+
+- `viewdebugmcp.owner_destroy` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-destroy)
+
+- `viewdebugmcp.owner_disconnect` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-disconnect)
+
+- `viewdebugmcp.owner_dispatch_builder_pointer` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-builder-pointer)
+
+- `viewdebugmcp.owner_dispatch_capture` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-capture)
+
+- `viewdebugmcp.owner_dispatch_control_builder` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-control-builder)
+
+- `viewdebugmcp.owner_dispatch_control_dust` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-control-dust)
+
+- `viewdebugmcp.owner_dispatch_inspect` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-inspect)
+
+- `viewdebugmcp.owner_dispatch_invalid` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-invalid)
+
+- `viewdebugmcp.owner_dispatch_library` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-library)
+
+- `viewdebugmcp.owner_dispatch_pending` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-pending)
+
+- `viewdebugmcp.owner_dispatch_playback` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-playback)
+
+- `viewdebugmcp.owner_dispatch_reload` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-reload)
+
+- `viewdebugmcp.owner_dispatch_select` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-select)
+
+- `viewdebugmcp.owner_dispatch_view_content` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-view-content)
+
+- `viewdebugmcp.owner_dispatch_viewport` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-viewport)
+
+- `viewdebugmcp.owner_dispatch_wait` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-dispatch-wait)
+
+- `viewdebugmcp.owner_evaluate_event_wait` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-evaluate-event-wait)
+
+- `viewdebugmcp.owner_evaluate_state_wait` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-evaluate-state-wait)
+
+- `viewdebugmcp.owner_evaluate_waits` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-evaluate-waits)
+
+- `viewdebugmcp.owner_finish_builder_pointer` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-finish-builder-pointer)
+
+- `viewdebugmcp.owner_io_connection` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-io-connection)
+
+- `viewdebugmcp.owner_io_receive_one` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-io-receive-one)
+
+- `viewdebugmcp.owner_io_shutdown` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-io-shutdown)
+
+- `viewdebugmcp.owner_io_worker` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-io-worker)
+
+- `viewdebugmcp.owner_publish_snapshot` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-publish-snapshot)
+
+- `viewdebugmcp.owner_receive_cancellation` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-receive-cancellation)
+
+- `viewdebugmcp.owner_reconcile_builder_hold` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-reconcile-builder-hold)
+
+- `viewdebugmcp.owner_reply_immediate` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-reply-immediate)
+
+- `viewdebugmcp.owner_reply_immediate_locked` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-reply-immediate-locked)
+
+- `viewdebugmcp.owner_send_reply` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-send-reply)
+
+- `viewdebugmcp.owner_service_pending` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-service-pending)
+
+- `viewdebugmcp.owner_snapshot_animation` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-snapshot-animation)
+
+- `viewdebugmcp.owner_snapshot_focus` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-snapshot-focus)
+
+- `viewdebugmcp.owner_stamp_reply` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-stamp-reply)
+
+- `viewdebugmcp.owner_start_worker` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-start-worker)
+
+- `viewdebugmcp.owner_stop_and_destroy` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-stop-and-destroy)
+
+- `viewdebugmcp.owner_stop_worker` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-stop-worker)
+
+- `viewdebugmcp.owner_take_builder_pointer` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-take-builder-pointer)
+
+- `viewdebugmcp.owner_take_pending` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-take-pending)
+
+- `viewdebugmcp.owner_tool_mutates` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-tool-mutates)
+
+- `viewdebugmcp.owner_wait_cancel_reply` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-wait-cancel-reply)
+
+- `viewdebugmcp.owner_wait_poll` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-wait-poll)
+
+- `viewdebugmcp.owner_wait_ready_reply` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-wait-ready-reply)
+
+- `viewdebugmcp.owner_wait_reply` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-owner-wait-reply)
+
 - `files.packaged_asset_archive_exists_root` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-packaged-asset-archive-exists-root)
 
@@ -21182,8 +22118,17 @@
 - `app.parse_command_line_path` (`procedure`)
   [Reference](Code-Odin-app#symbol-odin-odin-src-app-procedure-parse-command-line-path)
 
+- `app.parse_debug_mcp_argument` (`procedure`)
+  [Reference](Code-Odin-app#symbol-odin-odin-src-app-procedure-parse-debug-mcp-argument)
+
+- `debugmcpendpoint.parse_decimal_u32` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-parse-decimal-u32)
+
 - `app.parse_dust_particle_max_param` (`procedure`)
   [Reference](Code-Odin-app#symbol-odin-odin-src-app-procedure-parse-dust-particle-max-param)
+
+- `debugmcpendpoint.parse_endpoint_pid` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-parse-endpoint-pid)
 
 - `scenario.Parse_Error` (`enum`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-enum-Parse-Error)
@@ -21385,6 +22330,9 @@
 
 - `pcre2.pcre2_cancellation_callout` (`procedure`)
   [Reference](Code-Odin-pcre2#symbol-odin-odin-src-pcre2-procedure-pcre2-cancellation-callout)
+
+- `debugmcpendpoint.peer_uid_matches` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-peer-uid-matches)
 
 - `modifier.pen_highlight_phase_request` (`procedure`)
   [Reference](Code-Odin-modifier#symbol-odin-odin-src-animation-procedure-pen-highlight-phase-request)
@@ -21617,11 +22565,17 @@
 - `recording.Playback` (`struct`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-struct-Playback)
 
+- `debugmcpprotocol.PLAYBACK_ACTION_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-PLAYBACK-ACTION-NAMES)
+
 - `recording.playback_activate` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-activate)
 
 - `recording.playback_admit_staged_recording_load` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-admit-staged-recording-load)
+
+- `viewdebugmcp.playback_apply_action` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-playback-apply-action)
 
 - `viewgraphics.playback_apply_command` (`procedure`)
   [Reference](Code-Odin-viewgraphics#symbol-odin-odin-src-view-terminal-graphics-procedure-playback-apply-command)
@@ -21718,6 +22672,12 @@
 
 - `viewgraphics.playback_resume` (`procedure`)
   [Reference](Code-Odin-viewgraphics#symbol-odin-odin-src-view-terminal-graphics-procedure-playback-resume)
+
+- `viewdebugmcp.playback_set_construction_paused` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-playback-set-construction-paused)
+
+- `viewdebugmcp.playback_show_completed` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-playback-show-completed)
 
 - `recording.playback_stage_recording_load` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-stage-recording-load)
@@ -21956,8 +22916,8 @@
 - `uiaccordion.prepare_accordion` (`procedure`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-prepare-accordion)
 
-- `uiaccordion.prepare_accordion_header_interactions` (`procedure`)
-  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-prepare-accordion-header-interactions)
+- `uiaccordion.prepare_accordion_tabs` (`procedure`)
+  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-prepare-accordion-tabs)
 
 - `ui.prepare_accordion_view` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-prepare-accordion-view)
@@ -22237,6 +23197,9 @@
 
 - `view.prepare_sdl_layout_and_effects` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-prepare-sdl-layout-and-effects)
+
+- `view.prepare_sdl_mcp_builder_pointer` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-prepare-sdl-mcp-builder-pointer)
 
 - `view.prepare_sdl_simulation_frame` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-prepare-sdl-simulation-frame)
@@ -22597,6 +23560,9 @@
 
 - `scenario.presentation_effects_state_matches` (`procedure`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-presentation-effects-state-matches)
+
+- `scenario.presentation_effects_state_name_known` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-presentation-effects-state-name-known)
 
 - `viewpresentation.presentation_effects_sync_surface` (`procedure`)
   [Reference](Code-Odin-viewpresentation#symbol-odin-odin-src-view-presentation-procedure-presentation-effects-sync-surface)
@@ -23017,6 +23983,9 @@
 
 - `app.print_command_line_help` (`procedure`)
   [Reference](Code-Odin-app#symbol-odin-odin-src-app-procedure-print-command-line-help)
+
+- `app.print_debug_automation_help` (`procedure`)
+  [Reference](Code-Odin-app#symbol-odin-odin-src-app-procedure-print-debug-automation-help)
 
 - `julia_host.print_formatted_julia_exception` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-print-formatted-julia-exception)
@@ -23639,6 +24608,9 @@
 - `settings.read_boolean_preference` (`procedure`)
   [Reference](Code-Odin-settings#symbol-odin-odin-src-settings-procedure-read-boolean-preference)
 
+- `debugmcpprotocol.read_f32` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-read-f32)
+
 - `settings.read_integer_preference` (`procedure`)
   [Reference](Code-Odin-settings#symbol-odin-odin-src-settings-procedure-read-integer-preference)
 
@@ -23648,14 +24620,26 @@
 - `files.read_packaged_sysimage_metadata` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-read-packaged-sysimage-metadata)
 
+- `debugmcpendpoint.read_ready` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-read-ready)
+
 - `files.read_tar_header` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-read-tar-header)
+
+- `debugmcpprotocol.read_u16` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-read-u16)
 
 - `termgraphicsprepare.read_u16_be` (`procedure`)
   [Reference](Code-Odin-termgraphicsprepare#symbol-odin-odin-src-terminal-graphics-prepare-procedure-read-u16-be)
 
+- `debugmcpprotocol.read_u32` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-read-u32)
+
 - `termgraphicsprepare.read_u32_be` (`procedure`)
   [Reference](Code-Odin-termgraphicsprepare#symbol-odin-odin-src-terminal-graphics-prepare-procedure-read-u32-be)
+
+- `debugmcpprotocol.read_u64` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-read-u64)
 
 - `sharing.Reader` (`struct`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-struct-Reader)
@@ -24260,6 +25244,12 @@
 - `dynview_math.recursive_script_metrics` (`procedure`)
   [Reference](Code-Odin-dynview-math#symbol-odin-odin-src-dynview-math-procedure-recursive-script-metrics)
 
+- `debugmcpendpoint.recv_exact` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-recv-exact)
+
+- `debugmcpendpoint.recv_frame` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-recv-frame)
+
 - `julia_host.recycle_rejected_animation_tick` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-recycle-rejected-animation-tick)
 
@@ -24437,14 +25427,11 @@
 - `termhistsearch.Regex_Progress_Result` (`struct`)
   [Reference](Code-Odin-termhistsearch#symbol-odin-odin-src-terminal-history-search-struct-Regex-Progress-Result)
 
-- `uiaccordion.register_accordion_header` (`procedure`)
-  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-register-accordion-header)
-
-- `uiaccordion.register_accordion_headers` (`procedure`)
-  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-register-accordion-headers)
-
 - `uiaccordion.register_accordion_panel` (`procedure`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-register-accordion-panel)
+
+- `uiaccordion.register_accordion_tabs` (`procedure`)
+  [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-register-accordion-tabs)
 
 - `uigif.register_gif_status` (`procedure`)
   [Reference](Code-Odin-uigif#symbol-odin-odin-src-view-ui-gif-procedure-register-gif-status)
@@ -24572,11 +25559,17 @@
 - `julia_host.request_animation_selection` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-request-animation-selection)
 
+- `julia_host.request_animation_tree_reveal` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-request-animation-tree-reveal)
+
 - `EuclidRepl.request_exercise_menu` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-request-exercise-menu)
 
 - `protocol.Request_Id` (`constant`)
   [Reference](Code-Odin-protocol#symbol-odin-odin-src-core-protocol-constant-Request-Id)
+
+- `debugmcpprotocol.request_new_fields_valid` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-request-new-fields-valid)
 
 - `evidence_trace.Request_Payload` (`struct`)
   [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-struct-Request-Payload)
@@ -24706,6 +25699,15 @@
 
 - `content_model.resolve_animation_content_specification` (`procedure`)
   [Reference](Code-Odin-content-model#symbol-odin-odin-src-core-content-procedure-resolve-animation-content-specification)
+
+- `viewdebugmcp.resolve_animation_leaf` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-resolve-animation-leaf)
+
+- `viewdebugmcp.resolve_animation_parent_name` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-resolve-animation-parent-name)
+
+- `viewdebugmcp.resolve_animation_text` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-resolve-animation-text)
 
 - `files.resolve_asset_unpack_dir` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-resolve-asset-unpack-dir)
@@ -26030,6 +27032,9 @@
 - `bridge_scene.scene_reveal_superseded_later` (`procedure`)
   [Reference](Code-Odin-bridge-scene#symbol-odin-odin-src-bridge-scene-procedure-scene-reveal-superseded-later)
 
+- `debugmcpprotocol.SCENE_SECTION_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-SCENE-SECTION-NAMES)
+
 - `julia_host.schedule_animation_tick` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-schedule-animation-tick)
 
@@ -27197,6 +28202,9 @@
 - `julia_host.seal_view_snapshot_record_payloads` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-seal-view-snapshot-record-payloads)
 
+- `debugmcpprotocol.SEARCH_ACTION_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-SEARCH-ACTION-NAMES)
+
 - `contentstore.search_append_suggestion_item` (`procedure`)
   [Reference](Code-Odin-contentstore#symbol-odin-odin-src-persistence-content-procedure-search-append-suggestion-item)
 
@@ -27509,6 +28517,9 @@
 - `uisemantics.semantic_generation_replacement` (`procedure`)
   [Reference](Code-Odin-uisemantics#symbol-odin-odin-src-view-ui-semantics-procedure-semantic-generation-replacement)
 
+- `uisemantics.semantic_hover_control_matches_target` (`procedure`)
+  [Reference](Code-Odin-uisemantics#symbol-odin-odin-src-view-ui-semantics-procedure-semantic-hover-control-matches-target)
+
 - `uisemantics.semantic_hover_focus_candidate` (`procedure`)
   [Reference](Code-Odin-uisemantics#symbol-odin-odin-src-view-ui-semantics-procedure-semantic-hover-focus-candidate)
 
@@ -27629,6 +28640,9 @@
 - `uisemantics.semantic_route_keyboard` (`procedure`)
   [Reference](Code-Odin-uisemantics#symbol-odin-odin-src-view-ui-semantics-procedure-semantic-route-keyboard)
 
+- `uisemantics.semantic_route_tab_arrow_focus` (`procedure`)
+  [Reference](Code-Odin-uisemantics#symbol-odin-odin-src-view-ui-semantics-procedure-semantic-route-tab-arrow-focus)
+
 - `uisemantics.semantic_route_traversal` (`procedure`)
   [Reference](Code-Odin-uisemantics#symbol-odin-odin-src-view-ui-semantics-procedure-semantic-route-traversal)
 
@@ -27655,6 +28669,9 @@
 
 - `uisemantics.semantic_tab_anchor_index` (`procedure`)
   [Reference](Code-Odin-uisemantics#symbol-odin-odin-src-view-ui-semantics-procedure-semantic-tab-anchor-index)
+
+- `uisemantics.semantic_tab_arrow_target_index` (`procedure`)
+  [Reference](Code-Odin-uisemantics#symbol-odin-odin-src-view-ui-semantics-procedure-semantic-tab-arrow-target-index)
 
 - `uisemantics.semantic_tab_stop_before` (`procedure`)
   [Reference](Code-Odin-uisemantics#symbol-odin-odin-src-view-ui-semantics-procedure-semantic-tab-stop-before)
@@ -27706,6 +28723,9 @@
 
 - `bridge_exercise.send_exercise_header_update` (`procedure`)
   [Reference](Code-Odin-bridge-exercise#symbol-odin-odin-src-bridge-exercise-procedure-send-exercise-header-update)
+
+- `debugmcpendpoint.send_frame` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-send-frame)
 
 - `julia_host.send_julia_ingress_control` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-send-julia-ingress-control)
@@ -27760,6 +28780,27 @@
 
 - `OdinJuliaBridge.serialize_presented_text` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-serialize-presented-text)
+
+- `debugmcpendpoint.server_accept` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-server-accept)
+
+- `debugmcpendpoint.server_bind` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-server-bind)
+
+- `debugmcpendpoint.server_close` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-server-close)
+
+- `debugmcpendpoint.server_prepare_directory` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-server-prepare-directory)
+
+- `debugmcpendpoint.server_release_active` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-server-release-active)
+
+- `debugmcpendpoint.server_start` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-server-start)
+
+- `debugmcpendpoint.server_start_in` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-server-start-in)
 
 - `viewgraphics.Service` (`struct`)
   [Reference](Code-Odin-viewgraphics#symbol-odin-odin-src-view-terminal-graphics-struct-Service)
@@ -27857,14 +28898,26 @@
 - `session.Session` (`struct`)
   [Reference](Code-Odin-session#symbol-odin-odin-src-evidence-session-struct-Session)
 
+- `session.session_accept_cumulative_event` (`procedure`)
+  [Reference](Code-Odin-session#symbol-odin-odin-src-evidence-session-procedure-session-accept-cumulative-event)
+
 - `session.session_accept_event` (`procedure`)
   [Reference](Code-Odin-session#symbol-odin-odin-src-evidence-session-procedure-session-accept-event)
+
+- `session.session_accept_live_producer_drops` (`procedure`)
+  [Reference](Code-Odin-session#symbol-odin-odin-src-evidence-session-procedure-session-accept-live-producer-drops)
 
 - `session.session_accept_ring` (`procedure`)
   [Reference](Code-Odin-session#symbol-odin-odin-src-evidence-session-procedure-session-accept-ring)
 
 - `view.session_apply_startup_preferences` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-session-apply-startup-preferences)
+
+- `session.session_attach_all_live_window` (`procedure`)
+  [Reference](Code-Odin-session#symbol-odin-odin-src-evidence-session-procedure-session-attach-all-live-window)
+
+- `session.session_attach_live_window` (`procedure`)
+  [Reference](Code-Odin-session#symbol-odin-odin-src-evidence-session-procedure-session-attach-live-window)
 
 - `view.session_create_content_service` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-session-create-content-service)
@@ -30799,6 +31852,12 @@
 
 - `scenario.state_matches` (`procedure`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-state-matches)
+
+- `debugmcpprotocol.STATE_SECTION_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-STATE-SECTION-NAMES)
+
+- `debugmcpprotocol.STATE_SECTION_SUMMARY` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-STATE-SECTION-SUMMARY)
 
 - `sqlite.Statement` (`struct`)
   [Reference](Code-Odin-sqlite#symbol-odin-odin-src-sqlite-struct-Statement)
@@ -36644,6 +37703,9 @@
 - `bridge_scene.tool_dust_contact_on_floor` (`procedure`)
   [Reference](Code-Odin-bridge-scene#symbol-odin-odin-src-bridge-scene-procedure-tool-dust-contact-on-floor)
 
+- `debugmcpprotocol.Tool_Get_State` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-Tool-Get-State)
+
 - `bridge_scene.tool_lock_constraint` (`procedure`)
   [Reference](Code-Odin-bridge-scene#symbol-odin-odin-src-bridge-scene-procedure-tool-lock-constraint)
 
@@ -38369,8 +39431,41 @@
 - `ui.ui_hover_target` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-ui-hover-target)
 
+- `native.Ui_Icon_Atlas` (`struct`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-struct-Ui-Icon-Atlas)
+
+- `view.ui_icon_atlas_asset_paths` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-ui-icon-atlas-asset-paths)
+
+- `native.ui_icon_atlas_build_pixels` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-ui-icon-atlas-build-pixels)
+
+- `native.ui_icon_atlas_decode_png` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-ui-icon-atlas-decode-png)
+
+- `native.ui_icon_atlas_initialize` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-ui-icon-atlas-initialize)
+
+- `native.ui_icon_atlas_pack_icon` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-ui-icon-atlas-pack-icon)
+
+- `native.ui_icon_atlas_raster_tier` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-ui-icon-atlas-raster-tier)
+
+- `native.ui_icon_atlas_release` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-ui-icon-atlas-release)
+
+- `native.ui_icon_atlas_upload` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-ui-icon-atlas-upload)
+
+- `native.ui_icon_atlas_uv` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-ui-icon-atlas-uv)
+
 - `ui.ui_icon_button_capture_target` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-ui-icon-button-capture-target)
+
+- `native.ui_icon_raster_size` (`procedure`)
+  [Reference](Code-Odin-native#symbol-odin-odin-src-view-native-procedure-ui-icon-raster-size)
 
 - `ui.ui_input_box_keyboard_frame` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-ui-input-box-keyboard-frame)
@@ -39779,6 +40874,9 @@
 - `geometry.Vector3` (`constant`)
   [Reference](Code-Odin-geometry#symbol-odin-odin-src-core-geometry-constant-Vector3)
 
+- `debugmcpendpoint.verify_directory` (`procedure`)
+  [Reference](Code-Odin-debugmcpendpoint#symbol-odin-odin-src-debug-mcp-endpoint-procedure-verify-directory)
+
 - `dynview_math.vertical_math_content_clearance` (`procedure`)
   [Reference](Code-Odin-dynview-math#symbol-odin-odin-src-dynview-math-procedure-vertical-math-content-clearance)
 
@@ -39790,6 +40888,9 @@
 
 - `scenario.View_Content_Mime` (`enum`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-enum-View-Content-Mime)
+
+- `debugmcpprotocol.VIEW_CONTENT_MIME_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-VIEW-CONTENT-MIME-NAMES)
 
 - `bridgemodel.View_Content_Ready` (`struct`)
   [Reference](Code-Odin-bridgemodel#symbol-odin-odin-src-bridge-model-struct-View-Content-Ready)
@@ -40016,6 +41117,9 @@
 - `worldmodel.VIEW_WIDTH` (`constant`)
   [Reference](Code-Odin-worldmodel#symbol-odin-odin-src-view-world-model-constant-VIEW-WIDTH)
 
+- `debugmcpprotocol.Viewport_Field` (`enum`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-enum-Viewport-Field)
+
 - `projection.viewport_scale_factor` (`procedure`)
   [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-viewport-scale-factor)
 
@@ -40031,6 +41135,9 @@
 - `julia_host.wait_animation_lifecycle_completion` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-wait-animation-lifecycle-completion)
 
+- `debugmcpprotocol.WAIT_EVENT_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-WAIT-EVENT-NAMES)
+
 - `view.wait_for_julia_request` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-wait-for-julia-request)
 
@@ -40043,11 +41150,35 @@
 - `julia_host.wait_runtime_shutdown_completion` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-wait-runtime-shutdown-completion)
 
+- `viewdebugmcp.wait_start_cursor` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-wait-start-cursor)
+
+- `debugmcpprotocol.WAIT_STATE_NAMES` (`constant`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-constant-WAIT-STATE-NAMES)
+
+- `debugmcpliveevents.window_accept_event` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-window-accept-event)
+
+- `debugmcpliveevents.window_add_producer_drops` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-window-add-producer-drops)
+
+- `debugmcpliveevents.window_copy_page` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-window-copy-page)
+
+- `debugmcpliveevents.window_cursor_stale` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-window-cursor-stale)
+
+- `debugmcpliveevents.window_find_first` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-window-find-first)
+
 - `view.Window_Frame_Context` (`struct`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-struct-Window-Frame-Context)
 
 - `view.window_frame_context` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-window-frame-context)
+
+- `debugmcpliveevents.window_init` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-window-init)
 
 - `view.Window_Loading` (`struct`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-struct-Window-Loading)
@@ -40079,6 +41210,15 @@
 - `settings.window_mode_value` (`procedure`)
   [Reference](Code-Odin-settings#symbol-odin-odin-src-settings-procedure-window-mode-value)
 
+- `debugmcpliveevents.window_oldest_index` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-window-oldest-index)
+
+- `debugmcpliveevents.window_read_page` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-window-read-page)
+
+- `debugmcpliveevents.window_read_resume` (`procedure`)
+  [Reference](Code-Odin-debugmcpliveevents#symbol-odin-odin-src-debug-mcp-live-events-procedure-window-read-resume)
+
 - `view.Window_Scenario_Preparation` (`struct`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-struct-Window-Scenario-Preparation)
 
@@ -40087,6 +41227,9 @@
 
 - `view.window_session_admit_render` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-window-session-admit-render)
+
+- `view.window_session_attach_debug_mcp` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-window-session-attach-debug-mcp)
 
 - `view.window_session_begin` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-window-session-begin)
@@ -40105,6 +41248,9 @@
 
 - `view.window_session_release_runtime` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-window-session-release-runtime)
+
+- `view.window_session_service_debug_mcp` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-window-session-service-debug-mcp)
 
 - `view.window_session_step` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-window-session-step)
@@ -40195,6 +41341,18 @@
 
 - `shell.Word_Template` (`struct`)
   [Reference](Code-Odin-shell#symbol-odin-odin-src-terminal-shell-struct-Word-Template)
+
+- `viewdebugmcp.workspace_apply_search_query` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-workspace-apply-search-query)
+
+- `viewdebugmcp.workspace_prepare_view_content` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-workspace-prepare-view-content)
+
+- `viewdebugmcp.workspace_send_view_content` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-workspace-send-view-content)
+
+- `viewdebugmcp.workspace_validate_viewport` (`procedure`)
+  [Reference](Code-Odin-viewdebugmcp#symbol-odin-odin-src-view-debug-mcp-procedure-workspace-validate-viewport)
 
 - `shapes.world_angle_constraint_error` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-world-angle-constraint-error)
@@ -40706,6 +41864,9 @@
 - `artifact.write_bundle` (`procedure`)
   [Reference](Code-Odin-artifact#symbol-odin-odin-src-evidence-artifact-procedure-write-bundle)
 
+- `debugmcpprotocol.write_f32` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-write-f32)
+
 - `files.write_required_entry` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-write-required-entry)
 
@@ -40726,6 +41887,15 @@
 
 - `artifact.write_trace` (`procedure`)
   [Reference](Code-Odin-artifact#symbol-odin-odin-src-evidence-artifact-procedure-write-trace)
+
+- `debugmcpprotocol.write_u16` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-write-u16)
+
+- `debugmcpprotocol.write_u32` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-write-u32)
+
+- `debugmcpprotocol.write_u64` (`procedure`)
+  [Reference](Code-Odin-debugmcpprotocol#symbol-odin-odin-src-debug-mcp-protocol-procedure-write-u64)
 
 - `EuclidRepl.writeline` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-writeline)

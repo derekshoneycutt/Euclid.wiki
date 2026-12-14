@@ -2,11 +2,11 @@
 
 # Odin Package `coretext`
 
-Source: [`src/core/text`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text)
+Source: [`src/core/text`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text)
 
 ## Source Files
 
-- [`src/core/text/grapheme.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin)
+- [`src/core/text/grapheme.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/core/text`](https://github.com/derekshoneycutt/Euclid/blob/311354d
 text_codepoint_clamp_boundary :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L222)
 
 text_codepoint_clamp_boundary clamps one byte offset to a UTF-8 boundary.
 
@@ -30,7 +30,7 @@ text_codepoint_clamp_boundary clamps one byte offset to a UTF-8 boundary.
 text_emoji_zwj_precedes :: proc(text: string, boundary: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L172)
 
 text_emoji_zwj_precedes recognizes Extended_Pictographic Extend* ZWJ context.
 
@@ -42,7 +42,7 @@ text_emoji_zwj_precedes recognizes Extended_Pictographic Extend* ZWJ context.
 text_grapheme_boundary_for_column :: proc(text: string, column: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L91)
 
 text_grapheme_boundary_for_column maps a display column to the nearest cluster edge.
 
@@ -54,7 +54,7 @@ text_grapheme_boundary_for_column maps a display column to the nearest cluster e
 text_grapheme_breaks :: proc(text: string, boundary: int, previous, current: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L107)
 
 text_grapheme_breaks applies UAX #29 boundaries using Odin's Unicode properties.
 
@@ -66,7 +66,7 @@ text_grapheme_breaks applies UAX #29 boundaries using Odin's Unicode properties.
 text_grapheme_clamp_boundary :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L10)
 
 text_grapheme_clamp_boundary returns the preceding complete cluster boundary.
 
@@ -78,7 +78,7 @@ text_grapheme_clamp_boundary returns the preceding complete cluster boundary.
 text_grapheme_column :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L79)
 
 text_grapheme_column maps a byte boundary to its monospace display column.
 
@@ -90,7 +90,7 @@ text_grapheme_column maps a byte boundary to its monospace display column.
 text_grapheme_extend :: proc(codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L206)
 
 text_grapheme_extend unifies Extend, emoji modifier, and ZWNJ properties.
 
@@ -102,7 +102,7 @@ text_grapheme_extend unifies Extend, emoji modifier, and ZWNJ properties.
 text_grapheme_hangul_no_break :: proc(previous, current: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L139)
 
 text_grapheme_hangul_no_break implements the three Hangul syllable rules.
 
@@ -114,7 +114,7 @@ text_grapheme_hangul_no_break implements the three Hangul syllable rules.
 text_grapheme_next_boundary :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L42)
 
 text_grapheme_next_boundary returns the next complete cluster boundary.
 
@@ -126,7 +126,7 @@ text_grapheme_next_boundary returns the next complete cluster boundary.
 text_grapheme_previous_boundary :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L27)
 
 text_grapheme_previous_boundary returns the prior extended-grapheme boundary.
 
@@ -138,7 +138,7 @@ text_grapheme_previous_boundary returns the prior extended-grapheme boundary.
 text_grapheme_width :: proc(text: string, start, end: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L61)
 
 text_grapheme_width measures one cluster in monospace cells.
 
@@ -150,7 +150,7 @@ text_grapheme_width measures one cluster in monospace cells.
 text_indic_conjunct_precedes :: proc(text: string, boundary: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L156)
 
 text_indic_conjunct_precedes recognizes a linker sequence after a consonant.
 
@@ -162,7 +162,7 @@ text_indic_conjunct_precedes recognizes a linker sequence after a consonant.
 text_previous_rune :: proc(text: string, boundary: int) -> (: rune, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L212)
 
 text_previous_rune decodes the rune immediately before one known byte boundary.
 
@@ -174,6 +174,6 @@ text_previous_rune decodes the rune immediately before one known byte boundary.
 text_regional_indicator_count :: proc(text: string, boundary: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/text/grapheme.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/core/text/grapheme.odin#L191)
 
 text_regional_indicator_count counts the RI run ending immediately before a boundary.

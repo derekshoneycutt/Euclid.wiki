@@ -2,14 +2,14 @@
 
 # Odin Package `theme`
 
-Source: [`src/view/ui/theme`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme)
+Source: [`src/view/ui/theme`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme)
 
 ## Source Files
 
-- [`src/view/ui/theme/appearance.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/appearance.odin)
-- [`src/view/ui/theme/elevation.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/elevation.odin)
-- [`src/view/ui/theme/metrics.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin)
-- [`src/view/ui/theme/palette.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/palette.odin)
+- [`src/view/ui/theme/appearance.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/appearance.odin)
+- [`src/view/ui/theme/elevation.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/elevation.odin)
+- [`src/view/ui/theme/metrics.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin)
+- [`src/view/ui/theme/palette.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/palette.odin)
 
 ## Enums
 
@@ -21,7 +21,7 @@ Source: [`src/view/ui/theme`](https://github.com/derekshoneycutt/Euclid/blob/311
 Color_Role :: enum {Text, Tree_Text, Selection_Background, Selection_Text, Text_Selection_Background, Text_Selection_Foreground, History_Explorer_Selection_Background, Control_Border, Disabled_Text, Error_Text, Prompt_Text, Inline_Text, Terminal_Prompt, Terminal_Help, Terminal_Package, Terminal_Shell, Terminal_Preview}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/appearance.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/appearance.odin#L8)
 
 Color_Role identifies application-owned paint, never authored content or syntax faces.
 
@@ -33,7 +33,7 @@ Color_Role identifies application-owned paint, never authored content or syntax 
 Ui_Elevation :: enum {Low, Medium, High}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/elevation.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/elevation.odin#L7)
 
 Ui_Elevation names the shared UI surface hierarchy.
 
@@ -47,7 +47,7 @@ Ui_Elevation names the shared UI surface hierarchy.
 appearance_color :: proc(increased: bool, role: Color_Role) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/appearance.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/appearance.odin#L76)
 
 appearance_color resolves one role from an immutable Standard/Increased table.
 
@@ -59,7 +59,7 @@ appearance_color resolves one role from an immutable Standard/Increased table.
 draw_color :: proc(encoder: ^native.Draw_Encoder, role: Color_Role) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/appearance.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/appearance.odin#L90)
 
 draw_color resolves explicit application paint without inspecting source RGB values.
 
@@ -71,7 +71,7 @@ draw_color resolves explicit application paint without inspecting source RGB val
 increased_contrast :: proc(requested, system_requested: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/appearance.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/appearance.odin#L71)
 
 increased_contrast combines saved application intent with independent platform intent.
 
@@ -83,7 +83,7 @@ increased_contrast combines saved application intent with independent platform i
 prepare_draw_colors :: proc(encoder: ^native.Draw_Encoder, increased: bool, text_size_percent := 100) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/appearance.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/appearance.odin#L81)
 
 prepare_draw_colors borrows process-lifetime immutable colors for one consistent frame.
 
@@ -95,7 +95,7 @@ prepare_draw_colors borrows process-lifetime immutable colors for one consistent
 ui_control_scaled_metric :: proc(value: f32, text_percent, control_percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin#L171)
 
 ui_control_scaled_metric composes control and text geometry without altering fonts.
 
@@ -107,7 +107,7 @@ ui_control_scaled_metric composes control and text geometry without altering fon
 ui_control_size_metric :: proc(value: f32, control_percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin#L177)
 
 ui_control_size_metric scales a target-only metric without text-size side effects.
 
@@ -119,7 +119,7 @@ ui_control_size_metric scales a target-only metric without text-size side effect
 ui_control_size_scale :: proc(control_percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin#L165)
 
 ui_control_size_scale applies only the independent non-font control preference.
 
@@ -131,7 +131,7 @@ ui_control_size_scale applies only the independent non-font control preference.
 ui_effective_control_scale :: proc(text_percent, control_percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin#L156)
 
 ui_effective_control_scale preserves text-driven geometry while allowing larger controls.
 
@@ -143,7 +143,7 @@ ui_effective_control_scale preserves text-driven geometry while allowing larger 
 ui_font_size :: proc(percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin#L183)
 
 ui_font_size resolves a logical UI font size under the active text-size preference.
 
@@ -155,7 +155,7 @@ ui_font_size resolves a logical UI font size under the active text-size preferen
 ui_panel_button_height :: proc(text_percent: int, control_percent := CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin#L141)
 
 Keep panel action buttons padded consistently at every supported UI scale.
 
@@ -167,7 +167,7 @@ Keep panel action buttons padded consistently at every supported UI scale.
 ui_scaled_metric :: proc(value: f32, percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin#L188)
 
 ui_scaled_metric scales layout distances that are coupled to interface text.
 
@@ -179,7 +179,7 @@ ui_scaled_metric scales layout distances that are coupled to interface text.
 ui_text_scale_factor :: proc(percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin#L151)
 
 ui_text_scale_factor converts a validated text-size preference to a safe multiplier.
 
@@ -191,7 +191,7 @@ ui_text_scale_factor converts a validated text-size preference to a safe multipl
 ui_tree_row_height :: proc(text_percent: int, control_percent := CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin#L193)
 
 ui_tree_row_height keeps Library row hit targets matched to larger labels.
 
@@ -205,6 +205,6 @@ ui_tree_row_height keeps Library row hit targets matched to larger labels.
 Ui_Shadow_Preset :: struct {contact_offset: geometry.Vector2, cast_offset: geometry.Vector2, feather: f32, contact_opacity: f32, cast_opacity: f32, tint: color.Color_RGBA8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/elevation.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/elevation.odin#L14)
 
 Ui_Shadow_Preset stores logical-pixel geometry and opacity for one elevation.

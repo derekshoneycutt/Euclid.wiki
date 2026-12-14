@@ -2,25 +2,25 @@
 
 # Odin Package `dynview_layout`
 
-Source: [`src/dynview/layout`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout)
+Source: [`src/dynview/layout`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout)
 
 ## Source Files
 
-- [`src/dynview/layout/build.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin)
-- [`src/dynview/layout/displays.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/displays.odin)
-- [`src/dynview/layout/document_build.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin)
-- [`src/dynview/layout/document_build_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin)
-- [`src/dynview/layout/format_helpers.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/format_helpers.odin)
-- [`src/dynview/layout/greedy.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy.odin)
-- [`src/dynview/layout/greedy_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin)
-- [`src/dynview/layout/grid_geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin)
-- [`src/dynview/layout/lower.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin)
-- [`src/dynview/layout/optimal.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin)
-- [`src/dynview/layout/optimal_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin)
-- [`src/dynview/layout/scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/scroll.odin)
-- [`src/dynview/layout/storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/storage_test.odin)
-- [`src/dynview/layout/types.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin)
-- [`src/dynview/layout/vertical.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin)
+- [`src/dynview/layout/build.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin)
+- [`src/dynview/layout/displays.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/displays.odin)
+- [`src/dynview/layout/document_build.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin)
+- [`src/dynview/layout/document_build_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin)
+- [`src/dynview/layout/format_helpers.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/format_helpers.odin)
+- [`src/dynview/layout/greedy.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy.odin)
+- [`src/dynview/layout/greedy_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin)
+- [`src/dynview/layout/grid_geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin)
+- [`src/dynview/layout/lower.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin)
+- [`src/dynview/layout/optimal.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin)
+- [`src/dynview/layout/optimal_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin)
+- [`src/dynview/layout/scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/scroll.odin)
+- [`src/dynview/layout/storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/storage_test.odin)
+- [`src/dynview/layout/types.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin)
+- [`src/dynview/layout/vertical.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin)
 
 ## Constants
 
@@ -32,7 +32,7 @@ Source: [`src/dynview/layout`](https://github.com/derekshoneycutt/Euclid/blob/31
 LAYOUT_INLINE_SHAPE_HANDLERS :: [dynviewmodel.Dynview_Command_Kind]Layout_Inline_Shape_Handler{.Begin_Block = nil, .End_Block = nil, .Text_Run = nil, .Math_Glyph_Run = nil, .Math_Block = nil, .Script_Attach = nil, .Frac = nil, .Stretch_Delimiter = nil, .Matrix = nil, .Style_Override = nil, .Stack = nil, .Large_Op = nil, .Accent_Bar = nil, .Radical_Bar = nil, .Line_Break = nil, .Divider = nil, .Inline_Line = layout_consume_inline_line, .Inline_Box = layout_consume_inline_box, .Inline_Circle = layout_consume_inline_circle, .Inline_Filled_Box = layout_consume_inline_filled_box, .Inline_Filled_Circle = layout_consume_inline_filled_circle, .Inline_Pie_Section = layout_consume_inline_pie_section, .Inline_Perpendicular = layout_consume_inline_perpendicular, .Inline_Triangle = layout_consume_inline_triangle, .Inline_Pentagon = layout_consume_inline_pentagon}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L30)
 
 Dispatch table mapping each inline-shape command kind to its layout handler.
 Non-inline-shape kinds map to nil and are rejected by the caller.
@@ -45,7 +45,7 @@ Non-inline-shape kinds map to nil and are rejected by the caller.
 Layout_Inline_Shape_Handler :: #type proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L14)
 
 Uniform handler shape for one inline-shape layout command.
 
@@ -59,7 +59,7 @@ Uniform handler shape for one inline-shape layout command.
 Document_Break_Fallback :: enum u8 {None, Candidate_Limit, State_Limit, Work_Limit, No_Solution}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L56)
 
 Identify why bounded optimal search delegated to deterministic greedy breaking.
 
@@ -71,7 +71,7 @@ Identify why bounded optimal search delegated to deterministic greedy breaking.
 Document_Break_Fitness :: enum u8 {Tight, Decent, Loose, Very_Loose}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L48)
 
 Classify line adjustment so adjacent extreme lines can be discouraged.
 
@@ -85,7 +85,7 @@ Classify line adjustment so adjacent extreme lines can be discouraged.
 block_format_for_kind :: proc(block_kind: i32) -> Dynview_Block_Format {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/format_helpers.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/format_helpers.odin#L6)
 
 Return default block format values keyed by block kind.
 
@@ -97,7 +97,7 @@ Return default block format values keyed by block kind.
 cell_metrics_valid :: proc(metrics: Cell_Metrics) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L50)
 
 Report whether canonical cell dimensions and baseline are valid.
 
@@ -109,7 +109,7 @@ Report whether canonical cell dimensions and baseline are valid.
 chars_per_row_for_style :: proc(panel_width, text_padding, wrap_advance: f32, style: dyncore.Dynview_Text_Style) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1622)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1622)
 
 Return max wrapped chars for a style using style-aware wrap scale.
 
@@ -121,7 +121,7 @@ Return max wrapped chars for a style using style-aware wrap scale.
 document_adjust_label_body_spacing :: proc(builders: ^Document_Layout_Builders, sources: []dynviewmodel.Dynview_Document_Block, block_index: int, spacing: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L299)
 
 Remove spacing between a raised list label and its matching body block.
 
@@ -133,7 +133,7 @@ Remove spacing between a raised list label and its matching body block.
 document_append_layout_node :: proc(builders: ^Document_Layout_Builders, node: dynviewmodel.Dynview_Document_Layout_Node) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L268)
 
 Append one measured node to the bounded document layout transaction.
 
@@ -145,7 +145,7 @@ Append one measured node to the bounded document layout transaction.
 document_block_first_line_indent :: proc(block: dynviewmodel.Dynview_Document_Block, font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/displays.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/displays.odin#L53)
 
 Resolve the first-line indent supported by one semantic paragraph format.
 
@@ -157,7 +157,7 @@ Resolve the first-line indent supported by one semantic paragraph format.
 document_block_measure :: proc(block: dynviewmodel.Dynview_Document_Block, available_width, font_size: f32, label_column: f32 = 0, label_width: f32 = 0) -> Document_Block_Measure {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/displays.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/displays.odin#L21)
 
 Resolve one block's content origin and width from semantic margin levels.
 
@@ -169,7 +169,7 @@ Resolve one block's content origin and width from semantic margin levels.
 document_block_spacing_before :: proc(documents: []dynviewmodel.Dynview_Document, blocks: []dynviewmodel.Dynview_Document_Block, block_index: int, style: Document_Vertical_Style) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L123)
 
 Resolve collapsed vertical glue before one block from adjacent block kinds.
 
@@ -181,7 +181,7 @@ Resolve collapsed vertical glue before one block from adjacent block kinds.
 document_block_starts_spacing_group :: proc(documents: []dynviewmodel.Dynview_Document, block_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L109)
 
 Identify blocks that begin a fresh spacing context with no prior glue.
 
@@ -193,7 +193,7 @@ Identify blocks that begin a fresh spacing context with no prior glue.
 document_blocks_share_list_item :: proc(previous, current: dynviewmodel.Dynview_Document_Block) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L101)
 
 Report whether two blocks belong to the same semantic list item.
 
@@ -205,7 +205,7 @@ Report whether two blocks belong to the same semantic list item.
 document_break_allocate_scratch :: proc(limits: Document_Break_Limits, node_count: int, allocator: runtime.Allocator) -> Document_Break_Scratch {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L354)
 
 Allocate exact bounded-search scratch slices from the layout transaction arena.
 
@@ -217,7 +217,7 @@ Allocate exact bounded-search scratch slices from the layout transaction arena.
 document_break_append_state :: proc(lines: ^storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Line), state: Document_Break_State, block_index: int, available_width: f32) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L293)
 
 Append one reconstructed search state as a public line record.
 
@@ -229,7 +229,7 @@ Append one reconstructed search state as a public line record.
 document_break_best_terminal :: proc(states: []Document_Break_State, candidate_count: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L239)
 
 Select the least-demerit fitness state at the terminal candidate.
 
@@ -241,7 +241,7 @@ Select the least-demerit fitness state at the terminal candidate.
 document_break_collect_candidates :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, candidates: []Document_Break_Candidate) -> (: int, : Document_Break_Fallback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L38)
 
 Collect legal boundaries and the terminal paragraph boundary into fixed storage.
 
@@ -253,7 +253,7 @@ Collect legal boundaries and the terminal paragraph boundary into fixed storage.
 document_break_consider_transition :: proc(ctx: ^Document_Break_Search_Context, source, target: int) -> Document_Break_Fallback {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L205)
 
 Measure and evaluate one candidate transition before updating active states.
 
@@ -265,7 +265,7 @@ Measure and evaluate one candidate transition before updating active states.
 document_break_crosses_forced :: proc(candidates: []Document_Break_Candidate, from, to: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L152)
 
 Report whether a candidate transition crosses an earlier forced boundary.
 
@@ -277,7 +277,7 @@ Report whether a candidate transition crosses an earlier forced boundary.
 document_break_demerits :: proc(badness: f64, penalty: i32, previous, current: Document_Break_Fitness) -> f64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L135)
 
 Combine line badness, semantic penalty, and adjacent fitness transition cost.
 
@@ -289,7 +289,7 @@ Combine line badness, semantic penalty, and adjacent fitness transition cost.
 document_break_measure_line :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, start, raw_end: int) -> Document_Break_Measurement {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L82)
 
 Measure natural width and usable glue over one trimmed candidate line.
 
@@ -301,7 +301,7 @@ Measure natural width and usable glue over one trimmed candidate line.
 document_break_publish_path :: proc(states: []Document_Break_State, terminal_state, block_index: int, available_width: f32, lines: ^storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Line)) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L314)
 
 Reconstruct a complete best path before appending any public line records.
 
@@ -313,7 +313,7 @@ Reconstruct a complete best path before appending any public line records.
 document_break_quality :: proc(width, stretch, shrink, available_width: f32, ragged: bool) -> Document_Break_Quality {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L99)
 
 Compute TeX-style cubic badness and a coarse adjustment fitness class.
 
@@ -325,7 +325,7 @@ Compute TeX-style cubic badness and a coarse adjustment fitness class.
 document_break_search :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, candidates: []Document_Break_Candidate, width: Document_Break_Width, states: []Document_Break_State, work_limit: int) -> (: int, : Document_Break_Fallback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L256)
 
 Search all bounded candidate transitions and retain one state per terminal fitness.
 
@@ -337,7 +337,7 @@ Search all bounded candidate transitions and retain one state per terminal fitne
 document_break_update_state :: proc(ctx: ^Document_Break_Search_Context, transition: Document_Break_Transition) -> Document_Break_Fallback {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L165)
 
 Compare all source fitness states and retain a better target state.
 
@@ -349,7 +349,7 @@ Compare all source fitness states and retain a better target state.
 document_display_number_width :: proc(number: int, cell_width: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L424)
 
 Return the fixed-width number box needed for a parenthesized positive integer.
 
@@ -361,7 +361,7 @@ Return the fixed-width number box needed for a parenthesized positive integer.
 document_display_program_node :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, content: ^dynviewmodel.Dynview_Content_View, block: dynviewmodel.Dynview_Document_Block, program_id, search_start: int) -> Document_Display_Program_Node_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L277)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L277)
 
 Resolve one display program through its source-mapping math inline.
 
@@ -373,7 +373,7 @@ Resolve one display program through its source-mapping math inline.
 document_greedy_append_line :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, request: Document_Greedy_Append, lines: Document_Line_Builder) -> (: int, : storage.Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy.odin#L67)
 
 Append one measured line range and report its next unconsumed node.
 
@@ -385,7 +385,7 @@ Append one measured line range and report its next unconsumed node.
 document_greedy_break :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, block_index: int, available_width: f32, lines: ^storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Line), first_line_indent: f32 = 0) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy.odin#L115)
 
 Break one paragraph into bounded measured lines using last-fitting breakpoints.
 
@@ -397,7 +397,7 @@ Break one paragraph into bounded measured lines using last-fitting breakpoints.
 document_greedy_breaks_after_fitting_word :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin#L69)
 
 Keep a fitting word when its following space would exceed the measure.
 
@@ -409,7 +409,7 @@ Keep a fitting word when its following space would exceed the measure.
 document_greedy_breaks_after_oversized_word :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin#L110)
 
 An oversized unbreakable word does not consume subsequent words.
 
@@ -421,7 +421,7 @@ An oversized unbreakable word does not consume subsequent words.
 document_greedy_breaks_at_last_fitting_glue :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin#L27)
 
 Verify shaped widths choose the last legal breakpoint that fits.
 
@@ -433,7 +433,7 @@ Verify shaped widths choose the last legal breakpoint that fits.
 document_greedy_forced_break_after_overflowing_glue :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin#L141)
 
 Trailing glue before an explicit break must not create an extra empty line.
 
@@ -445,7 +445,7 @@ Trailing glue before an explicit break must not create an extra empty line.
 document_greedy_honors_forced_breaks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin#L248)
 
 Verify an explicit forced break terminates the current measured line.
 
@@ -457,7 +457,7 @@ Verify an explicit forced break terminates the current measured line.
 document_greedy_ignores_leading_penalty_break :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin#L174)
 
 A leading optional break must not publish an empty line before an oversized box.
 
@@ -469,7 +469,7 @@ A leading optional break must not publish an empty line before an oversized box.
 document_greedy_line_end :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, start: int, available_width: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy.odin#L89)
 
 Find the measured last-fitting breakpoint for one current line.
 
@@ -481,7 +481,7 @@ Find the measured last-fitting breakpoint for one current line.
 document_greedy_marks_oversized_box_overfull :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin#L198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin#L198)
 
 Verify one atomic box wider than the measure becomes an explicit overfull line.
 
@@ -493,7 +493,7 @@ Verify one atomic box wider than the measure becomes an explicit overfull line.
 document_greedy_preserves_nonbreaking_sequences :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin#L217)
 
 Verify nonbreaking glue keeps adjacent boxes together on one overfull line.
 
@@ -505,7 +505,7 @@ Verify nonbreaking glue keeps adjacent boxes together on one overfull line.
 document_greedy_test_lines :: proc(t: ^testing.T, arena: ^storage.Arena_Owner) -> storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Line) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy_test.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy_test.odin#L11)
 
 Initialize bounded line storage for measured greedy tests.
 
@@ -517,7 +517,7 @@ Initialize bounded line storage for measured greedy tests.
 document_interline_glue :: proc(previous_depth, next_ascent: f32, style: Document_Vertical_Style) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L63)
 
 Resolve TeX-inspired glue between adjacent measured line ink extents.
 
@@ -529,7 +529,7 @@ Resolve TeX-inspired glue between adjacent measured line ink extents.
 document_layout_aligns_technical_display_columns :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L881)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L881)
 
 Verify align rows share one measured alignment axis and reserve number space.
 
@@ -541,7 +541,7 @@ Verify align rows share one measured alignment axis and reserve number space.
 document_layout_append_atomic_copy_target :: proc(builders: ^Document_Layout_Builders, item: dynviewmodel.Dynview_Document_Layout_Item) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L119)
 
 Append one source-span target for a non-prose atomic item.
 
@@ -553,7 +553,7 @@ Append one source-span target for a non-prose atomic item.
 document_layout_append_copy_targets :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, builders: ^Document_Layout_Builders, item: dynviewmodel.Dynview_Document_Layout_Item) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L233)
 
 Append copy geometry using shaped clusters for prose and source spans for atoms.
 
@@ -565,7 +565,7 @@ Append copy geometry using shaped clusters for prose and source spans for atoms.
 document_layout_append_display_row :: proc(ctx: Document_Display_Compose_Context, measured: Document_Display_Measurement, row: dynviewmodel.Dynview_Document_Display_Row, relative_index, cursor: int) -> (: int, : storage.Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L490)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L490)
 
 Emit one measured technical-display row and return its next node cursor.
 
@@ -577,7 +577,7 @@ Emit one measured technical-display row and return its next node cursor.
 document_layout_append_prose_copy_targets :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, builders: ^Document_Layout_Builders, item: dynviewmodel.Dynview_Document_Layout_Item) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L187)
 
 Append canonical UTF-8 spans from one shaped run's ordered glyph clusters.
 
@@ -589,7 +589,7 @@ Append canonical UTF-8 spans from one shaped run's ordered glyph clusters.
 document_layout_applies_container_measure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L540)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L540)
 
 Verify container margins govern both line breaking and final placement.
 
@@ -601,7 +601,7 @@ Verify container margins govern both line breaking and final placement.
 document_layout_applies_semantic_paragraph_indent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L516)
 
 Verify no-indent controls both the first-line measure and positioned origin.
 
@@ -613,7 +613,7 @@ Verify no-indent controls both the first-line measure and positioned origin.
 document_layout_begin_line :: proc(builders: ^Document_Layout_Builders, line_index: int, line: ^dynviewmodel.Dynview_Document_Layout_Line) -> (first_target: int, separator: dynviewmodel.Dynview_Document_Selection_Separator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L325)
 
 Initialize one line's item range and authored selection separator.
 
@@ -625,7 +625,7 @@ Initialize one line's item range and authored selection separator.
 document_layout_block_selection_separator :: proc(source_blocks: []dynviewmodel.Dynview_Document_Block, source_index: int) -> (: dynviewmodel.Dynview_Document_Selection_Separator, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L300)
 
 Resolve visual list transitions to canonical copied-text separators.
 
@@ -637,7 +637,7 @@ Resolve visual list transitions to canonical copied-text separators.
 document_layout_builders_enforce_all_output_limits :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L238)
 
 Verify every semantic layout output family rejects one record beyond its limit.
 
@@ -649,7 +649,7 @@ Verify every semantic layout output family rejects one record beyond its limit.
 document_layout_builders_init :: proc(builders: ^Document_Layout_Builders, arena: ^storage.Arena_Owner) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L41)
 
 Initialize every semantic layout builder in the worker-owned cache arena.
 
@@ -661,7 +661,7 @@ Initialize every semantic layout builder in the worker-owned cache arena.
 document_layout_builds_mixed_measured_records :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L404)
 
 Verify mixed semantic nodes seal into measured lines and positioned source items.
 
@@ -673,7 +673,7 @@ Verify mixed semantic nodes seal into measured lines and positioned source items
 document_layout_clear :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L54)
 
 Clear every semantic document-layout alias without touching command layout.
 
@@ -685,7 +685,7 @@ Clear every semantic document-layout alias without touching command layout.
 document_layout_compose_and_place :: proc(runtime: ^dynviewmodel.Dynview_System, builders: ^Document_Layout_Builders) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L743)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L743)
 
 Compose horizontal blocks and place them vertically at the current panel width.
 
@@ -697,7 +697,7 @@ Compose horizontal blocks and place them vertically at the current panel width.
 document_layout_compose_block :: proc(ctx: Document_Block_Compose_Context, block_index: int) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L669)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L669)
 
 Break and finalize one validated semantic document block.
 
@@ -709,7 +709,7 @@ Break and finalize one validated semantic document block.
 document_layout_compose_block_lines :: proc(ctx: Document_Block_Compose_Context, block: dynviewmodel.Dynview_Document_Layout_Block, source: dynviewmodel.Dynview_Document_Block, block_index: int, content_width: f32) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L644)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L644)
 
 Compose one block's technical-display rows or optimally broken prose lines.
 
@@ -721,7 +721,7 @@ Compose one block's technical-display rows or optimally broken prose lines.
 document_layout_compose_blocks :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, builders: ^Document_Layout_Builders, source_blocks: []dynviewmodel.Dynview_Document_Block, display_rows: []dynviewmodel.Dynview_Document_Display_Row, available_width: f32) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L552)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L552)
 
 Break and position every lowered semantic block against the real content width.
 
@@ -733,7 +733,7 @@ Break and position every lowered semantic block against the real content width.
 document_layout_compose_display :: proc(ctx: Document_Display_Compose_Context) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L533)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L533)
 
 Compose one technical display as exactly one immutable line per semantic row.
 
@@ -745,7 +745,7 @@ Compose one technical display as exactly one immutable line per semantic row.
 document_layout_copy_cluster :: proc(glyphs: []fontmodel.Shaped_Glyph, start: int) -> Document_Copy_Cluster {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L172)
 
 Aggregate adjacent glyphs that map to the same canonical UTF-8 cluster.
 
@@ -757,7 +757,7 @@ Aggregate adjacent glyphs that map to the same canonical UTF-8 cluster.
 document_layout_copy_clusters_use_rendered_columns :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L270)
 
 Prose selection uses rendered codepoint columns, not unrelated glyph advances.
 
@@ -769,7 +769,7 @@ Prose selection uses rendered codepoint columns, not unrelated glyph advances.
 document_layout_copy_run :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, text: []u8, item: dynviewmodel.Dynview_Document_Layout_Item) -> (: Document_Copy_Run, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L145)
 
 Resolve and validate the sealed shaping span used by one prose layout item.
 
@@ -781,7 +781,7 @@ Resolve and validate the sealed shaping span used by one prose layout item.
 document_layout_expect_aligned_columns :: proc(t: ^testing.T, status: storage.Bounded_Builder_Status, cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L946)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L946)
 
 Require aligned rows to share an axis while preserving numbering policy.
 
@@ -793,7 +793,7 @@ Require aligned rows to share an axis while preserving numbering policy.
 document_layout_expect_mixed_copy_and_bounds :: proc(t: ^testing.T, cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L357)
 
 Require canonical copy targets and nonoverlapping vertical placement.
 
@@ -805,7 +805,7 @@ Require canonical copy targets and nonoverlapping vertical placement.
 document_layout_expect_mixed_records :: proc(t: ^testing.T, status: storage.Bounded_Builder_Status, cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L376)
 
 Require the complete mixed-content layout contract after a successful rebuild.
 
@@ -817,7 +817,7 @@ Require the complete mixed-content layout contract after a successful rebuild.
 document_layout_expect_narrow_multline :: proc(t: ^testing.T, status: storage.Bounded_Builder_Status, cache: ^dynviewmodel.Dynview_Compile_Cache, lines: []dynviewmodel.Dynview_Document_Layout_Line) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L1030)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L1030)
 
 Require deterministic narrow multline placement and number fallback.
 
@@ -829,7 +829,7 @@ Require deterministic narrow multline placement and number fallback.
 document_layout_expect_outer_grid :: proc(t: ^testing.T, cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L778)
 
 Verify paragraph/display flow shares exact positions and reserves completed blocks.
 
@@ -841,7 +841,7 @@ Verify paragraph/display flow shares exact positions and reserves completed bloc
 document_layout_expect_vertical_containment :: proc(t: ^testing.T, runtime: ^dynviewmodel.Dynview_System, cache_owner: ^storage.Arena_Owner, panel_width: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L734)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L734)
 
 Rebuild one width and verify exact lines remain inside outward block reservations.
 
@@ -853,7 +853,7 @@ Rebuild one width and verify exact lines remain inside outward block reservation
 document_layout_expect_wide_space :: proc(t: ^testing.T, cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L416)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L416)
 
 Check the wide line's rendered space and its matching selection target.
 
@@ -865,7 +865,7 @@ Check the wide line's rendered space and its matching selection target.
 document_layout_finalize_display_measurement :: proc(ctx: Document_Display_Compose_Context, result: ^Document_Display_Measurement, number_column: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L477)
 
 Derive final display widths and number placement after the row scan succeeds.
 
@@ -877,7 +877,7 @@ Derive final display widths and number placement after the row scan succeeds.
 document_layout_finish_block :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, builders: ^Document_Layout_Builders, block_index, node_start, line_start: int) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L387)
 
 Position and summarize every newly broken line for one semantic block.
 
@@ -889,7 +889,7 @@ Position and summarize every newly broken line for one semantic block.
 document_layout_inputs_ready :: proc(runtime: ^dynviewmodel.Dynview_System) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L71)
 
 Report whether every prose inline has the Phase 3 measurement required to lower it.
 
@@ -901,7 +901,7 @@ Report whether every prose inline has the Phase 3 measurement required to lower 
 document_layout_invalid_input_rolls_back :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L713)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L713)
 
 Verify failed lowering leaves no partially published layout aliases.
 
@@ -913,7 +913,7 @@ Verify failed lowering leaves no partially published layout aliases.
 document_layout_is_authoritative :: proc(runtime: ^dynviewmodel.Dynview_System) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/scroll.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/scroll.odin#L14)
 
 Report whether this runtime has a complete authoritative semantic document layout.
 
@@ -925,7 +925,7 @@ Report whether this runtime has a complete authoritative semantic document layou
 document_layout_line_selection_separator :: proc(builders: ^Document_Layout_Builders, line_index: int, line: dynviewmodel.Dynview_Document_Layout_Line) -> dynviewmodel.Dynview_Document_Selection_Separator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L259)
 
 Resolve authored separation before the first selectable target on one line.
 
@@ -937,7 +937,7 @@ Resolve authored separation before the first selectable target on one line.
 document_layout_list_item_fixture :: proc(blocks: ^[2]dynviewmodel.Dynview_Document_Block, inlines: ^[2]dynviewmodel.Dynview_Document_Inline, runs: ^[2]dynviewmodel.Dynview_Document_Shaped_Run, glyphs: ^[2]fontmodel.Shaped_Glyph) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L563)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L563)
 
 Populate the caller-owned arrays for one itemized label and body fixture.
 
@@ -949,7 +949,7 @@ Populate the caller-owned arrays for one itemized label and body fixture.
 document_layout_mark_line_selection_separator :: proc(builders: ^Document_Layout_Builders, first_target: int, separator: dynviewmodel.Dynview_Document_Selection_Separator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L289)
 
 Mark the first target added for one line with its authored separator.
 
@@ -961,7 +961,7 @@ Mark the first target added for one line with its authored separator.
 document_layout_measure_display :: proc(ctx: Document_Display_Compose_Context) -> (: Document_Display_Measurement, : storage.Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L438)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L438)
 
 Measure shared columns and numbering space for one technical display block.
 
@@ -973,7 +973,7 @@ Measure shared columns and numbering space for one technical display block.
 document_layout_measure_list_columns :: proc(builders: ^Document_Layout_Builders, source_blocks: []dynviewmodel.Dynview_Document_Block, available_width, font_size: f32, columns: []f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L583)
 
 Measure one bounded shared label column for every semantic list identity.
 
@@ -985,7 +985,7 @@ Measure one bounded shared label column for every semantic list identity.
 document_layout_node_width :: proc(node: dynviewmodel.Dynview_Document_Layout_Node, adjustment_ratio: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L245)
 
 Resolve one node's horizontal extent under its line's glue adjustment.
 
@@ -997,7 +997,7 @@ Resolve one node's horizontal extent under its line's glue adjustment.
 document_layout_place_line :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, builders: ^Document_Layout_Builders, line_index: int, line: ^dynviewmodel.Dynview_Document_Layout_Line) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L338)
 
 Append positioned boxes from one broken node range into final item storage.
 
@@ -1009,7 +1009,7 @@ Append positioned boxes from one broken node range into final item storage.
 document_layout_places_display_blocks_on_outer_grid :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L802)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L802)
 
 Verify paragraph/display flow shares exact positions and reserves completed blocks.
 
@@ -1021,7 +1021,7 @@ Verify paragraph/display flow shares exact positions and reserves completed bloc
 document_layout_places_list_label_beside_body :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L651)
 
 Verify list labels occupy the gutter beside a hanging-indented body.
 
@@ -1033,7 +1033,7 @@ Verify list labels occupy the gutter beside a hanging-indented body.
 document_layout_places_narrow_numbered_multline :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L962)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L962)
 
 Verify multline row alignment and colliding final-number fallback are deterministic.
 
@@ -1045,7 +1045,7 @@ Verify multline row alignment and colliding final-number fallback are determinis
 document_layout_preserves_prose_alignment :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L490)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L490)
 
 Natural-width prose keeps the authored horizontal block alignment.
 
@@ -1057,7 +1057,7 @@ Natural-width prose keeps the authored horizontal block alignment.
 document_layout_prose_copy_targets_retain_link_metadata :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L205)
 
 Verify measured prose clusters retain exact exercise-link target metadata.
 
@@ -1069,7 +1069,7 @@ Verify measured prose clusters retain exact exercise-link target metadata.
 document_layout_reflows_from_pixel_width :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L430)
 
 Verify changing only panel width deterministically reflows measured prose.
 
@@ -1081,7 +1081,7 @@ Verify changing only panel width deterministically reflows measured prose.
 document_layout_resolve_block_measure :: proc(ctx: Document_Block_Compose_Context, block: dynviewmodel.Dynview_Document_Layout_Block, source: dynviewmodel.Dynview_Document_Block) -> (: Document_Block_Measure, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L619)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L619)
 
 Resolve one block's label column and final content geometry.
 
@@ -1093,7 +1093,7 @@ Resolve one block's label column and final content geometry.
 document_layout_resolves_description_label_columns :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L682)
 
 Verify description items share a label column and wide labels move above the body.
 
@@ -1105,7 +1105,7 @@ Verify description items share a label column and wide labels move above the bod
 document_layout_seal :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, builders: ^Document_Layout_Builders) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L708)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L708)
 
 Seal all semantic layout families and publish one complete document cache.
 
@@ -1117,7 +1117,7 @@ Seal all semantic layout families and publish one complete document cache.
 document_layout_test_runtime :: proc(t: ^testing.T, owner: ^storage.Arena_Owner, fixture: ^Document_Layout_Test_Fixture) -> ^dynviewmodel.Dynview_System {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L120)
 
 Allocate one runtime outside the stack and attach its semantic layout inputs.
 
@@ -1129,7 +1129,7 @@ Allocate one runtime outside the stack and attach its semantic layout inputs.
 document_layout_test_semantics :: proc(fixture: ^Document_Layout_Test_Fixture) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L20)
 
 Initialize the semantic records shared by document layout tests.
 
@@ -1141,7 +1141,7 @@ Initialize the semantic records shared by document layout tests.
 document_layout_vertical_reservations_contain_three_widths :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L758)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L758)
 
 Verify tall mixed content remains contained while three panel widths reflow it.
 
@@ -1153,7 +1153,7 @@ Verify tall mixed content remains contained while three panel widths reflow it.
 document_layout_wrap_separator_uses_skipped_nodes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L322)
 
 Only discarded semantic spaces create soft-wrap copy separators.
 
@@ -1165,7 +1165,7 @@ Only discarded semantic spaces create soft-wrap copy separators.
 document_line_horizontal_offset :: proc(block: dynviewmodel.Dynview_Document_Block, line_width, available_width: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/displays.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/displays.odin#L64)
 
 Resolve one semantic line's horizontal origin within the document content width.
 
@@ -1177,7 +1177,7 @@ Resolve one semantic line's horizontal origin within the document content width.
 document_line_shape_center :: proc(builders: ^Document_Layout_Builders, line: dynviewmodel.Dynview_Document_Layout_Line) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L162)
 
 Resolve a stable visual center from non-shape content on one line.
 
@@ -1189,7 +1189,7 @@ Resolve a stable visual center from non-shape content on one line.
 document_list_block_top :: proc(builders: ^Document_Layout_Builders, sources: []dynviewmodel.Dynview_Document_Block, style: Document_Vertical_Style, block_index: int, default_top: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L250)
 
 Resolve an exact top for adjacent list rows instead of retaining grid padding.
 
@@ -1201,7 +1201,7 @@ Resolve an exact top for adjacent list rows instead of retaining grid padding.
 document_list_label_has_adjacent_body :: proc(blocks: []dynviewmodel.Dynview_Document_Block, source_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L430)
 
 Report whether one label is immediately followed by its first body block.
 
@@ -1213,7 +1213,7 @@ Report whether one label is immediately followed by its first body block.
 document_lower_all_blocks :: proc(runtime: ^dynviewmodel.Dynview_System, builders: ^Document_Layout_Builders) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L410)
 
 Lower all semantic blocks and preserve each block's bounded node range.
 
@@ -1225,7 +1225,7 @@ Lower all semantic blocks and preserve each block's bounded node range.
 document_lower_block :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, content: ^dynviewmodel.Dynview_Content_View, block: dynviewmodel.Dynview_Document_Block, builders: ^Document_Layout_Builders) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L382)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L382)
 
 Lower one semantic block's contiguous inline range into measured nodes.
 
@@ -1237,7 +1237,7 @@ Lower one semantic block's contiguous inline range into measured nodes.
 document_lower_display_block :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, content: ^dynviewmodel.Dynview_Content_View, block: dynviewmodel.Dynview_Document_Block, builders: ^Document_Layout_Builders) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L349)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L349)
 
 Lower one technical display block as ordered row math boxes and align spacers.
 
@@ -1249,7 +1249,7 @@ Lower one technical display block as ordered row math boxes and align spacers.
 document_lower_display_row :: proc(input: Document_Display_Row_Lowering) -> Document_Display_Program_Node_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L301)
 
 Lower one display row's primary math and optional aligned secondary math.
 
@@ -1261,7 +1261,7 @@ Lower one display row's primary math and optional aligned secondary math.
 document_lower_inline :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, item: dynviewmodel.Dynview_Document_Inline, inline_index: int) -> (: dynviewmodel.Dynview_Document_Layout_Node, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L236)
 
 Lower one semantic inline to one measured horizontal-list node.
 
@@ -1273,7 +1273,7 @@ Lower one semantic inline to one measured horizontal-list node.
 document_math_node :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, item: dynviewmodel.Dynview_Document_Inline, inline_index: int) -> (: dynviewmodel.Dynview_Document_Layout_Node, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L128)
 
 Resolve one already-measured semantic math program as an atomic box.
 
@@ -1285,7 +1285,7 @@ Resolve one already-measured semantic math program as an atomic box.
 document_measure_math_programs :: proc(runtime: ^dynviewmodel.Dynview_System) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L88)
 
 Measure every document-owned math program before semantic layout consumes it.
 
@@ -1297,7 +1297,7 @@ Measure every document-owned math program before semantic layout consumes it.
 document_node_allows_break :: proc(node: dynviewmodel.Dynview_Document_Layout_Node) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy.odin#L21)
 
 Report whether one node is a legal line boundary after its width is consumed.
 
@@ -1309,7 +1309,7 @@ Report whether one node is a legal line boundary after its width is consumed.
 document_node_range_width :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, start, end: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy.odin#L55)
 
 Sum natural widths over one measured node range.
 
@@ -1321,7 +1321,7 @@ Sum natural widths over one measured node range.
 document_optimal_break :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, block_index: int, available_width: f32, lines: ^storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Line), first_line_indent: f32 = 0) -> Document_Break_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L427)
 
 Break one paragraph using production optimal-search limits.
 
@@ -1333,7 +1333,7 @@ Break one paragraph using production optimal-search limits.
 document_optimal_break_limits :: proc() -> Document_Break_Limits {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L13)
 
 Return production limits for one bounded paragraph search.
 
@@ -1345,7 +1345,7 @@ Return production limits for one bounded paragraph search.
 document_optimal_break_with_limits :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, block_index: int, width: Document_Break_Width, lines: ^storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Line), limits: Document_Break_Limits) -> Document_Break_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L384)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L384)
 
 Break one paragraph optimally within explicit storage and work bounds.
 
@@ -1357,7 +1357,7 @@ Break one paragraph optimally within explicit storage and work bounds.
 document_optimal_exhaustion_is_exact_greedy_fallback :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin#L224)
 
 Verify every bounded-search exhaustion mode reproduces greedy line records exactly.
 
@@ -1369,7 +1369,7 @@ Verify every bounded-search exhaustion mode reproduces greedy line records exact
 document_optimal_expect_adjustment :: proc(t: ^testing.T, line: dynviewmodel.Dynview_Document_Layout_Line, natural_width, ratio, width: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin#L100)
 
 Verify one adjusted line publishes its natural width, ratio, and target width.
 
@@ -1381,7 +1381,7 @@ Verify one adjusted line publishes its natural width, ratio, and target width.
 document_optimal_fallback :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, block_index: int, width: Document_Break_Width, lines: ^storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Line), reason: Document_Break_Fallback) -> Document_Break_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal.odin#L22)
 
 Delegate a whole paragraph to the established deterministic greedy breaker.
 
@@ -1393,7 +1393,7 @@ Delegate a whole paragraph to the established deterministic greedy breaker.
 document_optimal_honors_forced_and_atomic_overfull_lines :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin#L194)
 
 Verify forced boundaries terminate paths while an indivisible box remains overfull.
 
@@ -1405,7 +1405,7 @@ Verify forced boundaries terminate paths while an indivisible box remains overfu
 document_optimal_penalizes_abrupt_fitness_changes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin#L185)
 
 Verify nonadjacent fitness classes add the documented transition demerits.
 
@@ -1417,7 +1417,7 @@ Verify nonadjacent fitness classes add the documented transition demerits.
 document_optimal_penalty_selects_competing_path :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin#L27)
 
 Verify a strongly favorable semantic penalty defeats the later greedy breakpoint.
 
@@ -1429,7 +1429,7 @@ Verify a strongly favorable semantic penalty defeats the later greedy breakpoint
 document_optimal_publishes_adjusted_line_widths :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin#L112)
 
 Verify selected interior lines publish exact stretch and shrink geometry.
 
@@ -1441,7 +1441,7 @@ Verify selected interior lines publish exact stretch and shrink geometry.
 document_optimal_quality_uses_glue_ratios :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin#L85)
 
 Verify glue ratios use stretch below measure and shrink above measure.
 
@@ -1453,7 +1453,7 @@ Verify glue ratios use stretch below measure and shrink above measure.
 document_optimal_storage_limits_fallback :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin#L279)
 
 Verify candidate and state ceilings each select deterministic greedy fallback.
 
@@ -1465,7 +1465,7 @@ Verify candidate and state ceilings each select deterministic greedy fallback.
 document_optimal_test_lines :: proc(t: ^testing.T, arena: ^storage.Arena_Owner) -> storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Line) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/optimal_test.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/optimal_test.odin#L11)
 
 Initialize bounded line storage for optimal paragraph tests.
 
@@ -1477,7 +1477,7 @@ Initialize bounded line storage for optimal paragraph tests.
 document_place_block_contents :: proc(ctx: Document_Vertical_Context, block: dynviewmodel.Dynview_Document_Layout_Block, source_block: dynviewmodel.Dynview_Document_Block, lines: []dynviewmodel.Dynview_Document_Layout_Line) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L406)
 
 Position one block horizontally and publish every line's child contents.
 
@@ -1489,7 +1489,7 @@ Position one block horizontally and publish every line's child contents.
 document_place_block_horizontally :: proc(block: dynviewmodel.Dynview_Document_Block, lines: []dynviewmodel.Dynview_Document_Layout_Line, display_rows: []dynviewmodel.Dynview_Document_Display_Row, placement: Document_Horizontal_Placement) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/displays.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/displays.odin#L82)
 
 Place paragraph alignment and dedicated display centering without changing widths.
 
@@ -1501,7 +1501,7 @@ Place paragraph alignment and dedicated display centering without changing width
 document_place_block_lines :: proc(lines: []dynviewmodel.Dynview_Document_Layout_Line, block_top: f32, style: Document_Vertical_Style) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L72)
 
 Place one block's lines from an exact pixel top without row quantization.
 
@@ -1513,7 +1513,7 @@ Place one block's lines from an exact pixel top without row quantization.
 document_place_line_contents :: proc(builders: ^Document_Layout_Builders, line_index: int, line: dynviewmodel.Dynview_Document_Layout_Line) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L187)
 
 Apply one line's final document-space origin to items and copy targets.
 
@@ -1525,7 +1525,7 @@ Apply one line's final document-space origin to items and copy targets.
 document_place_vertical_block :: proc(ctx: Document_Vertical_Context, block_index, row_cursor: int) -> Document_Block_Placement_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L375)
 
 Place and reserve one validated semantic block from the current outer row.
 
@@ -1537,7 +1537,7 @@ Place and reserve one validated semantic block from the current outer row.
 document_place_vertical_layout :: proc(runtime: ^dynviewmodel.Dynview_System, builders: ^Document_Layout_Builders, available_width: f32) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L445)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L445)
 
 Place all semantic blocks and reserve each completed extent on the outer grid.
 
@@ -1549,7 +1549,7 @@ Place all semantic blocks and reserve each completed extent on the outer grid.
 document_prepare_vertical_block :: proc(ctx: Document_Vertical_Context, block_index, row_cursor: int) -> (: Document_Vertical_Block_Preparation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L335)
 
 Prepare one semantic block's exact lines, spacing, and row reservation.
 
@@ -1561,7 +1561,7 @@ Prepare one semantic block's exact lines, spacing, and row reservation.
 document_prepare_vertical_block_geometry :: proc(input: Document_Vertical_Block_Geometry_Input) -> (: Vertical_Reservation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L315)
 
 Place measured lines and reserve one block within the shared row grid.
 
@@ -1573,7 +1573,7 @@ Place measured lines and reserve one block within the shared row grid.
 document_prose_node :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, item: dynviewmodel.Dynview_Document_Inline, inline_index: int) -> (: dynviewmodel.Dynview_Document_Layout_Node, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L91)
 
 Scale one authoritative prose measurement to the tracked layout font size.
 
@@ -1585,7 +1585,7 @@ Scale one authoritative prose measurement to the tracked layout font size.
 document_publish_block_reservation :: proc(block: ^dynviewmodel.Dynview_Document_Layout_Block, spacing: f32, reservation: Vertical_Reservation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L224)
 
 Publish one completed block's exact and outward-rounded vertical extents.
 
@@ -1597,7 +1597,7 @@ Publish one completed block's exact and outward-rounded vertical extents.
 document_reserve_block_extent :: proc(block_top, block_bottom, cell_height: f32) -> (: Vertical_Reservation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L286)
 
 Reserve an exact block extent outward on the shared row grid.
 
@@ -1609,7 +1609,7 @@ Reserve an exact block extent outward on the shared row grid.
 document_shape_command :: proc(shape: dynviewmodel.Dynview_Document_Shape) -> (: dynviewmodel.Dynview_Command, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L158)
 
 Convert one semantic Euclid shape to the legacy intrinsic-geometry payload.
 
@@ -1621,7 +1621,7 @@ Convert one semantic Euclid shape to the legacy intrinsic-geometry payload.
 document_shape_geometry :: proc(shape: dynviewmodel.Dynview_Document_Shape, cell_width: f32) -> (: Inline_Shape_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L195)
 
 Measure one semantic shape with the established stroke-inclusive geometry.
 
@@ -1633,7 +1633,7 @@ Measure one semantic shape with the established stroke-inclusive geometry.
 document_shape_geometry_preserves_authored_units :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build_test.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build_test.odin#L153)
 
 Verify semantic shapes retain legacy authored units and fill-only point styling.
 
@@ -1645,7 +1645,7 @@ Verify semantic shapes retain legacy authored units and fill-only point styling.
 document_shape_node :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, item: dynviewmodel.Dynview_Document_Inline, inline_index: int) -> (: dynviewmodel.Dynview_Document_Layout_Node, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L207)
 
 Measure one semantic Euclid shape using its established font-relative dimensions.
 
@@ -1657,7 +1657,7 @@ Measure one semantic Euclid shape using its established font-relative dimensions
 document_shaped_run_for_inline :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, inline_index: int) -> (: Document_Shaped_Run_Ref, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L72)
 
 Resolve the Phase 3 shaped prose run for one semantic inline index.
 
@@ -1669,7 +1669,7 @@ Resolve the Phase 3 shaped prose run for one semantic inline index.
 document_skip_leading_glue :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, start, end: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy.odin#L30)
 
 Return the first node retained on a line after discarding leading glue.
 
@@ -1681,7 +1681,7 @@ Return the first node retained on a line after discarding leading glue.
 document_trim_line_end :: proc(nodes: []dynviewmodel.Dynview_Document_Layout_Node, start, end: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy.odin#L42)
 
 Return the exclusive line end before trailing glue or a forced-break marker.
 
@@ -1693,7 +1693,7 @@ Return the exclusive line end before trailing glue or a forced-break marker.
 document_vertical_block_ranges_valid :: proc(block: dynviewmodel.Dynview_Document_Layout_Block, source_block_count, line_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L239)
 
 Report whether one layout block references complete source and line ranges.
 
@@ -1705,7 +1705,7 @@ Report whether one layout block references complete source and line ranges.
 document_vertical_style :: proc(font_size: f32) -> (: Document_Vertical_Style, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L48)
 
 Derive stable paragraph leading from the active semantic prose size.
 
@@ -1717,7 +1717,7 @@ Derive stable paragraph leading from the active semantic prose size.
 embedded_content_metrics_valid :: proc(content: Embedded_Content_Metrics) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L64)
 
 Report whether intrinsic content dimensions and optional baseline are valid.
 
@@ -1729,7 +1729,7 @@ Report whether intrinsic content dimensions and optional baseline are valid.
 extent_is_representable :: proc(extent, cell_extent: f32, additional_cells: int = 0) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L81)
 
 Report whether outward rounding remains representable by the result types.
 
@@ -1741,7 +1741,7 @@ Report whether outward rounding remains representable by the result types.
 fallback_row_count :: proc(panel: geometry.Rectangle, wrap_advance: f32, fallback_text: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/scroll.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/scroll.odin#L23)
 
 Return fallback wrapped row count for plain-text rendering.
 
@@ -1753,7 +1753,7 @@ Return fallback wrapped row count for plain-text rendering.
 inline_box_cols :: proc(cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, wrap_advance: f32, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1643)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1643)
 
 Measure inline-box command from intrinsic visual width in canonical columns.
 
@@ -1765,7 +1765,7 @@ Measure inline-box command from intrinsic visual width in canonical columns.
 inline_box_column_measure :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L869)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L869)
 
 Measure box-like inline items through the common column-measurer contract.
 
@@ -1777,7 +1777,7 @@ Measure box-like inline items through the common column-measurer contract.
 inline_box_item :: proc(item_ctx: Inline_Item_Context) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L923)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L923)
 
 Build a box inline item anchored around the text baseline zone.
 
@@ -1789,7 +1789,7 @@ Build a box inline item anchored around the text baseline zone.
 inline_circle_cols :: proc(cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, wrap_advance: f32, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1654)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1654)
 
 Measure inline-circle command from intrinsic visual width in canonical columns.
 
@@ -1801,7 +1801,7 @@ Measure inline-circle command from intrinsic visual width in canonical columns.
 inline_circle_column_measure :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L880)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L880)
 
 Measure circle-like inline items through the common column-measurer contract.
 
@@ -1813,7 +1813,7 @@ Measure circle-like inline items through the common column-measurer contract.
 inline_circle_item :: proc(item_ctx: Inline_Item_Context) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L963)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L963)
 
 Build a circle inline item centered in the text baseline zone.
 
@@ -1825,7 +1825,7 @@ Build a circle inline item centered in the text baseline zone.
 inline_draw_color :: proc(style: dyncore.Dynview_Text_Style, item: dynviewmodel.Dynview_Layout_Item) -> dynviewmodel.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1480)
 
 Resolve inline draw color using per-item brush override with style fallback.
 
@@ -1837,7 +1837,7 @@ Resolve inline draw color using per-item brush override with style fallback.
 inline_filled_box_item :: proc(item_ctx: Inline_Item_Context) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L998)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L998)
 
 Build a filled-box inline item using the same geometry as outline boxes.
 
@@ -1849,7 +1849,7 @@ Build a filled-box inline item using the same geometry as outline boxes.
 inline_filled_circle_item :: proc(item_ctx: Inline_Item_Context) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1017)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1017)
 
 Build a filled-circle inline item using the same geometry as outline circles.
 
@@ -1861,7 +1861,7 @@ Build a filled-circle inline item using the same geometry as outline circles.
 inline_layout_metrics :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, measure_columns: Inline_Column_Measurer) -> Inline_Layout_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L796)
 
 Compute the wrapping and baseline metrics shared by inline layout items.
 
@@ -1873,7 +1873,7 @@ Compute the wrapping and baseline metrics shared by inline layout items.
 inline_line_cols :: proc(cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, wrap_advance: f32, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1632)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1632)
 
 Measure inline-line command in columns with bounded minimum/maximum spans.
 
@@ -1885,7 +1885,7 @@ Measure inline-line command in columns with bounded minimum/maximum spans.
 inline_line_column_measure :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L859)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L859)
 
 Measure line inline items using the cached wrap advance.
 
@@ -1897,7 +1897,7 @@ Measure line inline items using the cached wrap advance.
 inline_line_item :: proc(item_ctx: Inline_Item_Context) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L902)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L902)
 
 Build a line inline item from the shared inline layout context.
 
@@ -1909,7 +1909,7 @@ Build a line inline item from the shared inline layout context.
 inline_pentagon_item :: proc(item_ctx: Inline_Item_Context) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1222)
 
 Build one inline-pentagon layout item from command metrics and style defaults.
 
@@ -1921,7 +1921,7 @@ Build one inline-pentagon layout item from command metrics and style defaults.
 inline_perpendicular_item :: proc(item_ctx: Inline_Item_Context) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1171)
 
 Build one perpendicular item using box-equivalent geometry.
 
@@ -1933,7 +1933,7 @@ Build one perpendicular item using box-equivalent geometry.
 inline_pie_section_cols :: proc(cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, wrap_advance: f32, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1737)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1737)
 
 Measure inline pie-section command using tight wedge horizontal bounds.
 
@@ -1945,7 +1945,7 @@ Measure inline pie-section command using tight wedge horizontal bounds.
 inline_pie_section_column_measure :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L891)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L891)
 
 Measure pie-section inline items through the common column-measurer contract.
 
@@ -1957,7 +1957,7 @@ Measure pie-section inline items through the common column-measurer contract.
 inline_pie_section_item :: proc(item_ctx: Inline_Item_Context) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1141)
 
 Build one pie-section item using circle-equivalent geometry.
 
@@ -1969,7 +1969,7 @@ Build one pie-section item using circle-equivalent geometry.
 inline_shape_cols :: proc(cmd: dynviewmodel.Dynview_Command, cell_width: f32, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1126)
 
 Reserve canonical columns for intrinsic shape width without scaling content.
 
@@ -1981,7 +1981,7 @@ Reserve canonical columns for intrinsic shape width without scaling content.
 inline_shape_geometry :: proc(cmd: dynviewmodel.Dynview_Command, cell_width: f32) -> Inline_Shape_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1070)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1070)
 
 Measure one inline shape's complete stroke-inclusive intrinsic bounds.
 
@@ -1993,7 +1993,7 @@ Measure one inline shape's complete stroke-inclusive intrinsic bounds.
 inline_shape_visual_stroke :: proc(cmd: dynviewmodel.Dynview_Command) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1050)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1050)
 
 Return the stroke extent contributing to one shape's tight visual bounds.
 
@@ -2005,7 +2005,7 @@ Return the stroke extent contributing to one shape's tight visual bounds.
 inline_triangle_item :: proc(item_ctx: Inline_Item_Context) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1195)
 
 Build one triangle item using box-equivalent geometry.
 
@@ -2017,7 +2017,7 @@ Build one triangle item using box-equivalent geometry.
 large_op_visible_text :: proc(buffer: ^dynviewmodel.Dynview_Command_Buffer, cmd: dynviewmodel.Dynview_Command) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1604)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1604)
 
 Build display-style large-operator plain-text fallback using canonical command name.
 
@@ -2029,7 +2029,7 @@ Build display-style large-operator plain-text fallback using canonical command n
 layout_advance_after_line :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, row_span: int, base: Line_Base_Metrics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L408)
 
 Advance state after one line finalization.
 
@@ -2041,7 +2041,7 @@ Advance state after one line finalization.
 layout_apply_block_spacing :: proc(ctx: ^Dynview_Layout_Build_Context, spacing: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1343)
 
 Apply before/after paragraph spacing at block boundaries.
 
@@ -2053,7 +2053,7 @@ Apply before/after paragraph spacing at block boundaries.
 layout_apply_item_grid_offsets :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, line: ^dynviewmodel.Dynview_Layout_Line, cells: Cell_Metrics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L353)
 
 Derive item row offsets and transitional pixel origins from final line rows.
 
@@ -2065,7 +2065,7 @@ Derive item row offsets and transitional pixel origins from final line rows.
 layout_ascent_overflow_allowance :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, base_ascent, base_descent: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L194)
 
 Return the ink overflow one new line may raise above its own band.
 
@@ -2081,7 +2081,7 @@ Notes:
 layout_build_context :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator) -> Dynview_Layout_Build_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1313)
 
 Seed layout context from cached panel/font metrics.
 
@@ -2093,7 +2093,7 @@ Seed layout context from cached panel/font metrics.
 layout_builders_init :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cache_arena: ^storage.Arena_Owner) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1519)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1519)
 
 Initialize bounded line and item storage for one layout rebuild.
 
@@ -2105,7 +2105,7 @@ Initialize bounded line and item storage for one layout rebuild.
 layout_builders_seal :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1533)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1533)
 
 Seal and publish one complete line/item layout transaction.
 
@@ -2117,7 +2117,7 @@ Seal and publish one complete line/item layout transaction.
 layout_cell_metrics :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, base_ascent, base_descent: f32, ascent_overflow: f32 = 0) -> Cell_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L174)
 
 Construct canonical cell geometry from tracked dimensions and base text metrics.
 
@@ -2133,7 +2133,7 @@ Parameters:
 layout_consume_commands :: proc(ctx: ^Dynview_Layout_Build_Context, commands: []dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1551)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1551)
 
 Consume validated commands into one mutable layout transaction.
 
@@ -2145,7 +2145,7 @@ Consume validated commands into one mutable layout transaction.
 layout_consume_inline_box :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L953)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L953)
 
 Lay out one inline-box command and return the line touched.
 
@@ -2157,7 +2157,7 @@ Lay out one inline-box command and return the line touched.
 layout_consume_inline_circle :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L988)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L988)
 
 Lay out one inline-circle command and return the line touched.
 
@@ -2169,7 +2169,7 @@ Lay out one inline-circle command and return the line touched.
 layout_consume_inline_filled_box :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1007)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1007)
 
 Lay out one inline-filled-box command and return the line touched.
 
@@ -2181,7 +2181,7 @@ Lay out one inline-filled-box command and return the line touched.
 layout_consume_inline_filled_circle :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1026)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1026)
 
 Lay out one inline-filled-circle command and return the line touched.
 
@@ -2193,7 +2193,7 @@ Lay out one inline-filled-circle command and return the line touched.
 layout_consume_inline_item :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, measure_columns: Inline_Column_Measurer, build_item: Inline_Item_Builder) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L813)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L813)
 
 Place one inline item using shared style, wrapping, and line-finalization rules.
 
@@ -2205,7 +2205,7 @@ Place one inline item using shared style, wrapping, and line-finalization rules.
 layout_consume_inline_line :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L849)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L849)
 
 Lay out one inline-line command and return the line touched.
 
@@ -2217,7 +2217,7 @@ Lay out one inline-line command and return the line touched.
 layout_consume_inline_pentagon :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1281)
 
 Lay out one inline-pentagon command and return the line touched.
 
@@ -2229,7 +2229,7 @@ Lay out one inline-pentagon command and return the line touched.
 layout_consume_inline_perpendicular :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1261)
 
 Lay out one inline-perpendicular command and return the line touched.
 
@@ -2241,7 +2241,7 @@ Lay out one inline-perpendicular command and return the line touched.
 layout_consume_inline_pie_section :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1251)
 
 Lay out one inline pie-section command and return the line touched.
 
@@ -2253,7 +2253,7 @@ Lay out one inline pie-section command and return the line touched.
 layout_consume_inline_shape_command :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1433)
 
 Consume one visible inline-shape command using the matching layout helper.
 
@@ -2265,7 +2265,7 @@ Consume one visible inline-shape command using the matching layout helper.
 layout_consume_inline_triangle :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1271)
 
 Lay out one inline-triangle command and return the line touched.
 
@@ -2277,7 +2277,7 @@ Lay out one inline-triangle command and return the line touched.
 layout_consume_math_block :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L679)
 
 Lay out one premeasured recursive math block as an atomic non-wrapping inline item.
 
@@ -2289,7 +2289,7 @@ Lay out one premeasured recursive math block as an atomic non-wrapping inline it
 layout_consume_structured_math_command :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1419)
 
 Consume one visible math-structure command using the matching layout helper.
 Only top-level Math_Block is handled here; nested math-structure kinds are
@@ -2303,7 +2303,7 @@ consumed through their own recursion and are rejected at this layer.
 layout_consume_text_like_command :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1405)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1405)
 
 Consume one visible text-like command using normal wrapped text flow.
 
@@ -2315,7 +2315,7 @@ Consume one visible text-like command using normal wrapped text flow.
 layout_consume_text_run :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, text: string, style: dyncore.Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L521)
 
 Lay out one wrapped text command and return the last line touched.
 
@@ -2327,7 +2327,7 @@ Lay out one wrapped text command and return the last line touched.
 layout_consume_visible_command :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1448)
 
 Consume one visible dynview command and update copy-row span.
 
@@ -2339,7 +2339,7 @@ Consume one visible dynview command and update copy-row span.
 layout_finalize_after_inline_if_full :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, metrics: Inline_Layout_Metrics) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L776)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L776)
 
 Finalize line after placing one inline item when row reaches capacity.
 
@@ -2351,7 +2351,7 @@ Finalize line after placing one inline item when row reaches capacity.
 layout_finalize_for_wrap :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, ascent, descent: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L466)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L466)
 
 Finalize current line when wrapping a multi-line item is required.
 
@@ -2363,7 +2363,7 @@ Finalize current line when wrapping a multi-line item is required.
 layout_finalize_if_wrap_full :: proc(ctx: Text_Wrap_Context) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L557)
 
 Finalize the current wrapped line only when it is already at capacity.
 
@@ -2375,7 +2375,7 @@ Finalize the current wrapped line only when it is already at capacity.
 layout_finalize_line :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, base_ascent, base_descent: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L424)
 
 Finalize one line as an integral grid band with a shared canonical baseline.
 
@@ -2387,7 +2387,7 @@ Finalize one line as an integral grid band with a shared canonical baseline.
 layout_finalize_metrics :: proc(ctx: ^Dynview_Layout_Build_Context) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1491)
 
 Finalize total layout metrics after all commands are consumed.
 
@@ -2399,7 +2399,7 @@ Finalize total layout metrics after all commands are consumed.
 layout_handle_block_markers :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1369)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1369)
 
 Update copy-span tracking for block lifecycle commands.
 
@@ -2411,7 +2411,7 @@ Update copy-span tracking for block lifecycle commands.
 layout_item_has_baseline :: proc(item: dynviewmodel.Dynview_Layout_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L206)
 
 Report whether one item participates in the shared text and math baseline.
 
@@ -2423,7 +2423,7 @@ Report whether one item participates in the shared text and math baseline.
 layout_item_ink_bottom :: proc(item: dynviewmodel.Dynview_Layout_Item, line: dynviewmodel.Dynview_Layout_Line, cells: Cell_Metrics) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L374)
 
 Return one placed item's lowest ink measured from the top of its line band.
 
@@ -2439,7 +2439,7 @@ Notes:
 layout_line_ink_slack_below :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, line: dynviewmodel.Dynview_Layout_Line, cells: Cell_Metrics) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L391)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L391)
 
 Measure unused vertical space below one finalized line's lowest ink.
 
@@ -2451,7 +2451,7 @@ Measure unused vertical space below one finalized line's lowest ink.
 layout_max_cols :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L161)
 
 Return style-independent canonical column capacity in the active panel.
 
@@ -2463,7 +2463,7 @@ Return style-independent canonical column capacity in the active panel.
 layout_measure_item_rows :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, start_index, item_count: int, cells: Cell_Metrics) -> (: Line_Grid_Extents, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L304)
 
 Quantize item heights and collect rows required around a common baseline.
 
@@ -2475,7 +2475,7 @@ Quantize item heights and collect rows required around a common baseline.
 layout_place_item_on_grid :: proc(item: ^dynviewmodel.Dynview_Layout_Item, cells: Cell_Metrics) -> (: Embedded_Grid_Placement, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L267)
 
 Quantize one item's existing intrinsic bounds onto the canonical grid.
 
@@ -2487,7 +2487,7 @@ Quantize one item's existing intrinsic bounds onto the canonical grid.
 layout_prepare_style_placement :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, style: dyncore.Dynview_Text_Style, font_size: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L217)
 
 Enforce style-level line-start behavior before placing content.
 
@@ -2499,7 +2499,7 @@ Enforce style-level line-start behavior before placing content.
 layout_push_item :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, item: dynviewmodel.Dynview_Layout_Item) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L240)
 
 Reserve a new layout item slot and append a prepared item.
 
@@ -2511,7 +2511,7 @@ Reserve a new layout item slot and append a prepared item.
 layout_push_wrapped_text_segment :: proc(ctx: Text_Wrap_Context, metrics: Wrapped_Line_Metrics, should_break: bool) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L500)
 
 Consume one wrapped text segment and optionally force a line break.
 
@@ -2523,7 +2523,7 @@ Consume one wrapped text segment and optionally force a line break.
 layout_resolve_line_rows :: proc(extents: Line_Grid_Extents) -> (row_span, baseline_row: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L337)
 
 Resolve final line rows while centering any extra rows around the baseline band.
 
@@ -2535,7 +2535,7 @@ Resolve final line rows while centering any extra rows around the baseline band.
 layout_seed_line_accumulator :: proc(acc: ^Dynview_Layout_Line_Accumulator, item_start: int, base_ascent, base_descent: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L149)
 
 Accumulate information based on a layout seed
 
@@ -2547,7 +2547,7 @@ Accumulate information based on a layout seed
 layout_set_empty_default :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1291)
 
 Fill a one-line layout cache for an empty command stream.
 
@@ -2559,7 +2559,7 @@ Fill a one-line layout cache for an empty command stream.
 layout_storage_publishes_ordered_records :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/storage_test.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/storage_test.odin#L14)
 
 Verify sealed layout records preserve order, indexes, and grid placement.
 
@@ -2571,7 +2571,7 @@ Verify sealed layout records preserve order, indexes, and grid placement.
 layout_storage_rejects_exact_limit_overflow :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/storage_test.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/storage_test.odin#L63)
 
 Verify both layout record families reject one record beyond their maxima.
 
@@ -2583,7 +2583,7 @@ Verify both layout record families reject one record beyond their maxima.
 layout_storage_reset_clears_partial_aliases :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/storage_test.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/storage_test.odin#L87)
 
 Verify resetting a partial layout clears all arena-backed record aliases.
 
@@ -2595,7 +2595,7 @@ Verify resetting a partial layout clears all arena-backed record aliases.
 layout_wrap_before_inline :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, metrics: Inline_Layout_Metrics) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L761)
 
 Finalize line before placing one inline item if current row overflows.
 
@@ -2607,7 +2607,7 @@ Finalize line before placing one inline item if current row overflows.
 layout_wrap_one_segment :: proc(ctx: Text_Wrap_Context, start: int) -> (: int, : i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L584)
 
 Wrap one text segment at `start`, finalizing full rows, and return the next
 start index. A returned next_start <= start signals the loop should stop.
@@ -2620,7 +2620,7 @@ start index. A returned next_start <= start signals the loop should stop.
 layout_wrap_text_run :: proc(ctx: Text_Wrap_Context) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L619)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L619)
 
 Wrap one text run into layout lines, finalizing a row whenever the line is full.
 
@@ -2632,7 +2632,7 @@ Wrap one text run into layout lines, finalizing a row whenever the line is full.
 layout_wrapped_span_metrics :: proc(ctx: Text_Wrap_Context, span: dyncore.Wrapped_Text_Span) -> Wrapped_Line_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L568)
 
 Measure one nonempty wrapped span for layout publication.
 
@@ -2644,7 +2644,7 @@ Measure one nonempty wrapped span for layout publication.
 math_block_columns :: proc(draw_width, cell_width: f32, max_cols: int) -> Math_Block_Columns {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L717)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L717)
 
 Measure one math block and derive its line placement metrics.
 
@@ -2656,7 +2656,7 @@ Measure one math block and derive its line placement metrics.
 math_block_inline_metrics :: proc(layout: Math_Block_Layout) -> Inline_Layout_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L667)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L667)
 
 Convert measured math block metrics into the shared inline placement shape.
 
@@ -2668,7 +2668,7 @@ Convert measured math block metrics into the shared inline placement shape.
 math_block_item :: proc(cmd: dynviewmodel.Dynview_Command, layout: Math_Block_Layout) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L645)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L645)
 
 Build the finalized layout item for one measured math program.
 
@@ -2680,7 +2680,7 @@ Build the finalized layout item for one measured math program.
 math_block_layout_metrics :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style) -> (: Math_Block_Layout, : i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L733)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L733)
 
 Measure one math block and derive its line placement metrics.
 
@@ -2696,7 +2696,7 @@ Notes:
 pie_angle_in_sweep :: proc(angle_degrees, start_degrees, sweep_degrees: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1688)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1688)
 
 Return true when angle lies inside the inclusive start->end positive sweep.
 
@@ -2708,7 +2708,7 @@ Return true when angle lies inside the inclusive start->end positive sweep.
 pie_include_angle :: proc(bounds: ^Pie_Section_Bounds, angle_degrees, radius: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1698)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1698)
 
 Expand one pie-section bounds record to include a point on its arc.
 
@@ -2720,7 +2720,7 @@ Expand one pie-section bounds record to include a point on its arc.
 pie_normalize_angle_degrees :: proc(angle: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1665)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1665)
 
 Normalize one degree angle into the [0, 360) range.
 
@@ -2732,7 +2732,7 @@ Normalize one degree angle into the [0, 360) range.
 pie_positive_sweep_degrees :: proc(start_degrees, end_degrees: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1677)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1677)
 
 Compute positive sweep degrees from start to end with wraparound.
 
@@ -2744,7 +2744,7 @@ Compute positive sweep degrees from start to end with wraparound.
 pie_section_bounds :: proc(radius, start_degrees, end_degrees: f32) -> Pie_Section_Bounds {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1712)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1712)
 
 Compute tight wedge bounds including center and cardinal sweep crossings.
 
@@ -2756,7 +2756,7 @@ Compute tight wedge bounds including center and cardinal sweep crossings.
 pie_section_geometry :: proc(radius, stroke, start_angle, end_angle: f32) -> Pie_Section_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1036)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1036)
 
 Compute tight stroke-inclusive draw bounds and center offsets for one pie section.
 
@@ -2768,7 +2768,7 @@ Compute tight stroke-inclusive draw bounds and center offsets for one pie sectio
 place_baseline_content :: proc(cells: Cell_Metrics, content: Embedded_Content_Metrics) -> Embedded_Grid_Placement {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L144)
 
 Place baseline content in the smallest box preserving the canonical baseline lattice.
 
@@ -2786,7 +2786,7 @@ Notes:
 place_centered_content :: proc(cells: Cell_Metrics, content: Embedded_Content_Metrics) -> Embedded_Grid_Placement {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L119)
 
 Place non-baseline content at the geometric center of its containing grid box.
 
@@ -2798,7 +2798,7 @@ Place non-baseline content at the geometric center of its containing grid box.
 place_embedded_content :: proc(cells: Cell_Metrics, content: Embedded_Content_Metrics) -> (: Embedded_Grid_Placement, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L171)
 
 Resolve the minimum grid allocation for validated intrinsic content.
 
@@ -2810,7 +2810,7 @@ Resolve the minimum grid allocation for validated intrinsic content.
 presentation_content_height_or_fallback :: proc(runtime: ^dynviewmodel.Dynview_System, panel: geometry.Rectangle, fallback: Presentation_Fallback_Layout) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/scroll.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/scroll.odin#L34)
 
 Return total content height using cached line metrics, else fallback row math.
 
@@ -2822,7 +2822,7 @@ Return total content height using cached line metrics, else fallback row math.
 presentation_scroll_step_or_fallback :: proc(runtime: ^dynviewmodel.Dynview_System, fallback_row_height: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/scroll.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/scroll.odin#L58)
 
 Return scroll step derived from cached line metrics, else fallback to fixed row height.
 
@@ -2834,7 +2834,7 @@ Return scroll step derived from cached line metrics, else fallback to fixed row 
 rebuild_document_layout_cache :: proc(runtime: ^dynviewmodel.Dynview_System, arena: ^storage.Arena_Owner) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L759)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L759)
 
 Build the authoritative measured semantic document layout.
 
@@ -2846,7 +2846,7 @@ Build the authoritative measured semantic document layout.
 rebuild_layout_cache :: proc(runtime: ^dynviewmodel.Dynview_System, cache_arena: ^storage.Arena_Owner) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L1569)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L1569)
 
 Build deterministic line/item layout cache from current validated command stream.
 
@@ -2858,7 +2858,7 @@ Build deterministic line/item layout cache from current validated command stream
 reserve_vertical_extent :: proc(row_start: int, exact_height, cell_height: f32) -> (: Vertical_Reservation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L97)
 
 Round one exact extent outward from a row-aligned origin.
 
@@ -2870,7 +2870,7 @@ Round one exact extent outward from a row-aligned origin.
 scalar_is_finite :: proc(value: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L45)
 
 Report whether one scalar is finite.
 
@@ -2882,7 +2882,7 @@ Report whether one scalar is finite.
 span_for_extent :: proc(extent, cell_extent: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L92)
 
 Return the minimum positive cell span containing one validated extent.
 
@@ -2894,7 +2894,7 @@ Return the minimum positive cell span containing one validated extent.
 style_with_block_format :: proc(style: dyncore.Dynview_Text_Style, block_format: Dynview_Block_Format) -> dyncore.Dynview_Text_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/format_helpers.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/format_helpers.odin#L19)
 
 Merge per-style values with active block format controls.
 
@@ -2906,7 +2906,7 @@ Merge per-style values with active block format controls.
 text_run_item :: proc(cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, metrics: Wrapped_Line_Metrics) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L480)
 
 Build a text-run layout item for one wrapped line segment.
 
@@ -2920,7 +2920,7 @@ Build a text-run layout item for one wrapped line segment.
 Cell_Metrics :: struct {cell_width: f32, cell_height: f32, baseline_from_top: f32, ascent_overflow: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L6)
 
 Canonical pixel geometry shared by one regular grid.
 
@@ -2932,7 +2932,7 @@ Canonical pixel geometry shared by one regular grid.
 Document_Block_Compose_Context :: struct {cache: ^dynviewmodel.Dynview_Compile_Cache, builders: ^Document_Layout_Builders, source_blocks: []dynviewmodel.Dynview_Document_Block, display_rows: []dynviewmodel.Dynview_Document_Display_Row, available_width: f32, label_columns: []f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin#L44)
 
 Document_Block_Compose_Context groups immutable inputs for per-block composition.
 
@@ -2944,7 +2944,7 @@ Document_Block_Compose_Context groups immutable inputs for per-block composition
 Document_Block_Measure :: struct {origin: f32, width: f32, label_above: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/displays.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/displays.odin#L7)
 
 Retain one resolved block measure for composition and final placement.
 
@@ -2956,7 +2956,7 @@ Retain one resolved block measure for composition and final placement.
 Document_Break_Candidate :: struct {raw_end: int, next_start: int, penalty: i32, forced: bool, terminal: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L78)
 
 Describe one legal paragraph boundary without retaining source pointers.
 
@@ -2968,7 +2968,7 @@ Describe one legal paragraph boundary without retaining source pointers.
 Document_Break_Limits :: struct {candidates: int, states: int, work: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L65)
 
 Bound one invocation independently so limit behavior remains directly testable.
 
@@ -2980,7 +2980,7 @@ Bound one invocation independently so limit behavior remains directly testable.
 Document_Break_Measurement :: struct {line_start: int, line_end: int, width: f32, stretch: f32, shrink: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L108)
 
 Retain measured dimensions for one trimmed candidate line.
 
@@ -2992,7 +2992,7 @@ Retain measured dimensions for one trimmed candidate line.
 Document_Break_Quality :: struct {ratio: f32, badness: f64, fitness: Document_Break_Fitness, overfull: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L117)
 
 Retain the adjustment and cost classification for one measured line.
 
@@ -3004,7 +3004,7 @@ Retain the adjustment and cost classification for one measured line.
 Document_Break_Result :: struct {status: storage.Bounded_Builder_Status, fallback: Document_Break_Fallback}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L102)
 
 Report which breaker produced a complete line sequence.
 
@@ -3016,7 +3016,7 @@ Report which breaker produced a complete line sequence.
 Document_Break_Scratch :: struct {candidates: []Document_Break_Candidate, states: []Document_Break_State, status: storage.Bounded_Builder_Status}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L145)
 
 Own allocator-backed scratch slices for one bounded search invocation.
 
@@ -3028,7 +3028,7 @@ Own allocator-backed scratch slices for one bounded search invocation.
 Document_Break_Search_Context :: struct {nodes: []dynviewmodel.Dynview_Document_Layout_Node, candidates: []Document_Break_Candidate, states: []Document_Break_State, available_width: f32, first_line_indent: f32, work_limit: int, work: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L125)
 
 Group mutable bounded-search inputs and work accounting.
 
@@ -3040,7 +3040,7 @@ Group mutable bounded-search inputs and work accounting.
 Document_Break_State :: struct {demerits: f64, previous_state: int, candidate_index: int, line_start: int, line_end: int, width: f32, adjusted_width: f32, adjustment_ratio: f32, fitness: Document_Break_Fitness, overfull: bool, active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L87)
 
 Retain one best path to a candidate for a specific terminal fitness class.
 
@@ -3052,7 +3052,7 @@ Retain one best path to a candidate for a specific terminal fitness class.
 Document_Break_Transition :: struct {source: int, target: int, measurement: Document_Break_Measurement, quality: Document_Break_Quality, adjusted_width: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L136)
 
 Group one measured candidate transition for deterministic state comparison.
 
@@ -3064,7 +3064,7 @@ Group one measured candidate transition for deterministic state comparison.
 Document_Break_Width :: struct {available: f32, first_line_indent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L72)
 
 Carry the full line measure and first-line reduction through every breaker path.
 
@@ -3076,7 +3076,7 @@ Carry the full line measure and first-line reduction through every breaker path.
 Document_Display_Row_Lowering :: struct {cache: ^dynviewmodel.Dynview_Compile_Cache, content: ^dynviewmodel.Dynview_Content_View, block: dynviewmodel.Dynview_Document_Block, row: dynviewmodel.Dynview_Document_Display_Row, search_start: int, builders: ^Document_Layout_Builders}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L31)
 
 Inputs for lowering one semantic aligned-display row.
 
@@ -3088,7 +3088,7 @@ Inputs for lowering one semantic aligned-display row.
 Document_Horizontal_Placement :: struct {available_width: f32, first_line_indent: f32, content_origin: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/displays.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/displays.odin#L14)
 
 Bind one block's resolved horizontal placement inputs.
 
@@ -3100,7 +3100,7 @@ Bind one block's resolved horizontal placement inputs.
 Document_Layout_Builders :: struct {text: []u8, nodes: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Node), blocks: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Block), lines: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Line), items: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Item), copy_targets: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Layout_Copy_Target)}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/lower.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/lower.odin#L9)
 
 Mutable bounded storage for one semantic document layout transaction.
 
@@ -3112,7 +3112,7 @@ Mutable bounded storage for one semantic document layout transaction.
 Document_Vertical_Block_Geometry_Input :: struct {ctx: Document_Vertical_Context, block: ^dynviewmodel.Dynview_Document_Layout_Block, block_index: int, row_cursor: int, spacing: f32, lines: []dynviewmodel.Dynview_Document_Layout_Line}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L38)
 
 Document_Vertical_Block_Geometry_Input groups one block's placement inputs.
 
@@ -3124,7 +3124,7 @@ Document_Vertical_Block_Geometry_Input groups one block's placement inputs.
 Document_Vertical_Style :: struct {baseline_skip: f32, line_skip_limit: f32, line_skip: f32, paragraph_spacing: f32, display_spacing: f32, list_spacing: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/vertical.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/vertical.odin#L9)
 
 Font-relative spacing inputs for pixel-native document vertical placement.
 
@@ -3136,7 +3136,7 @@ Font-relative spacing inputs for pixel-native document vertical placement.
 Dynview_Block_Format :: struct {alignment: dynviewmodel.Dynview_Text_Alignment, indent_cols: int, paragraph_spacing_before: f32, paragraph_spacing_after: f32, line_height_multiplier: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L17)
 
 Block-level alignment, indentation, spacing, and line-height controls.
 
@@ -3148,7 +3148,7 @@ Block-level alignment, indentation, spacing, and line-height controls.
 Dynview_Layout_Build_Context :: struct {cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, font_size: f32, base_ascent: f32, base_descent: f32, grid_metrics: Cell_Metrics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L36)
 
 Shared inputs and mutable accumulators for one document layout build.
 
@@ -3160,7 +3160,7 @@ Shared inputs and mutable accumulators for one document layout build.
 Dynview_Layout_Line_Accumulator :: struct {item_start: int, item_count: int, max_ascent: f32, max_descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L9)
 
 Accumulated item range and vertical extents for one document layout line.
 
@@ -3172,7 +3172,7 @@ Accumulated item range and vertical extents for one document layout line.
 Dynview_Layout_State :: struct {line_index: int, col: int, row: int, active_block_id: i32, active_block_kind: i32, active_block_format: Dynview_Block_Format}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/types.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/types.odin#L26)
 
 Mutable cursor and active-block state used while building document layout.
 
@@ -3184,7 +3184,7 @@ Mutable cursor and active-block state used while building document layout.
 Embedded_Content_Metrics :: struct {width: f32, height: f32, has_baseline: bool, baseline_from_top: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L17)
 
 Tight visual bounds supplied by one embeddable renderer.
 
@@ -3196,7 +3196,7 @@ Tight visual bounds supplied by one embeddable renderer.
 Embedded_Grid_Placement :: struct {column_span: int, row_span: int, allocated_width: f32, allocated_height: f32, content_offset_x: f32, content_offset_y: f32, baseline_row: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L25)
 
 Smallest compatible grid allocation and intrinsic-content placement.
 
@@ -3208,7 +3208,7 @@ Smallest compatible grid allocation and intrinsic-content placement.
 Inline_Shape_Geometry :: struct {draw_width, draw_height: f32, center_offset_x, center_offset_y: f32, stroke: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L78)
 
 Tight pixel-space visual bounds for one inline shape.
 
@@ -3220,7 +3220,7 @@ Tight pixel-space visual bounds for one inline shape.
 Line_Grid_Extents :: struct {baseline_rows_above: int, baseline_rows_below: int, nonbaseline_rows: int, has_baseline: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L126)
 
 Aggregated row requirements for one sparse document line.
 
@@ -3232,7 +3232,7 @@ Aggregated row requirements for one sparse document line.
 Math_Block_Columns :: struct {span: int, overflows_horizontally: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L106)
 
 Canonical column reservation for one measured outer math block.
 
@@ -3244,7 +3244,7 @@ Canonical column reservation for one measured outer math block.
 Text_Wrap_Context :: struct {cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: dynviewmodel.Dynview_Command, text: string, style: dyncore.Dynview_Text_Style, max_cols: int, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L136)
 
 Shared environment for wrapping one text run into layout lines. Groups the
 cache/state/accumulator targets with the source command, text, style, and
@@ -3258,7 +3258,7 @@ typography metrics so the wrap helpers pass one coherent value.
 Vertical_Reservation :: struct {row_start: int, row_count: int, top: f32, bottom: f32, trailing_padding: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/grid_geometry.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/grid_geometry.odin#L36)
 
 Outward row allocation for one exact vertical extent on the shared grid.
 
@@ -3270,7 +3270,7 @@ Outward row allocation for one exact vertical extent on the shared grid.
 Wrapped_Line_Metrics :: struct {byte_start: int, byte_len: int, col_span: int, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/build.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/build.odin#L113)
 
 Per-segment wrapped line metrics: byte span within the source text, column
 span on the layout grid, and the line box vertical extents.

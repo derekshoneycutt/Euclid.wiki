@@ -456,6 +456,6 @@ or an animation.
 
 For runtime details and related facilities, see
 [Terminal Architecture](Guides-TerminalArchitecture). The
-[Terminal helper definitions](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/euclidrepl.jl) and
-[whole-shape motion definitions](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/repl_transforms.jl)
+[Terminal helper definitions](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/euclidrepl.jl) and
+[whole-shape motion definitions](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/repl_transforms.jl)
 are the source for this reference.

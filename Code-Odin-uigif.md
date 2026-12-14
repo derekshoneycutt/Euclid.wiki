@@ -2,11 +2,11 @@
 
 # Odin Package `uigif`
 
-Source: [`src/view/ui/gif`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif)
+Source: [`src/view/ui/gif`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif)
 
 ## Source Files
 
-- [`src/view/ui/gif/gif_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin)
+- [`src/view/ui/gif/gif_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/ui/gif`](https://github.com/derekshoneycutt/Euclid/blob/31135
 draw_encoded_gif_button_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, text: string, rectangle: geometry.Rectangle, selected: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L394)
 
 draw_encoded_gif_button_text centers one timing choice in its segment.
 
@@ -30,7 +30,7 @@ draw_encoded_gif_button_text centers one timing choice in its segment.
 draw_encoded_gif_geometry :: proc(encoder: ^native.Draw_Encoder, prepared: Gif_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L134)
 
 draw_encoded_gif_geometry encodes GIF controls while capture stays deferred.
 
@@ -42,7 +42,7 @@ draw_encoded_gif_geometry encodes GIF controls while capture stays deferred.
 draw_encoded_gif_slider_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, panel: geometry.Rectangle, rows: Gif_View_Rows, prepared: Gif_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L196)
 
 Draws the scaled value labels associated with the GIF slider controls.
 
@@ -54,7 +54,7 @@ Draws the scaled value labels associated with the GIF slider controls.
 draw_encoded_gif_status :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Gif_View_Preparation, x, row_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L221)
 
 draw_encoded_gif_status emits prepared phase, note, and published-path rows.
 
@@ -66,7 +66,7 @@ draw_encoded_gif_status emits prepared phase, note, and published-path rows.
 draw_encoded_gif_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, panel: geometry.Rectangle, prepared: Gif_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L163)
 
 draw_encoded_gif_text emits capture controls while readback remains deferred.
 
@@ -78,7 +78,7 @@ draw_encoded_gif_text emits capture controls while readback remains deferred.
 draw_encoded_gif_value :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, panel: geometry.Rectangle, text: string, row_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L309)
 
 draw_encoded_gif_value right-aligns one prepared slider value in the panel.
 
@@ -90,7 +90,7 @@ draw_encoded_gif_value right-aligns one prepared slider value in the panel.
 gif_accessibility_status_label :: proc(state: ^core.Euclid_General_State, phase: capturemodel.Gif_Capture_Phase) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L568)
 
 gif_accessibility_status_label reports only meaningful capture milestones.
 
@@ -102,7 +102,7 @@ gif_accessibility_status_label reports only meaningful capture milestones.
 gif_capture_button_enabled :: proc(phase: capturemodel.Gif_Capture_Phase) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L536)
 
 gif_capture_button_enabled reports whether one phase accepts button input.
 
@@ -114,7 +114,7 @@ gif_capture_button_enabled reports whether one phase accepts button input.
 gif_capture_button_label :: proc(state: ^core.Euclid_General_State, phase: capturemodel.Gif_Capture_Phase) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L520)
 
 gif_capture_button_label describes the action or active work for one phase.
 
@@ -126,7 +126,7 @@ gif_capture_button_label describes the action or active work for one phase.
 gif_capture_cadence_label :: proc(state: ^core.Euclid_General_State, frame_step: int, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L341)
 
 gif_capture_cadence_label writes multi-frame cadence into caller-owned storage.
 
@@ -138,7 +138,7 @@ gif_capture_cadence_label writes multi-frame cadence into caller-owned storage.
 gif_capture_status_label :: proc(state: ^core.Euclid_General_State, phase: capturemodel.Gif_Capture_Phase, captured_frames: int, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L542)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L542)
 
 gif_capture_status_label writes recording progress into caller-owned storage.
 
@@ -150,7 +150,7 @@ gif_capture_status_label writes recording progress into caller-owned storage.
 gif_output_scale_label :: proc(state: ^core.Euclid_General_State, factor: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L325)
 
 gif_output_scale_label describes one integer downsample factor as output scale.
 
@@ -162,7 +162,7 @@ gif_output_scale_label describes one integer downsample factor as output scale.
 gif_path_input_height :: proc(text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L761)
 
 Reserves a readable, scale-aware height for the saved-path input.
 
@@ -174,7 +174,7 @@ Reserves a readable, scale-aware height for the saved-path input.
 gif_path_input_params :: proc(state: ^core.Euclid_General_State, rect: geometry.Rectangle, frame: input.Input_Frame, text: string) -> uiwidgets.Input_Box_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L252)
 
 gif_path_input_params builds shared saved-path field parameters for update and draw.
 
@@ -186,7 +186,7 @@ gif_path_input_params builds shared saved-path field parameters for update and d
 gif_path_input_rect :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L125)
 
 gif_path_input_rect resolves the visible field against active accordion geometry.
 
@@ -198,7 +198,7 @@ gif_path_input_rect resolves the visible field against active accordion geometry
 gif_path_input_rect_for_panel :: proc(panel: geometry.Rectangle, text_size_percent := theme.TEXT_SIZE_DEFAULT_PERCENT, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L90)
 
 gif_path_input_rect_for_panel resolves the saved-path field from GIF row layout.
 
@@ -210,7 +210,7 @@ gif_path_input_rect_for_panel resolves the saved-path field from GIF row layout.
 gif_path_input_top_offset :: proc(text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L749)
 
 Places the saved-path field below status and optional detail text.
 
@@ -222,7 +222,7 @@ Places the saved-path field below status and optional detail text.
 gif_path_input_visible :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, capture_view: capturemodel.Gif_Capture_View) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L117)
 
 gif_path_input_visible reports whether the saved-path control exists this frame.
 
@@ -234,7 +234,7 @@ gif_path_input_visible reports whether the saved-path control exists this frame.
 gif_save_button_height :: proc(text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L718)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L718)
 
 Size the Save button row and following status gap for the active text scale.
 
@@ -246,7 +246,7 @@ Size the Save button row and following status gap for the active text scale.
 gif_save_button_params :: proc(ctx: Gif_Panel_Context, row_y: f32) -> uiwidgets.Text_Button_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L442)
 
 Build the GIF save/cancel button parameters shared by update and draw.
 
@@ -258,7 +258,7 @@ Build the GIF save/cancel button parameters shared by update and draw.
 gif_save_button_segment_size :: proc(text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L726)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L726)
 
 Reserves scaled button height and the status row's top margin.
 
@@ -270,7 +270,7 @@ Reserves scaled button height and the status row's top margin.
 gif_slider_params :: proc(ctx: Gif_Panel_Context, row_y: f32, press_id: int, label: string, value: int) -> uiwidgets.Integer_Slider_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L413)
 
 Build one GIF slider parameter record shared by update and draw.
 
@@ -282,7 +282,7 @@ Build one GIF slider parameter record shared by update and draw.
 gif_slider_row_segment_size :: proc(text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L648)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L648)
 
 Give each GIF slider enough room for its scaled label, track, and hit target.
 
@@ -294,7 +294,7 @@ Give each GIF slider enough room for its scaled label, track, and hit target.
 gif_stack_row :: proc(rect: geometry.Rectangle, segment_size: f32, cursor: uilayout.Stack_Panel_Cursor) -> uilayout.Stack_Panel_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L630)
 
 Place one fixed-size GIF settings row and return it with the advanced cursor.
 
@@ -306,7 +306,7 @@ Place one fixed-size GIF settings row and return it with the advanced cursor.
 gif_status_line_height :: proc(text_size_percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L736)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L736)
 
 Provides enough vertical room for one line of status text.
 
@@ -318,7 +318,7 @@ Provides enough vertical room for one line of status text.
 gif_status_note_offset :: proc(text_size_percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L742)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L742)
 
 Positions an optional detail line below the capture status.
 
@@ -330,7 +330,7 @@ Positions an optional detail line below the capture status.
 gif_timing_button_height :: proc(text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L666)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L666)
 
 Scale timing buttons while preserving room for the selected font's glyphs.
 
@@ -342,7 +342,7 @@ Scale timing buttons while preserving room for the selected font's glyphs.
 gif_timing_button_params :: proc(ctx: Gif_Panel_Context, descriptor: Gif_Timing_Button_Descriptor) -> uiwidgets.Text_Button_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L483)
 
 gif_timing_button_params builds one choice in the timing selector.
 
@@ -354,7 +354,7 @@ gif_timing_button_params builds one choice in the timing selector.
 gif_timing_button_rects :: proc(panel: geometry.Rectangle, row_y: f32, text_size_percent := theme.TEXT_SIZE_DEFAULT_PERCENT, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> (: geometry.Rectangle, : geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L355)
 
 gif_timing_button_rects divides one row into two stable timing choices.
 
@@ -366,7 +366,7 @@ gif_timing_button_rects divides one row into two stable timing choices.
 gif_timing_button_top_offset :: proc(text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L674)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L674)
 
 Keep the timing choices below their label with text-scale-aware separation.
 
@@ -378,7 +378,7 @@ Keep the timing choices below their label with text-scale-aware separation.
 gif_timing_buttons_stack :: proc(panel_width: f32, text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L685)
 
 Stack timing choices when scaled text no longer fits each side-by-side button.
 
@@ -390,7 +390,7 @@ Stack timing choices when scaled text no longer fits each side-by-side button.
 gif_timing_segment_size :: proc(panel_width: f32, text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L697)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L697)
 
 Reserve both timing choices and their margins inside the timing section.
 
@@ -402,7 +402,7 @@ Reserve both timing choices and their margins inside the timing section.
 gif_view_layout_rows :: proc(stack_rect: geometry.Rectangle, text_size_percent := theme.TEXT_SIZE_DEFAULT_PERCENT, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> Gif_View_Rows {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L772)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L772)
 
 Lay out every GIF control using the active interface text scale.
 
@@ -414,7 +414,7 @@ Lay out every GIF control using the active interface text scale.
 prepare_gif_capture_button :: proc(ctx: Gif_Panel_Context, result: ^Gif_View_Preparation, interactive := true) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L886)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L886)
 
 prepare_gif_capture_button resolves and applies the current capture action.
 
@@ -426,7 +426,7 @@ prepare_gif_capture_button resolves and applies the current capture action.
 prepare_gif_path_input :: proc(state: ^core.Euclid_General_State, ctx: Gif_Panel_Context, mouse_input: input.Input_Frame, result: ^Gif_View_Preparation, interactive := true) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L840)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L840)
 
 prepare_gif_path_input borrows published path text and resolves its interaction.
 
@@ -438,7 +438,7 @@ prepare_gif_path_input borrows published path text and resolves its interaction.
 prepare_gif_sliders :: proc(ctx: Gif_Panel_Context, result: ^Gif_View_Preparation, interactive := true) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L867)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L867)
 
 prepare_gif_sliders resolves the two bounded value controls.
 
@@ -450,7 +450,7 @@ prepare_gif_sliders resolves the two bounded value controls.
 prepare_gif_timing_controls :: proc(ctx: Gif_Panel_Context, panel: geometry.Rectangle, timing_y: f32, result: ^Gif_View_Preparation, interactive := true) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L804)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L804)
 
 Resolve the GIF timing selector and publish the selected mode.
 
@@ -462,7 +462,7 @@ Resolve the GIF timing selector and publish the selected mode.
 prepare_gif_view :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, mouse_input: input.Input_Frame, interactive := true) -> Gif_View_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L898)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L898)
 
 Resolve GIF controls and commit their action before rendering.
 
@@ -474,7 +474,7 @@ Resolve GIF controls and commit their action before rendering.
 register_gif_status :: proc(ctx: Gif_Panel_Context, result: ^Gif_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L588)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L588)
 
 register_gif_status publishes bounded milestone and optional error detail nodes.
 
@@ -486,7 +486,7 @@ register_gif_status publishes bounded milestone and optional error detail nodes.
 saved_path_input_params :: proc(state: ^core.Euclid_General_State, rect: geometry.Rectangle, frame: input.Input_Frame, text: string, path: Saved_Path_Input) -> uiwidgets.Input_Box_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L265)
 
 Build one selectable, read-only published-path field with independent selection storage.
 
@@ -500,7 +500,7 @@ Build one selectable, read-only published-path field with independent selection 
 Gif_Panel_Context :: struct {state: ^core.Euclid_General_State, panel: geometry.Rectangle, mouse_input: input.Input_Frame, ui_runtime: ^viewmodel.Euclid_Ui_Runtime_State, gif_capture_status: ^capturemodel.Gif_Capture_Status, font: view_font.Font_Face, resolver: view_font.Font_Resolver}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L45)
 
 Shared dependencies for controls in one GIF panel frame.
 
@@ -512,7 +512,7 @@ Shared dependencies for controls in one GIF panel frame.
 Gif_Slider_Rows :: struct {downsample_y: f32, frame_step_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L39)
 
 Row y-positions for the GIF panel's two sliders.
 
@@ -524,7 +524,7 @@ Row y-positions for the GIF panel's two sliders.
 Gif_Timing_Button_Descriptor :: struct {id: int, label: string, semantic_label: string, order: u32, rectangle: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L81)
 
 Gif_Timing_Button_Descriptor describes one playback timing choice.
 
@@ -536,7 +536,7 @@ Gif_Timing_Button_Descriptor describes one playback timing choice.
 Gif_View_Preparation :: struct {rows: Gif_View_Rows, downsample: uiwidgets.Integer_Slider_Result, frame_step: uiwidgets.Integer_Slider_Result, animation_timing: uiwidgets.Text_Button_Result, recorded_timing: uiwidgets.Text_Button_Result, timing_mode: capturemodel.Gif_Capture_Timing_Mode, save_button: uiwidgets.Text_Button_Result, phase: capturemodel.Gif_Capture_Phase, captured_frames: int, status_note: [260]u8, status_note_len: int, last_path: string, path_input: uiwidgets.Input_Box_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L64)
 
 Fixed prepared interaction results for all GIF panel controls.
 
@@ -548,7 +548,7 @@ Fixed prepared interaction results for all GIF panel controls.
 Gif_View_Rows :: struct {sliders: Gif_Slider_Rows, timing_y: f32, save_button_y: f32, status_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L56)
 
 Row positions for all controls in one GIF panel layout.
 
@@ -560,6 +560,6 @@ Row positions for all controls in one GIF panel layout.
 Saved_Path_Input :: struct {state: ^viewmodel.Ui_Input_Box_State, id: int, revision: u64, label: string, order: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin#L30)
 
 Saved_Path_Input binds the retained text revision to its independent widget state.

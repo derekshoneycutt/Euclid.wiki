@@ -256,9 +256,12 @@ Before work is complete, run the canonical CMake target:
 cmake --build --preset default --target check
 ```
 
-The target bootstraps configured Julia dependencies and invokes the full Julia driver
-gate. CMake's reserved `test` target and `ctest` run selectable suites; they do not
-replace the canonical complete gate.
+The target bootstraps configured Julia dependencies and invokes the product
+verification gate. This default gate includes the validated build, application tests,
+and repository analysis. Use `julia tools/make.jl test --with-analysis` when changing
+the analysis submodule or its configuration to additionally run analyzer regression
+tests and analyzer self-analysis. CMake's reserved `test` target and `ctest` run
+selectable suites; they do not replace the canonical product gate.
 
 The `vet` target alone is insufficient because it omits tests. Running tests alone is
 insufficient because it omits the build and repository analysis. Do not report the
@@ -284,9 +287,10 @@ report deferred timing claims explicitly.
 | Analysis report | `.build/reports/analysis.md` | No failures and no unexplained new warning. |
 | Documentation structure | Markdown rules and review | Valid headings, links, fences, and line length. |
 
-Run the narrowest relevant test while developing, then run the complete gate
-before delivery. A new warning is work to understand, even when the current
-report classifies it as nonblocking.
+Run the narrowest relevant test while developing, then run the repository gate
+before delivery. Run the `--with-analysis` gate for analyzer-engine changes. A new
+warning is work to understand, even when the current report classifies it as
+nonblocking.
 
 The standalone SQLite validation tool has its own integration target:
 
@@ -301,7 +305,7 @@ running its tests. The analyzer invokes only explicitly configured runner comman
 production analysis enables the cases in `tools/sqlite_cases.jl` and requires
 successful coverage of every discovered first-party SQL file. Euclid's analysis
 adapter builds/publishes the runner before requesting that validation.
-See the [runner contract](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/sqlite_validator/README.md).
+See the [runner contract](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/sqlite_validator/README.md).
 
 ## SQLite Rules (Required)
 
@@ -977,7 +981,7 @@ independently from related APIs.
 First-party `.hlsl` and `.hlsli` are production source. The standalone analyzer
 owns generic lexical accounting and common formatting checks; Euclid owns shader
 compilation, reflection, pipeline contracts, and host ABI validation through
-[`tools/shaders.jl`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/shaders.jl). This dependency is one-way:
+[`tools/shaders.jl`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/shaders.jl). This dependency is one-way:
 the analyzer MUST NOT depend on Euclid, SDL, SDL_shadercross, or shader build tools.
 
 ### Formatting And Source Accounting

@@ -209,8 +209,8 @@ inserted by the application.
 
 Prose uses natural-width spaces and last-fitting greedy line breaks, with block
 alignment applied after breaking. See
-[`greedy.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/greedy.odin) and
-[`document_build.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/layout/document_build.odin) for the
+[`greedy.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/greedy.odin) and
+[`document_build.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/layout/document_build.odin) for the
 layout and copy-separator implementation.
 
 Inline and display math select different TeX math styles. `$...$` and `\(...\)`

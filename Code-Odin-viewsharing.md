@@ -2,14 +2,14 @@
 
 # Odin Package `viewsharing`
 
-Source: [`src/view/sharing`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing)
+Source: [`src/view/sharing`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing)
 
 ## Source Files
 
-- [`src/view/sharing/exchange_memory.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_memory.odin)
-- [`src/view/sharing/exchange_resolve.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_resolve.odin)
-- [`src/view/sharing/exchange_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin)
-- [`src/view/sharing/exchange_task.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin)
+- [`src/view/sharing/exchange_memory.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_memory.odin)
+- [`src/view/sharing/exchange_resolve.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_resolve.odin)
+- [`src/view/sharing/exchange_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin)
+- [`src/view/sharing/exchange_task.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin)
 
 ## Procedures
 
@@ -21,7 +21,7 @@ Source: [`src/view/sharing`](https://github.com/derekshoneycutt/Euclid/blob/3113
 exchange_memory_destroy :: proc(runtime: ^sharingmodel.Exchange_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_memory.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_memory.odin#L69)
 
 Retire parse storage only after the exchange worker has been joined.
 
@@ -33,7 +33,7 @@ Retire parse storage only after the exchange worker has been joined.
 exchange_memory_prepare_export :: proc(runtime: ^sharingmodel.Exchange_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_memory.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_memory.odin#L9)
 
 Allocate export cursor and file-work state in the exchange lifetime arena.
 
@@ -45,7 +45,7 @@ Allocate export cursor and file-work state in the exchange lifetime arena.
 exchange_memory_prepare_import :: proc(runtime: ^sharingmodel.Exchange_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_memory.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_memory.odin#L27)
 
 Allocate all parse and resolution storage from the exchange lifetime arena.
 
@@ -57,7 +57,7 @@ Allocate all parse and resolution storage from the exchange lifetime arena.
 exchange_resolve :: proc(document: ^sharing.Staged_Document, is_installed: Exchange_Installed_Proc, user_data: rawptr, collections: []sharingmodel.Exchange_Resolved_Collection, entries: []sharingmodel.Exchange_Resolved_Entry) -> (: Exchange_Resolve_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_resolve.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_resolve.odin#L25)
 
 Resolve unavailable animation entries, promoting descendants in source order.
 
@@ -69,7 +69,7 @@ Resolve unavailable animation entries, promoting descendants in source order.
 exchange_resolve_parent :: proc(ctx: Exchange_Resolve_Parent_Context, parent: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_resolve.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_resolve.odin#L75)
 
 Walk omitted ancestors until the nearest included source entry is found.
 
@@ -81,7 +81,7 @@ Walk omitted ancestors until the nearest included source entry is found.
 exchange_resolve_sibling_order :: proc(entries: []sharingmodel.Exchange_Resolved_Entry, collection_index, parent_index: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_resolve.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_resolve.odin#L98)
 
 Assign dense sibling positions after omitted entries have been promoted.
 
@@ -93,7 +93,7 @@ Assign dense sibling positions after omitted entries have been promoted.
 exchange_runtime_allocate_plan :: proc(exchange: ^sharingmodel.Exchange_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L396)
 
 Allocate exact plan storage from the arena that owns staged strings.
 
@@ -105,7 +105,7 @@ Allocate exact plan storage from the arena that owns staged strings.
 exchange_runtime_append_plan_entries :: proc(destination: ^collections.Set, plan: ^userdata.Collection_Import_Plan) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L709)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L709)
 
 Append depth-first plan entries after mapping parent indexes to stable IDs.
 
@@ -117,7 +117,7 @@ Append depth-first plan entries after mapping parent indexes to stable IDs.
 exchange_runtime_apply_plan_to_set :: proc(destination: ^collections.Set, plan: ^userdata.Collection_Import_Plan) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L669)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L669)
 
 Atomically add imported topology to the display Set using its persisted identities.
 
@@ -129,7 +129,7 @@ Atomically add imported topology to the display Set using its persisted identiti
 exchange_runtime_arena :: proc(state: ^core.Euclid_General_State) -> ^storage.Arena_Owner {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L38)
 
 Expose the arena owner to display-side allocation evidence without exposing its layout.
 
@@ -141,7 +141,7 @@ Expose the arena owner to display-side allocation evidence without exposing its 
 exchange_runtime_begin_commit :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L270)
 
 Build and submit the staged import after every competing save has drained.
 
@@ -153,7 +153,7 @@ Build and submit the staged import after every competing save has drained.
 exchange_runtime_build_plan :: proc(exchange: ^sharingmodel.Exchange_Runtime, set: ^collections.Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L385)
 
 Build a fresh-identity persistence plan in the staged arena.
 
@@ -165,7 +165,7 @@ Build a fresh-identity persistence plan in the staged arena.
 exchange_runtime_cancel :: proc(state: ^core.Euclid_General_State, pool: ^taskpool.Task_Pool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L211)
 
 Cancel a staged operation; running tasks retain all storage until joined.
 
@@ -177,7 +177,7 @@ Cancel a staged operation; running tasks retain all storage until joined.
 exchange_runtime_confirm_import :: proc(state: ^core.Euclid_General_State, selected: []bool) -> sharingmodel.Exchange_Request_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L145)
 
 Confirm the checked staged import and stop accepting edits before save drain.
 
@@ -189,7 +189,7 @@ Confirm the checked staged import and stop accepting edits before save drain.
 exchange_runtime_copy_export_path :: proc(payload: ^sharingmodel.Exchange_Task_Payload, path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L899)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L899)
 
 Copy an export destination and add the format extension when it is missing.
 
@@ -201,7 +201,7 @@ Copy an export destination and add the format extension when it is missing.
 exchange_runtime_copy_path :: proc(payload: ^sharingmodel.Exchange_Task_Payload, path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L916)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L916)
 
 Copy one already validated path into the task's stable bounded storage.
 
@@ -213,7 +213,7 @@ Copy one already validated path into the task's stable bounded storage.
 exchange_runtime_copy_selection :: proc(payload: ^sharingmodel.Exchange_Task_Payload, set: ^collections.Set, selected_ids: []uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L927)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L927)
 
 Copy distinct user collection IDs before the persistence worker starts.
 
@@ -225,7 +225,7 @@ Copy distinct user collection IDs before the persistence worker starts.
 exchange_runtime_count_plan_recordings :: proc(exchange: ^sharingmodel.Exchange_Runtime) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L434)
 
 Count distinct valid recording definitions referenced by selected collections.
 
@@ -237,7 +237,7 @@ Count distinct valid recording definitions referenced by selected collections.
 exchange_runtime_discard_stage :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L837)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L837)
 
 Release staged storage and both edit-admission guards after an operation ends.
 
@@ -249,7 +249,7 @@ Release staged storage and both edit-admission guards after an operation ends.
 exchange_runtime_ensure :: proc(state: ^core.Euclid_General_State) -> ^sharingmodel.Exchange_Runtime {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L48)
 
 Allocate exchange state once and retain it in the UI-owned opaque slot.
 
@@ -261,7 +261,7 @@ Allocate exchange state once and retain it in the UI-owned opaque slot.
 exchange_runtime_fill_collection_entries :: proc(exchange: ^sharingmodel.Exchange_Runtime, set: ^collections.Set, plan_collection, source_collection: int, plan_entry_index: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L562)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L562)
 
 Append one collection's resolved entries with promoted parent identities.
 
@@ -273,7 +273,7 @@ Append one collection's resolved entries with promoted parent identities.
 exchange_runtime_fill_plan :: proc(exchange: ^sharingmodel.Exchange_Runtime, set: ^collections.Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L493)
 
 Populate plan entries in source order and assign new local identities.
 
@@ -285,7 +285,7 @@ Populate plan entries in source order and assign new local identities.
 exchange_runtime_finish :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L845)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L845)
 
 Return to Idle while preserving the last joined result for UI feedback.
 
@@ -297,7 +297,7 @@ Return to Idle while preserving the last joined result for UI feedback.
 exchange_runtime_flush_import_note :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L173)
 
 Flush accepted note edits before locking import admission, retaining edit restoration.
 
@@ -309,7 +309,7 @@ Flush accepted note edits before locking import admission, retaining edit restor
 exchange_runtime_get :: proc(state: ^core.Euclid_General_State) -> ^sharingmodel.Exchange_Runtime {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L28)
 
 Retrieve the runtime without allocating when reporting or releasing state.
 
@@ -321,7 +321,7 @@ Retrieve the runtime without allocating when reporting or releasing state.
 exchange_runtime_new_collection_id :: proc(set: ^collections.Set, plan: ^userdata.Collection_Import_Plan, planned_count: int) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L952)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L952)
 
 Generate a collection UUID distinct from persisted and planned collection IDs.
 
@@ -333,7 +333,7 @@ Generate a collection UUID distinct from persisted and planned collection IDs.
 exchange_runtime_new_entry_id :: proc(set: ^collections.Set, plan: ^userdata.Collection_Import_Plan, planned_count: int) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L1006)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L1006)
 
 Generate an entry UUID distinct from persisted and earlier plan entries.
 
@@ -345,7 +345,7 @@ Generate an entry UUID distinct from persisted and earlier plan entries.
 exchange_runtime_new_recording_id :: proc(set: ^collections.Set, plan: ^userdata.Collection_Import_Plan, planned_count: int) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L974)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L974)
 
 Generate a recording UUID distinct from persisted placements and planned recordings.
 
@@ -357,7 +357,7 @@ Generate a recording UUID distinct from persisted placements and planned recordi
 exchange_runtime_path_has_extension :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L880)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L880)
 
 Detect the format extension without allocating and regardless of ASCII case.
 
@@ -369,7 +369,7 @@ Detect the format extension without allocating and regardless of ASCII case.
 exchange_runtime_path_valid :: proc(path: string, exporting: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L865)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L865)
 
 Validate file paths against fixed storage and export suffix requirements.
 
@@ -381,7 +381,7 @@ Validate file paths against fixed storage and export suffix requirements.
 exchange_runtime_poll_task :: proc(state: ^core.Euclid_General_State, pool: ^taskpool.Task_Pool, is_installed: Exchange_Installed_Proc, catalog: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L292)
 
 Join one completed worker before observing its task-owned payload.
 
@@ -393,7 +393,7 @@ Join one completed worker before observing its task-owned payload.
 exchange_runtime_recording_definition_valid :: proc(document: ^sharing.Staged_Document, local_id: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L482)
 
 Return whether a staged document-local recording definition is valid.
 
@@ -405,7 +405,7 @@ Return whether a staged document-local recording definition is valid.
 exchange_runtime_recording_seen_before :: proc(exchange: ^sharingmodel.Exchange_Runtime, document: ^sharing.Staged_Document, resolved_index: int, local_id: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L460)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L460)
 
 Return whether a recording-local ID appeared in an earlier selected placement.
 
@@ -417,7 +417,7 @@ Return whether a recording-local ID appeared in an earlier selected placement.
 exchange_runtime_release_admission_after_join :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L794)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L794)
 
 Release SQLite ownership only after the exchange worker has joined.
 
@@ -429,7 +429,7 @@ Release SQLite ownership only after the exchange worker has joined.
 exchange_runtime_reload_collections :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L655)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L655)
 
 Publish committed SQLite topology through the existing display-owned load path.
 
@@ -441,7 +441,7 @@ Publish committed SQLite topology through the existing display-owned load path.
 exchange_runtime_remap_recording :: proc(exchange: ^sharingmodel.Exchange_Runtime, set: ^collections.Set, local_id: string) -> uuid.Identifier {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L612)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L612)
 
 Remap one document-local recording ID once and retain its definition/action slice.
 
@@ -453,7 +453,7 @@ Remap one document-local recording ID once and retain its definition/action slic
 exchange_runtime_request_export :: proc(state: ^core.Euclid_General_State, selected_ids: []uuid.Identifier, path: string) -> sharingmodel.Exchange_Request_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L74)
 
 Queue an export and retain its selection while pending saves drain.
 
@@ -465,7 +465,7 @@ Queue an export and retain its selection while pending saves drain.
 exchange_runtime_request_import :: proc(state: ^core.Euclid_General_State, path: string) -> sharingmodel.Exchange_Request_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L108)
 
 Begin bounded parsing from the selected path, replacing only an idle or staged import.
 
@@ -477,7 +477,7 @@ Begin bounded parsing from the selected path, replacing only an idle or staged i
 exchange_runtime_resolve_plan_entry_identity :: proc(exchange: ^sharingmodel.Exchange_Runtime, set: ^collections.Set, source: sharing.Staged_Entry) -> Exchange_Plan_Entry_Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L529)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L529)
 
 Resolve a staged entry's local plan identity as animation or recording.
 
@@ -489,7 +489,7 @@ Resolve a staged entry's local plan identity as animation or recording.
 exchange_runtime_resolve_stage :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime, is_installed: Exchange_Installed_Proc, catalog: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L361)
 
 Resolve imported animation identities only after parsing has joined.
 
@@ -501,7 +501,7 @@ Resolve imported animation identities only after parsing has joined.
 exchange_runtime_restore_note_editing :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L811)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L811)
 
 Preserve a previously active note editor when import admission is abandoned.
 
@@ -513,7 +513,7 @@ Preserve a previously active note editor when import admission is abandoned.
 exchange_runtime_saves_drained :: proc(state: ^core.Euclid_General_State, history_ready: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L748)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L748)
 
 Wait for every settings and note write before a store-using exchange task starts.
 
@@ -525,7 +525,7 @@ Wait for every settings and note write before a store-using exchange task starts
 exchange_runtime_select_import_collections :: proc(exchange: ^sharingmodel.Exchange_Runtime, selected: []bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L197)
 
 Copy accepted checklist bits into the exchange-owned fixed-capacity selection.
 
@@ -537,7 +537,7 @@ Copy accepted checklist bits into the exchange-owned fixed-capacity selection.
 exchange_runtime_service :: proc(state: ^core.Euclid_General_State, pool: ^taskpool.Task_Pool, is_installed: Exchange_Installed_Proc, catalog: rawptr, history_ready: bool = false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L243)
 
 Poll joined work and advance save-drain phases on the display owner.
 
@@ -549,7 +549,7 @@ Poll joined work and advance save-drain phases on the display owner.
 exchange_runtime_shutdown :: proc(state: ^core.Euclid_General_State, pool: ^taskpool.Task_Pool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L1027)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L1027)
 
 Join active exchange work, then release its arena before shared SQLite teardown.
 
@@ -561,7 +561,7 @@ Join active exchange work, then release its arena before shared SQLite teardown.
 exchange_runtime_submit :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime, pool: ^taskpool.Task_Pool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L759)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L759)
 
 Submit one worker-only task and publish its owned phase only on admission.
 
@@ -573,7 +573,7 @@ Submit one worker-only task and publish its owned phase only on admission.
 exchange_runtime_task_failed :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L825)
 
 Retire failed worker output while always releasing the commit edit lock.
 
@@ -585,7 +585,7 @@ Retire failed worker output while always releasing the commit edit lock.
 exchange_runtime_task_succeeded :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime, is_installed: Exchange_Installed_Proc, catalog: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_runtime.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_runtime.odin#L324)
 
 Dispatch a joined result by the phase whose task just completed.
 
@@ -597,7 +597,7 @@ Dispatch a joined result by the phase whose task just completed.
 exchange_task_cancelled :: proc(payload: ^sharingmodel.Exchange_Task_Payload, token: taskpool.Task_Cancellation_Token) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L436)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L436)
 
 Observe the exchange-owned cancellation flag between file chunks.
 
@@ -609,7 +609,7 @@ Observe the exchange-owned cancellation flag between file chunks.
 exchange_task_close_export_file :: proc(work: ^Exchange_File_Work_State, payload: ^sharingmodel.Exchange_Task_Payload, token: taskpool.Task_Cancellation_Token, task_result: taskpool.Task_Result) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L167)
 
 Complete codec and file synchronization before closing the temporary file.
 
@@ -621,7 +621,7 @@ Complete codec and file synchronization before closing the temporary file.
 exchange_task_commit :: proc(payload: ^sharingmodel.Exchange_Task_Payload, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L370)
 
 Commit the immutable plan atomically after cancellation can no longer publish it.
 
@@ -633,7 +633,7 @@ Commit the immutable plan atomically after cancellation can no longer publish it
 exchange_task_convert_export_row :: proc(payload: ^sharingmodel.Exchange_Task_Payload) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L248)
 
 Copy one fixed persistence row into the codec-owned row shape.
 
@@ -645,7 +645,7 @@ Copy one fixed persistence row into the codec-owned row shape.
 exchange_task_export :: proc(payload: ^sharingmodel.Exchange_Task_Payload, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L52)
 
 Export selected persistence rows into an atomic sibling temporary file.
 
@@ -657,7 +657,7 @@ Export selected persistence rows into an atomic sibling temporary file.
 exchange_task_finish_export_cursor :: proc(cursor: ^userdata.Collection_Export_Cursor, payload: ^sharingmodel.Exchange_Task_Payload, task_result: taskpool.Task_Result) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L86)
 
 End the export snapshot and merge commit failure with the joined task result.
 
@@ -669,7 +669,7 @@ End the export snapshot and merge commit failure with the joined task result.
 exchange_task_finish_export_file :: proc(work: ^Exchange_File_Work_State, payload: ^sharingmodel.Exchange_Task_Payload, token: taskpool.Task_Cancellation_Token, task_result: taskpool.Task_Result) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L154)
 
 Flush, close, and atomically publish a completed export file.
 
@@ -681,7 +681,7 @@ Flush, close, and atomically publish a completed export file.
 exchange_task_flush_file_sink :: proc(sink: ^sharing.Export_Sink) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L394)
 
 Flush one codec chunk to disk without allocating or retaining file data.
 
@@ -693,7 +693,7 @@ Flush one codec chunk to disk without allocating or retaining file data.
 exchange_task_parse :: proc(payload: ^sharingmodel.Exchange_Task_Payload, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L291)
 
 Read and parse a bounded document through the reusable input chunk.
 
@@ -705,7 +705,7 @@ Read and parse a bounded document through the reusable input chunk.
 exchange_task_path_valid :: proc(path_length: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L431)
 
 Reject empty and out-of-capacity paths before any task accesses the filesystem.
 
@@ -717,7 +717,7 @@ Reject empty and out-of-capacity paths before any task accesses the filesystem.
 exchange_task_publish_export_file :: proc(work: ^Exchange_File_Work_State, payload: ^sharingmodel.Exchange_Task_Payload) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L201)
 
 Atomically rename the complete sibling file into its requested destination.
 
@@ -729,7 +729,7 @@ Atomically rename the complete sibling file into its requested destination.
 exchange_task_read_document :: proc(reader: ^sharing.Reader, file: ^os.File, payload: ^sharingmodel.Exchange_Task_Payload, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L327)
 
 Feed complete file chunks and finalize the incremental reader at EOF.
 
@@ -741,7 +741,7 @@ Feed complete file chunks and finalize the incremental reader at EOF.
 exchange_task_remove_temporary :: proc(payload: ^sharingmodel.Exchange_Task_Payload) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L422)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L422)
 
 Remove a failed export's temporary sibling while preserving its final path.
 
@@ -753,7 +753,7 @@ Remove a failed export's temporary sibling while preserving its final path.
 exchange_task_run :: proc(raw_payload: rawptr, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L24)
 
 Run exactly one exchange task using only its payload and the staged allocator.
 
@@ -765,7 +765,7 @@ Run exactly one exchange task using only its payload and the staged allocator.
 exchange_task_temporary_path :: proc(payload: ^sharingmodel.Exchange_Task_Payload, destination: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L410)
 
 Construct a sibling temporary path without truncating the user's destination.
 
@@ -777,7 +777,7 @@ Construct a sibling temporary path without truncating the user's destination.
 exchange_task_write_cursor :: proc(writer: ^sharing.Export_Writer, cursor: ^userdata.Collection_Export_Cursor, payload: ^sharingmodel.Exchange_Task_Payload, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L216)
 
 Encode cursor rows until exhaustion, cancellation, or the first failure.
 
@@ -789,6 +789,6 @@ Encode cursor rows until exhaustion, cancellation, or the first failure.
 exchange_task_write_export_rows :: proc(cursor: ^userdata.Collection_Export_Cursor, payload: ^sharingmodel.Exchange_Task_Payload, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/exchange_task.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/sharing/exchange_task.odin#L112)
 
 Stream each persistence row through the bounded codec sink.

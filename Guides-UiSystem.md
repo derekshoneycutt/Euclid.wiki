@@ -75,15 +75,15 @@ flowchart LR
 
 | Concern | Owner | What crosses into the UI |
 | --- | --- | --- |
-| Frame order and composition | [`frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/frame.odin) | Current application state and display services |
-| SDL callback ingestion and portable event facts | [`src/view/input/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/input/) | Bounded copied events retained until one accepted `Input_Frame` |
-| Layout, panels, widgets, and persistent UI interaction | [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/) | Display-owned state, routed input, prepared values |
-| Animation catalogue and search | [`src/view/ui/library/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/) plus content service | IDs, copied labels, and bounded query results |
-| Terminal state and interactive protocol | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/) | Routed input, prepared terminal frame, draw requests |
-| Font faces and shaping/raster publication | [`src/view/font/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/font/) | Font capabilities and generation-aware prepared text |
-| Presentation replacement effects | [`src/view/presentation/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/) and [`src/particles/ui_dust/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/) | Bounded display-owned ink dust and arrival fade |
-| Capture policy and framebuffer/GIF lifecycle | [`src/view/capture/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/) | Capture state and framebuffer operations |
-| Native drawing and presentation | [`src/view/native/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/) | Bounded encoder commands consumed on the display thread |
+| Frame order and composition | [`frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/frame.odin) | Current application state and display services |
+| SDL callback ingestion and portable event facts | [`src/view/input/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/input/) | Bounded copied events retained until one accepted `Input_Frame` |
+| Layout, panels, widgets, and persistent UI interaction | [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/) | Display-owned state, routed input, prepared values |
+| Animation catalogue and search | [`src/view/ui/library/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/library/) plus content service | IDs, copied labels, and bounded query results |
+| Terminal state and interactive protocol | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/) | Routed input, prepared terminal frame, draw requests |
+| Font faces and shaping/raster publication | [`src/view/font/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/font/) | Font capabilities and generation-aware prepared text |
+| Presentation replacement effects | [`src/view/presentation/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/presentation/) and [`src/particles/ui_dust/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/particles/ui_dust/) | Bounded display-owned ink dust and arrival fade |
+| Capture policy and framebuffer/GIF lifecycle | [`src/view/capture/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/capture/) | Capture state and framebuffer operations |
+| Native drawing and presentation | [`src/view/native/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/) | Bounded encoder commands consumed on the display thread |
 
 The UI's persistent records are not the owners of every visible domain. For example,
 the UI stores the active accordion section and the Presentation scroll offset, but
@@ -92,7 +92,7 @@ presentation data; capture retains GIF phase and encoder state. The UI composes 
 owners without merging their lifetimes.
 
 `Euclid_Ui_Runtime_State` in
-[`src/view/ui/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/model/model.odin) composes
+[`src/view/ui/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/model/model.odin) composes
 the persistent UI records by behavior: layout, Library, Presentation interaction,
 Settings-panel interaction, Terminal interaction, shared input, preferences,
 rendering controls, and playback controls. These records remain embedded in the
@@ -136,18 +136,18 @@ display owner joins accepted work before consuming its results. See
 ## Widgets: Shared Interaction Building Blocks
 
 The UI has a defined reusable widget layer under
-[`src/view/ui/widgets/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/). These are the common controls
+[`src/view/ui/widgets/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/). These are the common controls
 used to build the application panels—not merely drawing helpers or a possible future
 abstraction. They provide reusable geometry and interaction behavior so a panel can
 concentrate on what its controls mean.
 
 | Widget family | Examples and route |
 | --- | --- |
-| Buttons | Text buttons, icon buttons, and ordinary activation: [`text_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/text_button.odin), [`icon_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/icon_button.odin), [`button.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/button.odin) |
-| Choice and disclosure | Checkboxes and expandable controls: [`checkbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/checkbox.odin), [`disclosure.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/disclosure.odin) |
-| Value entry | Text input, ranges, and sliders: [`input_box.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/input_box.odin), [`range.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/range.odin), [`sliders.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/sliders.odin) |
-| Collections and scrolling | List items, scroll containers, and treeview primitives: [`list_item.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/list_item.odin), [`scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/scroll.odin), [`treeview/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/) |
-| Composition and display | Containers and text panels: [`container.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/container.odin), [`text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/text_panel.odin) |
+| Buttons | Text buttons, icon buttons, and ordinary activation: [`text_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/text_button.odin), [`icon_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/icon_button.odin), [`button.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/button.odin) |
+| Choice and disclosure | Checkboxes and expandable controls: [`checkbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/checkbox.odin), [`disclosure.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/disclosure.odin) |
+| Value entry | Text input, ranges, and sliders: [`input_box.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/input_box.odin), [`range.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/range.odin), [`sliders.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/sliders.odin) |
+| Collections and scrolling | List items, scroll containers, and treeview primitives: [`list_item.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/list_item.odin), [`scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/scroll.odin), [`treeview/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/treeview/) |
+| Composition and display | Containers and text panels: [`container.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/container.odin), [`text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/text_panel.odin) |
 
 Typical use follows this path:
 
@@ -222,8 +222,8 @@ Text and reading-order edits are debounced and committed as immutable worker sna
 Done, placement changes, animation reset/reload, deletion, and shutdown preserve the
 active draft until the required save joins successfully; failed ordinary transitions
 leave the editor and generation active. See
-[`collection_note.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin),
-[`text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin), and
+[`collection_note.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/library/collection_note.odin),
+[`text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/presentation/text_panel.odin), and
 [`Sqlite3.md`](Guides-Sqlite3) for the UI and storage ownership details.
 
 ### Dynview Exercise Links
@@ -281,12 +281,12 @@ sequenceDiagram
 
 This diagram is the conceptual ordering; the application coordinator is the authority
 for exact calls. Start at
-[`prepare_sdl_frame`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/frame.odin), then follow
-[`prepare_ui_geometry`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/geometry.odin),
-[`prepare_ui_controls`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/controls.odin), and
-[`prepare_and_finish_ui_layout`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/controls.odin). Drawing proceeds
+[`prepare_sdl_frame`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/frame.odin), then follow
+[`prepare_ui_geometry`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/geometry.odin),
+[`prepare_ui_controls`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/controls.odin), and
+[`prepare_and_finish_ui_layout`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/controls.odin). Drawing proceeds
 through `encode_sdl_geometry_frame` in `frame.odin` and the panel encoders in
-[`ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/ui.odin).
+[`ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/ui.odin).
 
 The phases answer different questions:
 
@@ -379,11 +379,11 @@ Useful layout entry points:
 
 | Question | Owning source |
 | --- | --- |
-| How are regions derived and validated? | [`layout/regions/layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/regions/layout.odin) |
-| How are splitter interactions and ratios handled? | [`layout/splitter/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/) |
-| How are accordion sections and reveal clips prepared? | [`layout/accordion/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/accordion/) |
-| Where do those regions feed viewport and Dynview layout? | [`geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/geometry.odin) |
-| Where is composition selected and drawn? | [`composition.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/composition.odin), [`ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/ui.odin) |
+| How are regions derived and validated? | [`layout/regions/layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/layout/regions/layout.odin) |
+| How are splitter interactions and ratios handled? | [`layout/splitter/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/layout/splitter/) |
+| How are accordion sections and reveal clips prepared? | [`layout/accordion/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/layout/accordion/) |
+| Where do those regions feed viewport and Dynview layout? | [`geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/geometry.odin) |
+| Where is composition selected and drawn? | [`composition.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/composition.odin), [`ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/ui.odin) |
 
 When changing a region, follow all of its consumers. A split change can affect world
 projection, presentation wrapping, Terminal geometry, pointer routing, accessibility
@@ -393,10 +393,10 @@ bounds, and the source area used for GIF capture.
 
 UI surface elevation is a shared visual policy: docked panels, floating animation
 controls, and transient overlays use low, medium, and high presets. The policy lives
-in [`theme/elevation.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/elevation.odin); the UI adapter
+in [`theme/elevation.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/elevation.odin); the UI adapter
 and bounded native mesh are owned by
-[`surface_shadow.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/surface_shadow.odin) and
-[`draw_shadow.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/draw_shadow.odin). Apply a shadow at the
+[`surface_shadow.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/surface_shadow.odin) and
+[`draw_shadow.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/draw_shadow.odin). Apply a shadow at the
 owning container's draw site immediately before its surface; shadows do not change
 layout, clipping, or hit geometry.
 
@@ -469,7 +469,7 @@ Julia API and ownership boundary.
 A committed animation selection clears the prior header and invalidates requests issued
 before that transition; a restart preserves its prompt, disclosure, and scroll offset.
 The next prepared geometry clamps the retained offset to the rebuilt viewport. The
-[exercise-header lifecycle acceptance](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/exercises/exercise-header-lifecycle-acceptance.jsonl)
+[exercise-header lifecycle acceptance](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/exercises/exercise-header-lifecycle-acceptance.jsonl)
 checks replacement, dismissal, restart, navigation, capture, and allocation cleanup.
 
 The star reads accepted placement state and submits edits through the serialized
@@ -547,12 +547,12 @@ Search remains catalogue-only.
 | Custom collection | Visible when empty; supports naming, adjacent moves, and guarded deletion |
 
 Pointer, keyboard, and native creation share
-[`collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin). Creation appends
+[`collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/library/collections.odin). Creation appends
 a durable empty `New Collection`, expands Collections, selects its UUID, and opens its
 drawer without changing playback. Duplicate names are valid.
 
 The single typed editor in
-[`entry_name.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin) serves heads and
+[`entry_name.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/library/entry_name.odin) serves heads and
 placements. Head names are mandatory; invalid or rejected edits retain a dirty draft
 without clearing the accepted label. Adjacent head moves reuse Favorites' responsive
 layout and motion.
@@ -580,10 +580,10 @@ Scenario targets resolve UUIDs, never display names—even when names are duplic
 
 | Scenario | Coverage |
 | --- | --- |
-| [Empty collections](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/library/collections/empty-collections-acceptance.jsonl) | Keyboard/pointer creation, empty disclosure, save, reload, and independent restart |
-| [Head editing](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/library/collections/collection-heads-acceptance.jsonl) | Submit/blur naming, repeated/reversed moves, playback preservation, portrait restart, and durable UUID/order comparison |
-| [Guarded deletion](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/library/collections/collection-delete-acceptance.jsonl) | Pointer arming, rapid native rejection, disarm/reopen, keyboard/reduced-motion confirmation, final-head focus repair, and SQL absence after restart |
-| [Membership](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/library/collections/collection-membership-acceptance.jsonl) | Independent checks/aliases, moves, remove/re-add, Favorites independence, reload, SQL readback, and portrait restoration |
+| [Empty collections](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/library/collections/empty-collections-acceptance.jsonl) | Keyboard/pointer creation, empty disclosure, save, reload, and independent restart |
+| [Head editing](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/library/collections/collection-heads-acceptance.jsonl) | Submit/blur naming, repeated/reversed moves, playback preservation, portrait restart, and durable UUID/order comparison |
+| [Guarded deletion](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/library/collections/collection-delete-acceptance.jsonl) | Pointer arming, rapid native rejection, disarm/reopen, keyboard/reduced-motion confirmation, final-head focus repair, and SQL absence after restart |
+| [Membership](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/library/collections/collection-membership-acceptance.jsonl) | Independent checks/aliases, moves, remove/re-add, Favorites independence, reload, SQL readback, and portrait restoration |
 
 Creation uses `create_focus`, `create_press`, and `create_release` on `collections`;
 its semantic focus name is `library_create_collection`.
@@ -649,9 +649,9 @@ platform capabilities and limitations, see the [Accessibility guide](Guides-Acce
 
 Follow this path when debugging an event that disappears or reaches the wrong place:
 
-1. Check event translation and the single-poll contract in [`src/view/input/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/input/).
-2. Inspect top-level hover, capture, and wheel arbitration in [`interaction.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/interaction.odin).
-3. Check focused frame copies and control ordering in [`controls.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/controls.odin).
+1. Check event translation and the single-poll contract in [`src/view/input/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/input/).
+2. Inspect top-level hover, capture, and wheel arbitration in [`interaction.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/interaction.odin).
+3. Check focused frame copies and control ordering in [`controls.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/controls.odin).
 4. Follow the target owner: a widget, Library, Presentation, or the Terminal facade.
 5. Check semantic registration separately if pointer behavior works but keyboard or
    accessibility behavior does not.
@@ -666,7 +666,7 @@ Evaluate alpha layers after compositing on the renderer's UNORM scene target,
 then apply the WCAG sRGB relative-luminance formula; do not round a failing ratio
 up to the threshold.
 
-The [UI palette](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/palette.odin) separates decorative
+The [UI palette](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/palette.odin) separates decorative
 borders from essential control boundaries and selection roles. Keep ordinary
 warm text and dark backgrounds where they already pass. Do not reuse the faint
 decorative border as selected-text backing or as the only visible checkbox,
@@ -684,12 +684,12 @@ input, scrollbar, or other essential control indicator.
 | Fully shown blue splitter feedback against burgundy | 3.38:1 |
 
 These are source-color ratios, not measurements of antialiased glyph-edge pixels.
-The [contrast tests](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/contrast_test.odin) cover production
+The [contrast tests](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/contrast_test.odin) cover production
 colors and composited states. Draw-encoder tests and rendered scenarios separately
 check that the intended colors actually reach the draw paths. Explorer Standard and
 Increased captures, selected/unselected Julia rows, and compact/narrow layouts are
-covered by the [history explorer acceptance](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/terminal-history-explorer-acceptance.jsonl)
-and [layout scenario](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/scenarios/terminal/history/explorer-layouts.jsonl).
+covered by the [history explorer acceptance](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/terminal-history-explorer-acceptance.jsonl)
+and [layout scenario](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/scenarios/terminal/history/explorer-layouts.jsonl).
 
 Selection, keyboard focus, and pressing have independent meanings. Selected rows
 keep their drawer-rose fill when focus leaves; labels, disclosures, and action
@@ -745,7 +745,7 @@ the manual request OR the last successfully acquired system request; an unchecke
 checkbox does not disable a system request. The localized system-active note has
 its own accessible static-text node. Only manual intent is saved.
 
-The [appearance roles](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/appearance.odin) are immutable,
+The [appearance roles](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/appearance.odin) are immutable,
 display-selected tables borrowed for one frame. Native drawing does not interpret
 or remap RGB values. Default Dynview prose, math, rules, and fallback text resolve
 roles at draw time; geometry, semantic caches, authored colors, and layout stay
@@ -777,7 +777,7 @@ introduced. Tree selection likewise retains the exact existing drawer fill.
 Splitters keep their original blue hover-only behavior in both modes.
 
 Native preference acquisition belongs to
-[the SDL contrast boundary](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/native/sdl_contrast.odin): Windows
+[the SDL contrast boundary](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/native/sdl_contrast.odin): Windows
 uses `SPI_GETHIGHCONTRAST`, macOS uses `NSWorkspace`'s increased-contrast request,
 and Linux optionally reads the appearance portal's `contrast` key. Linux desktop
 service work runs off the display thread, with a bounded request and joined teardown.
@@ -790,20 +790,20 @@ This follows a system accessibility request, not the operating system's palette.
 ### A particular panel or feature
 
 The application-level panel composition is in
-[`ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/ui.odin) and
-[`composition.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/composition.odin). The selected section owns
+[`ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/ui.odin) and
+[`composition.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/composition.odin). The selected section owns
 its interaction and domain-specific controls:
 
 | Task | Start here | Deeper owner |
 | --- | --- | --- |
-| Search and browse animations | [`library/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/) | Content service at [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/) |
-| Change application settings | [`settings/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/settings/) | Typed settings at [`src/settings/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/settings/) |
-| Configure or start a GIF | [`gif/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/) | Capture policy at [`src/view/capture/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/) |
-| Show authored animation text | [`presentation/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/) | Dynview compiler and [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/) |
-| Transition accepted Dynview changes | [`src/view/presentation/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/) | UI dust model in [`src/particles/ui_dust/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/) |
-| Use the interactive Terminal | [`terminal/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/terminal/) | [Terminal Architecture](Guides-TerminalArchitecture) |
-| Refresh or pause/play an animation | [`animation/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/) | Animation policy and bridge |
-| Tooltip or context menu | [`overlay/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/overlay/) | UI routing and display input |
+| Search and browse animations | [`library/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/library/) | Content service at [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/content/) |
+| Change application settings | [`settings/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/settings/) | Typed settings at [`src/settings/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/settings/) |
+| Configure or start a GIF | [`gif/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/) | Capture policy at [`src/view/capture/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/capture/) |
+| Show authored animation text | [`presentation/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/presentation/) | Dynview compiler and [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/) |
+| Transition accepted Dynview changes | [`src/view/presentation/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/presentation/) | UI dust model in [`src/particles/ui_dust/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/particles/ui_dust/) |
+| Use the interactive Terminal | [`terminal/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/terminal/) | [Terminal Architecture](Guides-TerminalArchitecture) |
+| Refresh or pause/play an animation | [`animation/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/animation/) | Animation policy and bridge |
+| Tooltip or context menu | [`overlay/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/overlay/) | UI routing and display input |
 
 The general UI composes the panels; it does not own all their data. For example,
 Library search results originate in the content service, Terminal state belongs to its
@@ -821,11 +821,11 @@ importing the application coordinator merely to implement a press.
 Scroll containers combine content extent, viewport geometry, wheel routing, scrollbar
 capture, and clipping. They are shared by the tree and text surfaces, but the content
 and scroll state stay with their respective owners. Start at
-[`widgets/scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/scroll.odin); then trace the caller
+[`widgets/scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/scroll.odin); then trace the caller
 in `library/`, `presentation/`, or the Terminal facade.
 
 Treeview contracts and primitives live in
-[`widgets/treeview/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/). The Library continues to
+[`widgets/treeview/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/widgets/treeview/). The Library continues to
 own its production tree preparation, motion, and draw integration; do not assume the
 primitive package is the sole owner of the Library tree.
 
@@ -835,14 +835,14 @@ Several kinds of text appear in the interface, and their ownership differs:
 
 | Text kind | Examples | Route |
 | --- | --- | --- |
-| Shell labels | Accordion headers, control labels, accessible names | [`src/view/messages/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/messages/) and [Localization And Editions](Guides-Localization) |
-| Authored View content | Animation prose and mathematics | [`presentation/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/), [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/dynview/), [LaTeX Support](Guides-LaTeXSupport) |
-| Terminal cells and prompt | Interactive Julia or shell output | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/terminal/) and [Terminal Architecture](Guides-TerminalArchitecture) |
-| Glyph preparation and shaping | Font faces, glyph residency, shaping identity | [`src/view/font/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/font/) and [Font Rasterization](Guides-FontRasterization) |
+| Shell labels | Accordion headers, control labels, accessible names | [`src/view/messages/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/messages/) and [Localization And Editions](Guides-Localization) |
+| Authored View content | Animation prose and mathematics | [`presentation/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/presentation/), [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/dynview/), [LaTeX Support](Guides-LaTeXSupport) |
+| Terminal cells and prompt | Interactive Julia or shell output | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/terminal/) and [Terminal Architecture](Guides-TerminalArchitecture) |
+| Glyph preparation and shaping | Font faces, glyph residency, shaping identity | [`src/view/font/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/font/) and [Font Rasterization](Guides-FontRasterization) |
 
 UI text measurement and drawing helpers live under
-[`text/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/text/); common palette and visual metrics live under
-[`theme/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/). These helpers route text to the right font
+[`text/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/text/); common palette and visual metrics live under
+[`theme/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/). These helpers route text to the right font
 capability but do not make all text sources share a lifetime.
 
 ### Control-size geometry
@@ -850,7 +850,7 @@ capability but do not make all text sources share a lifetime.
 The persisted `interface.control_size_percent` preference is independent of
 `interface.text_size_percent`. Its 100%-200% range uses 25-point steps and defaults
 to 100%. Shared metric helpers in
-[`theme/metrics.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/theme/metrics.odin) distinguish geometry
+[`theme/metrics.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/theme/metrics.odin) distinguish geometry
 that follows the control-size preference alone from existing geometry that must retain
 a text-size minimum. Font selection remains tied to text size; authored animation
 content does not consume the control-size preference.
@@ -902,20 +902,20 @@ flowchart LR
     Encoder --> File[Publish encoded GIF]
 ```
 
-Start at [`gif_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/gif/gif_panel.odin) for the UI and
-[`gif.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin) for policy. Readback and native encoding
-are under [`src/view/capture/backend/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/backend/). Splitter
+Start at [`gif_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/gif/gif_panel.odin) for the UI and
+[`gif.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/capture/gif.odin) for policy. Readback and native encoding
+are under [`src/view/capture/backend/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/capture/backend/). Splitter
 changes can be locked while capture framing is active, so layout and capture must be
 considered together.
 
-[`sharing_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/sharing/sharing_panel.odin) composes both
-sections; [`png.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/png.odin) owns one-shot PNG publication.
+[`sharing_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/sharing/sharing_panel.odin) composes both
+sections; [`png.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/capture/png.odin) owns one-shot PNG publication.
 
 ### Startup presentation
 
 Before normal view resources are ready,
-[`loading.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/loading.odin) draws a lightweight startup
-presentation. [`startup_outline.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/startup/startup_outline.odin)
+[`loading.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/loading.odin) draws a lightweight startup
+presentation. [`startup_outline.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/startup/startup_outline.odin)
 derives its fixed geometry from the normal layout helpers, but does not depend on
 initialized fonts or ordinary panel runtime state. It is a separate startup route, not
 the first normal UI frame.
@@ -937,12 +937,12 @@ Relevant tests:
 
 | Concern | Useful tests |
 | --- | --- |
-| Region, interaction routing, widgets, and scrolling | [`ui_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/ui_test.odin) |
-| Semantic focus | [`focus_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/focus_test.odin) |
-| Accordion and tree transitions | [`accordion_transition_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/accordion_transition_test.odin), [`tree_transition_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/tree_transition_test.odin) |
-| Dynview selection and text helpers | [`selection_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/dynview/selection_test.odin), [`text_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/text/text_test.odin) |
-| Portable input behavior | [`input_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/input/input_test.odin) |
-| Framebuffer capture mechanics | [`framebuffer_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin) |
+| Region, interaction routing, widgets, and scrolling | [`ui_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/ui_test.odin) |
+| Semantic focus | [`focus_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/focus_test.odin) |
+| Accordion and tree transitions | [`accordion_transition_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/accordion_transition_test.odin), [`tree_transition_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/tree_transition_test.odin) |
+| Dynview selection and text helpers | [`selection_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/dynview/selection_test.odin), [`text_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/text/text_test.odin) |
+| Portable input behavior | [`input_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/input/input_test.odin) |
+| Framebuffer capture mechanics | [`framebuffer_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/capture/framebuffer_test.odin) |
 
 Scenario evidence is useful when correctness depends on frame ordering, interaction
 commit, capture, or shutdown. See [Testing Strategy](Guides-TestingStrategy) for selecting

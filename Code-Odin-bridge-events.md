@@ -2,11 +2,11 @@
 
 # Odin Package `bridge_events`
 
-Source: [`src/bridge/events`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/events)
+Source: [`src/bridge/events`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/events)
 
 ## Source Files
 
-- [`src/bridge/events/events.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/events/events.odin)
+- [`src/bridge/events/events.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/events/events.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/bridge/events`](https://github.com/derekshoneycutt/Euclid/blob/311
 notify_animation_cycle_boundary_local :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/events/events.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/events/events.odin#L8)
 
 Increment the cycle-boundary generation and record its Julia-owner evidence.
 
@@ -30,6 +30,6 @@ Increment the cycle-boundary generation and record its Julia-owner evidence.
 record_julia_evidence :: proc(state: ^core.Euclid_General_State, event: evidence_trace.Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/events/events.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/bridge/events/events.odin#L33)
 
 Record one semantic event from the Julia owner without formatting or allocation.

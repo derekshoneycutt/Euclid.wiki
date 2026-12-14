@@ -2,12 +2,12 @@
 
 # Odin Package `ink`
 
-Source: [`src/view/ink`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink)
+Source: [`src/view/ink`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink)
 
 ## Source Files
 
-- [`src/view/ink/authored_ink.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink.odin)
-- [`src/view/ink/authored_ink_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink_test.odin)
+- [`src/view/ink/authored_ink.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink.odin)
+- [`src/view/ink/authored_ink_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink_test.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/view/ink`](https://github.com/derekshoneycutt/Euclid/blob/311354d5
 authored_ink_custom_colors_use_luminance_ranges :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink_test.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink_test.odin#L78)
 
 Verify custom sRGB colors follow the documented linear-luminance fallback.
 
@@ -31,7 +31,7 @@ Verify custom sRGB colors follow the documented linear-luminance fallback.
 authored_ink_disabled_is_exact_passthrough :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink_test.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink_test.odin#L130)
 
 Verify disabled mode returns every original channel unchanged.
 
@@ -43,7 +43,7 @@ Verify disabled mode returns every original channel unchanged.
 authored_ink_palette_preserves_alpha :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink_test.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink_test.odin#L67)
 
 Verify known palette identity ignores alpha and preserves its exact coverage.
 
@@ -55,7 +55,7 @@ Verify known palette identity ignores alpha and preserves its exact coverage.
 authored_ink_palette_uses_fixed_grays :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink_test.odin#L9)
 
 Verify the stable authored palette assignments in both contrast modes.
 
@@ -67,7 +67,7 @@ Verify the stable authored palette assignments in both contrast modes.
 authored_ink_resolution_is_deterministic_for_shared_callers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink_test.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink_test.odin#L121)
 
 Verify either authored surface receives the same result from the shared policy.
 
@@ -79,7 +79,7 @@ Verify either authored surface receives the same result from the shared policy.
 authored_luminance_gray :: proc(original: color.Color_RGBA8, effective_contrast: bool) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink.odin#L78)
 
 authored_luminance_gray maps linear Rec. 709 luminance into the selected range.
 
@@ -91,7 +91,7 @@ authored_luminance_gray maps linear Rec. 709 luminance into the selected range.
 linear_to_srgb :: proc(linear: f64) -> f64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink.odin#L101)
 
 linear_to_srgb encodes one normalized linear-light channel.
 
@@ -103,7 +103,7 @@ linear_to_srgb encodes one normalized linear-light channel.
 resolve_content_ink :: proc(original: color.Color_RGBA8, monochrome: bool, effective_contrast: bool) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink.odin#L53)
 
 resolve_content_ink maps original authored RGBA once for animation or Dynview.
 
@@ -115,6 +115,6 @@ resolve_content_ink maps original authored RGBA once for animation or Dynview.
 srgb_to_linear :: proc(encoded: f64) -> f64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ink/authored_ink.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ink/authored_ink.odin#L95)
 
 srgb_to_linear decodes one normalized sRGB channel.

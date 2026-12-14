@@ -2,17 +2,43 @@
 
 # Odin Package `evidence_trace`
 
-Source: [`src/evidence/trace`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace)
+Source: [`src/evidence/trace`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace)
 
 Package evidence_trace defines allocation-free semantic evidence shared by runtime owners.
 It owns no application state and imports no runtime subsystem.
 
 ## Source Files
 
-- [`src/evidence/trace/events.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin)
-- [`src/evidence/trace/recorder.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin)
+- [`src/evidence/trace/events.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin)
+- [`src/evidence/trace/names.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/names.odin)
+- [`src/evidence/trace/recorder.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin)
 
 ## Constants
+
+<a id="symbol-odin-odin-src-evidence-trace-constant-CORRELATION-KIND-NAMES"></a>
+
+### `CORRELATION_KIND_NAMES`
+
+```odin
+CORRELATION_KIND_NAMES :: [Correlation_Kind]string{.None = "none", .Runtime_Request = "runtime_request", .Animation = "animation", .Animation_Tick = "animation_tick", .Scene_Batch = "scene_batch", .Fixed_Step = "fixed_step", .Task = "task", .Capture = "capture", .Checkpoint = "checkpoint", .Scenario_Action = "scenario_action", .Text = "text", .Attachment = "attachment", .Terminal_Highlight = "terminal_highlight"}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/names.odin#L112)
+
+Stable external names for correlation kinds shared by MCP arguments and replies.
+
+<a id="symbol-odin-odin-src-evidence-trace-constant-EVENT-KIND-NAMES"></a>
+
+### `EVENT_KIND_NAMES`
+
+```odin
+EVENT_KIND_NAMES :: #sparse[Kind]string{.Unknown = "unknown", .Session_Started = "session.started", .Session_Configured = "session.configured", .Session_Finished = "session.finished", .Trace_Gap = "trace.gap", .Runtime_Starting = "runtime.starting", .Runtime_Ready = "runtime.ready", .Runtime_Reload_Started = "runtime.reload_started", .Runtime_Reload_Committed = "runtime.reload_committed", .Runtime_Reload_Rolled_Back = "runtime.reload_rolled_back", .Runtime_Shutdown_Started = "runtime.shutdown_started", .Runtime_Shutdown_Complete = "runtime.shutdown_complete", .Animation_Reset_Requested = "animation.reset_requested", .Animation_Reset_Committed = "animation.reset_committed", .Animation_Selected = "animation.selected", .Animation_Tick_Accepted = "animation.tick_accepted", .Animation_Tick_Committed = "animation.tick_committed", .Animation_Tick_Rejected = "animation.tick_rejected", .Animation_Cycle_Boundary = "animation.cycle_boundary", .Animation_Loaded = "animation.loaded", .Animation_Completed_Accepted = "animation.completed_accepted", .Animation_Completed_Committed = "animation.completed_committed", .Animation_Completed_Rejected = "animation.completed_rejected", .Scene_Batch_Published = "scene.batch_published", .Scene_Batch_Committed = "scene.batch_committed", .Scene_Batch_Rejected = "scene.batch_rejected", .Scene_Command_Rejected = "scene.command_rejected", .Point_Position_Committed = "point.position_committed", .Point_Style_Committed = "point.style_committed", .Point_Visibility_Committed = "point.visibility_committed", .Constraint_Solve_Completed = "constraint.solve_completed", .Constraint_Solve_Failed = "constraint.solve_failed", .Arc_Geometry_Committed = "arc.geometry_committed", .Trochoid_Geometry_Committed = "trochoid.geometry_committed", .Trochoid_Frontier_Committed = "trochoid.frontier_committed", .Cycloid_Geometry_Committed = "cycloid.geometry_committed", .Cycloid_Frontier_Committed = "cycloid.frontier_committed", .Parabola_Geometry_Committed = "parabola.geometry_committed", .Parabola_Frontier_Committed = "parabola.frontier_committed", .Hyperbola_Geometry_Committed = "hyperbola.geometry_committed", .Hyperbola_Frontier_Committed = "hyperbola.frontier_committed", .Shape_Orientation_Committed = "shape.orientation_committed", .Pen_Joint_Committed = "pen.joint_committed", .Pen_Active_Committed = "pen.active_committed", .Pen_Visibility_Committed = "pen.visibility_committed", .Compass_Joint_Committed = "compass.joint_committed", .Compass_Active_Committed = "compass.active_committed", .Compass_Visibility_Committed = "compass.visibility_committed", .Trochoid_Tool_Geometry_Committed = "trochoid_tool.geometry_committed", .Trochoid_Tool_Parameter_Committed = "trochoid_tool.parameter_committed", .Cycloid_Tool_Geometry_Committed = "cycloid_tool.geometry_committed", .Cycloid_Tool_Parameter_Committed = "cycloid_tool.parameter_committed", .Parabola_Tool_Geometry_Committed = "parabola_tool.geometry_committed", .Parabola_Tool_Parameter_Committed = "parabola_tool.parameter_committed", .Hyperbola_Tool_Geometry_Committed = "hyperbola_tool.geometry_committed", .Hyperbola_Tool_Parameter_Committed = "hyperbola_tool.parameter_committed", .Particle_Emission_Committed = "particle.emission_committed", .Particle_Emission_Rejected = "particle.emission_rejected", .Dust_Emission_Committed = "particle.dust_emission_committed", .Frame_Presented = "frame.presented", .Dynview_Published = "dynview.published", .Capture_Requested = "capture.requested", .Capture_Completed = "capture.completed", .Capture_Failed = "capture.failed", .Gif_Started = "gif.started", .Gif_Completed = "gif.completed", .Gif_Failed = "gif.failed", .Shape_Cache_Prepared = "shape_cache.prepared", .Dynview_Compiled = "dynview.compiled", .Presentation_Cleared = "presentation.cleared", .Presentation_Superseded = "presentation.superseded", .Presentation_Semantic_Published = "presentation.semantic_published", .Terminal_Session_Ready = "terminal.session_ready", .Terminal_Raster_Published = "terminal.raster_published", .Animation_Frame_Presented = "terminal.animation_frame_presented", .Animation_Playback_Completed = "terminal.animation_playback_completed", .Library_Search_Committed = "library_search.committed", .Terminal_Live_Highlight_Published = "terminal.live_highlight_published", .Terminal_History_Highlight_Published = "terminal.history_highlight_published", .Terminal_Highlight_Discarded = "terminal.highlight_discarded", .Terminal_Highlight_Failed = "terminal.highlight_failed", .Checkpoint_Requested = "checkpoint.requested", .Checkpoint_Stored = "checkpoint.stored", .Checkpoint_Unavailable = "checkpoint.unavailable", .Checkpoint_Evicted = "checkpoint.evicted", .Scenario_Started = "scenario.started", .Scenario_Action_Issued = "scenario.action_issued", .Scenario_Wait_Satisfied = "scenario.wait_satisfied", .Scenario_Assertion_Passed = "scenario.assertion_passed", .Scenario_Assertion_Failed = "scenario.assertion_failed", .Scenario_Passed = "scenario.passed", .Scenario_Failed = "scenario.failed", .Scenario_Inconclusive = "scenario.inconclusive", .Allocation_Checkpoint = "allocation.checkpoint", .Allocation_Baseline_Matched = "allocation.baseline_matched", .Allocation_Baseline_Mismatched = "allocation.baseline_mismatched", .Allocation_Bad_Free = "allocation.bad_free", .Settings_Save_Submitted = "settings.save_submitted", .Settings_Save_Committed = "settings.save_committed", .Settings_Save_Failed = "settings.save_failed", .Recording_Playback_Action_Completed = "recording.playback_action_completed", .Recording_Playback_Completed = "recording.playback_completed"}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/names.odin#L5)
+
+Stable external names for event kinds in the version-one JSON vocabulary.
+New serializable kinds must receive an explicit name in this table.
 
 <a id="symbol-odin-odin-src-evidence-trace-constant-Flags"></a>
 
@@ -22,9 +48,21 @@ It owns no application state and imports no runtime subsystem.
 Flags :: bit_set[Flag; u16]
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L218)
 
 Compact set of independent properties attached to one event.
+
+<a id="symbol-odin-odin-src-evidence-trace-constant-LANE-NAMES"></a>
+
+### `LANE_NAMES`
+
+```odin
+LANE_NAMES :: [Lane]string{.Unknown = "unknown", .Lifecycle = "lifecycle", .Domain = "domain", .Transport = "transport", .Presentation = "presentation", .Scenario = "scenario", .Diagnostic = "diagnostic"}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/names.odin#L129)
+
+Stable external lane names shared by exported and live evidence.
 
 <a id="symbol-odin-odin-src-evidence-trace-constant-TRACE-EVENT-SIZE-BYTES"></a>
 
@@ -34,7 +72,7 @@ Compact set of independent properties attached to one event.
 TRACE_EVENT_SIZE_BYTES :: 64
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L10)
 
 Required in-memory and serialized width of every pointer-free event record.
 
@@ -46,7 +84,7 @@ Required in-memory and serialized width of every pointer-free event record.
 TRACE_RING_CAPACITY :: 256
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L6)
 
 Fixed number of complete event records retained by one producer ring.
 
@@ -58,7 +96,7 @@ Fixed number of complete event records retained by one producer ring.
 TRACE_SCHEMA_VERSION :: u16(1)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L7)
 
 Version of the serialized event vocabulary and field interpretation.
 
@@ -72,7 +110,7 @@ Version of the serialized event vocabulary and field interpretation.
 Correlation_Kind :: enum u8 {None = 0, Runtime_Request = 1, Animation = 2, Animation_Tick = 3, Scene_Batch = 4, Fixed_Step = 5, Task = 6, Capture = 7, Checkpoint = 8, Scenario_Action = 9, Text = 10, Attachment = 11, Terminal_Highlight = 12}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L47)
 
 Existing identity domain reused by one event correlation and generation pair.
 
@@ -87,7 +125,7 @@ distinguish otherwise equal numeric IDs issued by independent subsystems.
 Flag :: enum u16 {Required, Failure, Truncated, Stale, Defaulted, Suggested}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L202)
 
 Orthogonal event properties that do not change the event kind.
 
@@ -99,7 +137,7 @@ Orthogonal event properties that do not change the event kind.
 Kind :: enum u16 {Unknown = 0, Session_Started = 1, Session_Configured = 2, Session_Finished = 3, Trace_Gap = 4, Runtime_Starting = 20, Runtime_Ready = 21, Runtime_Reload_Started = 22, Runtime_Reload_Committed = 23, Runtime_Reload_Rolled_Back = 24, Runtime_Shutdown_Started = 25, Runtime_Shutdown_Complete = 26, Animation_Reset_Requested = 60, Animation_Reset_Committed = 61, Animation_Selected = 62, Animation_Tick_Accepted = 63, Animation_Tick_Committed = 64, Animation_Tick_Rejected = 65, Animation_Cycle_Boundary = 66, Animation_Loaded = 67, Animation_Completed_Accepted = 68, Animation_Completed_Committed = 69, Animation_Completed_Rejected = 70, Scene_Batch_Published = 120, Scene_Batch_Committed = 121, Scene_Batch_Rejected = 122, Scene_Command_Rejected = 123, Point_Position_Committed = 180, Point_Style_Committed = 181, Point_Visibility_Committed = 182, Constraint_Solve_Completed = 183, Constraint_Solve_Failed = 184, Arc_Geometry_Committed = 185, Trochoid_Geometry_Committed = 186, Trochoid_Frontier_Committed = 187, Cycloid_Geometry_Committed = 188, Cycloid_Frontier_Committed = 189, Parabola_Geometry_Committed = 190, Parabola_Frontier_Committed = 191, Hyperbola_Geometry_Committed = 192, Hyperbola_Frontier_Committed = 193, Shape_Orientation_Committed = 194, Pen_Joint_Committed = 260, Pen_Active_Committed = 261, Pen_Visibility_Committed = 262, Compass_Joint_Committed = 263, Compass_Active_Committed = 264, Compass_Visibility_Committed = 265, Trochoid_Tool_Geometry_Committed = 266, Trochoid_Tool_Parameter_Committed = 267, Cycloid_Tool_Geometry_Committed = 268, Cycloid_Tool_Parameter_Committed = 269, Parabola_Tool_Geometry_Committed = 270, Parabola_Tool_Parameter_Committed = 271, Hyperbola_Tool_Geometry_Committed = 272, Hyperbola_Tool_Parameter_Committed = 273, Particle_Emission_Committed = 320, Particle_Emission_Rejected = 321, Dust_Emission_Committed = 322, Frame_Presented = 360, Dynview_Published = 361, Capture_Requested = 362, Capture_Completed = 363, Capture_Failed = 364, Gif_Started = 365, Gif_Completed = 366, Gif_Failed = 367, Shape_Cache_Prepared = 368, Dynview_Compiled = 369, Presentation_Semantic_Published = 370, Presentation_Cleared = 371, Presentation_Superseded = 372, Terminal_Session_Ready = 373, Terminal_Raster_Published = 374, Animation_Frame_Presented = 375, Animation_Playback_Completed = 376, Library_Search_Committed = 377, Terminal_Live_Highlight_Published = 378, Terminal_History_Highlight_Published = 379, Terminal_Highlight_Discarded = 380, Terminal_Highlight_Failed = 381, Checkpoint_Requested = 420, Checkpoint_Stored = 421, Checkpoint_Unavailable = 422, Checkpoint_Evicted = 423, Scenario_Started = 460, Scenario_Action_Issued = 461, Scenario_Wait_Satisfied = 462, Scenario_Assertion_Passed = 463, Scenario_Assertion_Failed = 464, Scenario_Passed = 465, Scenario_Failed = 466, Scenario_Inconclusive = 467, Allocation_Checkpoint = 520, Allocation_Baseline_Matched = 521, Allocation_Baseline_Mismatched = 522, Allocation_Bad_Free = 523, Settings_Save_Submitted = 560, Settings_Save_Committed = 561, Settings_Save_Failed = 562, Recording_Playback_Action_Completed = 580, Recording_Playback_Completed = 581}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L67)
 
 Stable semantic occurrence identifiers serialized by schema version.
 
@@ -114,7 +152,7 @@ new kinds append within a suitable unused range or require a schema migration.
 Lane :: enum u8 {Unknown = 0, Lifecycle = 1, Domain = 2, Transport = 3, Presentation = 4, Scenario = 5, Diagnostic = 6}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L33)
 
 Evidence class used to filter events without interpreting subsystem payloads.
 
@@ -128,7 +166,7 @@ A lane describes why an event exists; Kind identifies the concrete occurrence.
 Producer :: enum u8 {Unknown = 0, Display = 1, Julia_Host = 2, Animation = 3, Simulation = 4, Constraint_Worker = 5, Particle_Worker = 6, Frame_Preparation = 7, Scenario = 8, Shape_Cache_Worker = 9, Dynview_Worker = 10}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L16)
 
 Runtime owner that emitted one event in owner-local order.
 
@@ -145,7 +183,7 @@ without advancing the trace schema version.
 event_correlates :: proc(event: Event, identity: Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L335)
 
 Test whether one event carries an exact existing runtime identity.
 
@@ -167,7 +205,7 @@ Notes:
 event_identity :: proc(event: Event) -> Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L316)
 
 Return the existing runtime identity carried by one event.
 
@@ -188,7 +226,7 @@ Notes:
 event_precedes :: proc(left, right: Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L233)
 
 Return deterministic merge order for two producer-local events.
 
@@ -203,6 +241,54 @@ Notes:
 - Equal keys prefer left, preserving deterministic merge stability.
 - This comparison establishes presentation order only and does not infer causality.
 
+<a id="symbol-odin-odin-src-evidence-trace-procedure-kind-from-name"></a>
+
+### `kind_from_name`
+
+```odin
+kind_from_name :: proc(name: string) -> (: Kind, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/names.odin#L150)
+
+Resolve one stable external event name; unknown or unmapped names are rejected.
+
+<a id="symbol-odin-odin-src-evidence-trace-procedure-kind-name"></a>
+
+### `kind_name`
+
+```odin
+kind_name :: proc(kind: Kind) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/names.odin#L140)
+
+Return the stable external name of one event kind, or "unknown" when unmapped.
+
+<a id="symbol-odin-odin-src-evidence-trace-procedure-lane-from-name"></a>
+
+### `lane_from_name`
+
+```odin
+lane_from_name :: proc(name: string) -> (: Lane, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/names.odin#L170)
+
+Resolve one stable external lane name; "unknown" is not selectable.
+
+<a id="symbol-odin-odin-src-evidence-trace-procedure-lane-name"></a>
+
+### `lane_name`
+
+```odin
+lane_name :: proc(lane: Lane) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/names.odin#L164)
+
+Return the stable external name of one lane.
+
 <a id="symbol-odin-odin-src-evidence-trace-procedure-merge-events"></a>
 
 ### `merge_events`
@@ -211,7 +297,7 @@ Notes:
 merge_events :: proc(destination, left, right: []Event) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L184)
 
 Merge two already ordered producer snapshots into caller-owned storage.
 
@@ -240,7 +326,7 @@ Notes:
 ring_append :: proc(ring: ^Ring, event: Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L215)
 
 Append one event after the caller establishes available capacity.
 
@@ -262,7 +348,7 @@ Notes:
 ring_drain :: proc(ring: ^Ring, destination: []Event) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L156)
 
 Drain retained events in owner-local sequence order.
 
@@ -289,7 +375,7 @@ Notes:
 ring_evidence_complete :: proc(ring: ^Ring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L120)
 
 Return whether no required event has been dropped from this ring lifetime.
 
@@ -311,7 +397,7 @@ Notes:
 ring_init :: proc(ring: ^Ring, producer: Producer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L42)
 
 Initialize empty storage for one runtime producer.
 
@@ -333,7 +419,7 @@ Notes:
 ring_record :: proc(ring: ^Ring, event: Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L67)
 
 Append one event when bounded capacity permits.
 
@@ -362,7 +448,7 @@ Notes:
 session_evidence_complete :: proc(rings: []^Ring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L131)
 
 Report completeness across synchronized producer rings.
 
@@ -382,7 +468,7 @@ Returns:
 Count_Payload :: struct {first: u32, second: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L256)
 
 Pair of bounded counters stored directly in an event.
 
@@ -394,7 +480,7 @@ Pair of bounded counters stored directly in an event.
 Event :: struct {sequence: u64, timestamp_ns: u64, correlation: u64, generation: u64, tick: u64, revision: u64, producer: Producer, lane: Lane, correlation_kind: Correlation_Kind, reserved: u8, kind: Kind, flags: Flags, payload: Event_Payload}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L275)
 
 Fixed-size serialized semantic fact containing no pointers or owned storage.
 
@@ -409,7 +495,7 @@ kind-relevant metadata and payload values; zero consistently means unavailable.
 Event_Payload :: struct #raw_union {point: Point_Payload, request: Request_Payload, handle: Handle_Payload, counts: Count_Payload}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L262)
 
 Fixed payload union interpreted only according to the event kind.
 
@@ -421,7 +507,7 @@ Fixed payload union interpreted only according to the event kind.
 Handle_Payload :: struct {slot: u16, generation: u16, flags: u16, reserved: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L248)
 
 Generational bounded-store handle stored directly in an event.
 
@@ -433,7 +519,7 @@ Generational bounded-store handle stored directly in an event.
 Identity :: struct {kind: Correlation_Kind, id: u64, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L221)
 
 One existing runtime identity; zero ID means no correlation is available.
 
@@ -445,7 +531,7 @@ One existing runtime identity; zero ID means no correlation is available.
 Point_Payload :: struct {point_index: u32, field: u16, visible: u8, reserved: u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L233)
 
 Bounded point mutation payload stored directly in an event.
 
@@ -457,7 +543,7 @@ Bounded point mutation payload stored directly in an event.
 Request_Payload :: struct {status: u16, reason: u16, slot: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/events.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/events.odin#L241)
 
 Bounded request outcome payload stored directly in an event.
 
@@ -466,10 +552,10 @@ Bounded request outcome payload stored directly in an event.
 ### `Ring`
 
 ```odin
-Ring :: struct {events: [TRACE_RING_CAPACITY]Event, producer: Producer, read_index: int, write_index: int, count: int, next_sequence: u64, pending_drops: u64, required_evidence_lost: bool}
+Ring :: struct {events: [TRACE_RING_CAPACITY]Event, producer: Producer, read_index: int, write_index: int, count: int, next_sequence: u64, pending_drops: u64, live_reported_pending_drops: u64, required_evidence_lost: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/trace/recorder.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/evidence/trace/recorder.odin#L12)
 
 Producer-owned bounded circular storage with explicit loss evidence.
 

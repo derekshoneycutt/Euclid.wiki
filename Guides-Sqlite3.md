@@ -40,13 +40,13 @@ these as one generic “application database” would obscure those distinct res
 
 Both databases use `src/sqlite/` for explicit connection, statement, binding, and column
 operations. Runtime SQL, binding, decoding, and statement cleanup live in two concrete
-API sets under [`src/persistence/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/):
+API sets under [`src/persistence/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/):
 
-- [`content/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/content/) owns immutable database admission,
+- [`content/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/content/) owns immutable database admission,
   native generation materialization, friendly-query-to-FTS compilation, and search.
-- [`userdata/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/) owns user-store admission,
+- [`userdata/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/) owns user-store admission,
   migrations, settings, collections, and their atomic commit composition.
-  Its [`history/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/) child keeps TEMP and
+  Its [`history/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/) child keeps TEMP and
   durable history operations together, including SQLite search callbacks.
 
 These are ordinary operation APIs, not a generic repository framework. Their SQL
@@ -195,7 +195,7 @@ generation. `ANIMATION_SEARCH` is an FTS5 index over that projection, linked by
 rowid rather than by a foreign key. `SEARCH_TERMS` shows the spelling vocabulary's
 word and rank, not the full spellfix interface. The `animation_catalog` and
 `search_metadata` views and virtual-table shadow
-tables are omitted; see the [builder schema](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/content_builder/sql/schema.sql)
+tables are omitted; see the [builder schema](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/content_builder/sql/schema.sql)
 for their definitions and the full set of constraints.
 
 ### Build-Only Vocabulary
@@ -342,7 +342,7 @@ erDiagram
 
 The note link is enforced by the store, not by a foreign key. Installed-animation
 IDs resolve through the application catalogue, not through a foreign key across
-database files. See the [user-data SQL](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/sql/) for
+database files. See the [user-data SQL](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/sql/) for
 the table constraints.
 
 The value type selects which scalar column is populated: booleans and integers use
@@ -493,9 +493,9 @@ transaction. A Terminal save replaces the recording under an exact name in
 `user_terminal_recording`. A Collection save creates a recording UUID and a separate
 placement UUID; its notes belong to the placement, not to the underlying recording.
 Collection snapshot cleanup removes unreferenced Collection recordings and their
-actions. The [TEMP journal schema](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/sql/recording_journal_schema.sql),
-[durable recording schema](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/sql/user_recording_schema.sql),
-and [save/load implementation](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/recordings.odin)
+actions. The [TEMP journal schema](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/sql/recording_journal_schema.sql),
+[durable recording schema](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/sql/user_recording_schema.sql),
+and [save/load implementation](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/recordings.odin)
 are the entry points for those paths.
 
 ### Replay Ownership
@@ -525,8 +525,8 @@ This feature leaves `user_version` at schema version 2 and adds no migration or
 compatibility branch. Pre-feature local development databases are disposable and may be
 removed and recreated; wrong-application and unsupported/future-version admission
 checks remain unchanged. The checked-in schema is maintained under
-[`src/persistence/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/) and
-[`src/persistence/userdata/history/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/).
+[`src/persistence/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/) and
+[`src/persistence/userdata/history/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/).
 
 ## Shared SQLite Mechanics
 
@@ -535,7 +535,7 @@ lifetimes, typed bind and column operations, and structured errors. It deliberat
 not own schemas, application records, migrations, worker scheduling, or transaction
 policy. The content builder, content runtime, and user-data store each own those choices.
 
-The [scalar-function boundary](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sqlite/function.odin) adds strict INTEGER
+The [scalar-function boundary](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/sqlite/function.odin) adds strict INTEGER
 and callback-lifetime TEXT reads, boolean/error/OOM results, and application-only
 `DIRECTONLY` registration without a deterministic flag. Validation failure retains
 caller ownership; a native `_v2` registration attempt transfers destructor
@@ -543,7 +543,7 @@ notification even on failure. Replacement, unregister, and close each notify the
 registered owner exactly once. Inline application adapters must outlive that
 notification; SQLite does not free their surrounding owner.
 
-The [progress boundary](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sqlite/progress.odin) tracks the connection's
+The [progress boundary](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/sqlite/progress.odin) tracks the connection's
 installed handler. An exclusive temporary user must chain the prior handler and
 restore its registration before releasing admission. History search uses this
 scope together with PCRE2 cancellation, without a connection-wide interrupt or
@@ -559,8 +559,8 @@ The vendored SQLite build includes FTS5 and the spellfix extension needed by the
 index. Runtime extension loading is not used. Connections must have exclusive,
 sequential ownership; the content worker owns its connection, while the user-data store
 is only handed to a settings worker for bounded work that is joined before reuse. See
-[`sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sqlite/), the [SQLite binding](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/libs/sqlite3/sqlite3.odin),
-and [SQLite build configuration](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/build_config.jl).
+[`sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/sqlite/), the [SQLite binding](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/libs/sqlite3/sqlite3.odin),
+and [SQLite build configuration](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/build_config.jl).
 
 The low-level binding also uses temporary scratch storage for operations such as
 immutable-URI path encoding, and `SQLITE_TRANSIENT` when binding text so SQLite copies
@@ -570,10 +570,10 @@ the substrate rather than in consumer schema policy.
 
 Dedicated SQL follows the [SQLite standard](Guides-CodingStandards#sqlite-rules-required).
 The six structural rules block production analysis. Typed cases in
-[`sqlite_cases.jl`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/sqlite_cases.jl) declare actual schemas,
+[`sqlite_cases.jl`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/sqlite_cases.jl) declare actual schemas,
 ordered setup/operation steps, connection requirements and explicit bindings;
 every discovered first-party SQL file requires successful declared-mode coverage.
-The [Euclid-owned runner](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/sqlite_validator/) uses this same native
+The [Euclid-owned runner](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/sqlite_validator/) uses this same native
 provider in fresh disposable in-memory processes. No developer/user database is
 opened. Native execution evidence does not replace the owning behavior tests.
 
@@ -591,20 +591,20 @@ in a case is full-file validation.
 
 | If the change is about… | Start here |
 | --- | --- |
-| Connection, statement, binding, or column mechanics | [`src/sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sqlite/) |
-| SQLite native build and binding | [`libs/sqlite3/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/libs/sqlite3/) and [`build_config.jl`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/build_config.jl) |
-| Content declarations, editions, or search corpus | [`src/content/localization/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/content/localization/), [`src/julia/search/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/search/) |
-| Content database schema and generation | [`schema.sql`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/content_builder/sql/schema.sql), [`content_builder/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/tools/content_builder/) |
-| Content admission, named SQL, native decoding, or search execution | [`src/persistence/content/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/content/) |
-| Search syntax and query validation | [`query.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/content/query.odin) |
-| Content worker scheduling, generation publication, or reload lifecycle | [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/) |
-| Known preference identities, defaults, and validation | [`src/settings/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/settings/) |
-| User database schema, path, admission, and transactions | [`src/persistence/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/) |
-| TEMP/durable history SQL, native rows, or SQLite search adapters | [`history/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/history/) |
-| Terminal recording journal and durable saves | [`recording_journal.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/recording_journal.odin), [`recordings.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/persistence/userdata/recordings.odin) |
-| Startup preference loading and overrides | [`launch.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/app/launch.odin) |
-| Placement-name bounds, rename mutation, and inline draft admission | [`model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/collections/model.odin), [`entry_name.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin) |
-| Runtime saves and shutdown drain | [`settings_save.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/preferences/settings_save.odin), [`shutdown.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/shutdown.odin) |
+| Connection, statement, binding, or column mechanics | [`src/sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/sqlite/) |
+| SQLite native build and binding | [`libs/sqlite3/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/libs/sqlite3/) and [`build_config.jl`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/build_config.jl) |
+| Content declarations, editions, or search corpus | [`src/content/localization/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/content/localization/), [`src/julia/search/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/julia/search/) |
+| Content database schema and generation | [`schema.sql`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/content_builder/sql/schema.sql), [`content_builder/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/tools/content_builder/) |
+| Content admission, named SQL, native decoding, or search execution | [`src/persistence/content/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/content/) |
+| Search syntax and query validation | [`query.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/content/query.odin) |
+| Content worker scheduling, generation publication, or reload lifecycle | [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/content/) |
+| Known preference identities, defaults, and validation | [`src/settings/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/settings/) |
+| User database schema, path, admission, and transactions | [`src/persistence/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/) |
+| TEMP/durable history SQL, native rows, or SQLite search adapters | [`history/`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/history/) |
+| Terminal recording journal and durable saves | [`recording_journal.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/recording_journal.odin), [`recordings.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/persistence/userdata/recordings.odin) |
+| Startup preference loading and overrides | [`launch.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/app/launch.odin) |
+| Placement-name bounds, rename mutation, and inline draft admission | [`model.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/collections/model.odin), [`entry_name.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/ui/library/entry_name.odin) |
+| Runtime saves and shutdown drain | [`settings_save.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/preferences/settings_save.odin), [`shutdown.odin`](https://github.com/derekshoneycutt/Euclid/blob/46f966a5930b1028162007faa4a7dc2638b62478/src/view/shutdown.odin) |
 
 The tests beside these modules cover substrate mechanics, database admission,
 content-generation validation, settings loads and commits, and save lifecycle behavior.
